@@ -2,6 +2,8 @@
 
 网页增量游戏 **Avalancha** 的完整本地化版本：全量离线可跑，界面全中文，设置面板内可随时切回 English / Español 对照。
 
+![主界面](预览图/01-主界面.png)
+
 **在线试玩**：https://linlei0102.github.io/avalancha-zh/
 **残局存档导入页**：https://linlei0102.github.io/avalancha-zh/import-endgame.html
 
