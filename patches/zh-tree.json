@@ -1,0 +1,4137 @@
+{
+ "locale": "zh-CN",
+ "decimal": ".",
+ "potencia": {
+  "__fnRef": "fpotencia"
+ },
+ "diezALa": "10^",
+ "titulo": "沙崩",
+ "jugar": "开始",
+ "continuar": "继续",
+ "elegirStats": {
+  "titulo": "开始之前",
+  "texto": "Avalancha 可以发送匿名进度事件（首次压缩、首次无限、每个缺陷……）以及你的游玩时长。不使用 Cookie，也不收集个人数据。在你做出选择之前不会发送任何内容，之后可在 设置 → 游戏 中更改。"
+ },
+ "energia": "能量",
+ "energiaPorSegundo": "每秒",
+ "densidad": "密度",
+ "pila": "沙堆。点按它或按 Space，撒下一把沙粒。",
+ "pista": "点按沙堆",
+ "escala": {
+  "__fnRef": "fescala"
+ },
+ "avalancha": {
+  "__fnRef": "favalancha"
+ },
+ "anillo": {
+  "__fnRef": "fanillo"
+ },
+ "reducirDestellos": "减少闪烁",
+ "ajustes": "设置",
+ "sismografo": "地震仪：最近 20 秒每次崩落的规模",
+ "anillos": {
+  "__fnRef": "fanillos"
+ },
+ "tienda": "商店",
+ "abrirTienda": "打开商店",
+ "cerrarTienda": "关闭商店",
+ "modo": "购买数量",
+ "modos": {
+  "x1": "x1",
+  "x10": "x10",
+  "max": "最大"
+ },
+ "comprarTodo": "全部购买",
+ "teclaComprarTodo": "M",
+ "nivel": {
+  "__fnRef": "fnivel"
+ },
+ "comprar": "购买",
+ "comprarCuantos": {
+  "__fnRef": "fcomprarCuantos"
+ },
+ "caudal": "流量",
+ "efectoCaudal": {
+  "__fnRef": "fefectoCaudal"
+ },
+ "colores": [
+  "琥珀",
+  "珊瑚",
+  "翡翠",
+  "紫罗兰"
+ ],
+ "alturaColor": [
+  "含 3 粒沙的单元格",
+  "含 2 粒沙的单元格",
+  "空单元格",
+  "含 1 粒沙的单元格"
+ ],
+ "mult": {
+  "__fnRef": "fmult"
+ },
+ "factor": {
+  "base": "基础",
+  "niveles": "等级",
+  "hitos": "里程碑",
+  "mutacion": "变异",
+  "reliquia": "遗物",
+  "cauce": "通道",
+  "densidad": "密度",
+  "estratos": "地层",
+  "inercia": "惯性",
+  "perm": "渗透性",
+  "caudal": "流量",
+  "empuje": "下方的推力"
+ },
+ "compresionesHechas": {
+  "__fnRef": "fcompresionesHechas"
+ },
+ "compresionesTodas": "全部完成",
+ "compresion": {
+  "__fnRef": "fcompresion"
+ },
+ "meta": {
+  "__fnRef": "fmeta"
+ },
+ "comprimir": "压缩",
+ "formato": {
+  "palabras": [
+   [
+    {
+     "__num": 63
+    },
+    "vigintillion",
+    "vigintillion"
+   ],
+   [
+    {
+     "__num": 60
+    },
+    "novemdecillion",
+    "novemdecillion"
+   ],
+   [
+    {
+     "__num": 57
+    },
+    "octodecillion",
+    "octodecillion"
+   ],
+   [
+    {
+     "__num": 54
+    },
+    "septendecillion",
+    "septendecillion"
+   ],
+   [
+    {
+     "__num": 51
+    },
+    "sexdecillion",
+    "sexdecillion"
+   ],
+   [
+    {
+     "__num": 48
+    },
+    "quindecillion",
+    "quindecillion"
+   ],
+   [
+    {
+     "__num": 45
+    },
+    "quattuordecillion",
+    "quattuordecillion"
+   ],
+   [
+    {
+     "__num": 42
+    },
+    "tredecillion",
+    "tredecillion"
+   ],
+   [
+    {
+     "__num": 39
+    },
+    "duodecillion",
+    "duodecillion"
+   ],
+   [
+    {
+     "__num": 36
+    },
+    "undecillion",
+    "undecillion"
+   ],
+   [
+    {
+     "__num": 33
+    },
+    "decillion",
+    "decillion"
+   ],
+   [
+    {
+     "__num": 30
+    },
+    "nonillion",
+    "nonillion"
+   ],
+   [
+    {
+     "__num": 27
+    },
+    "octillion",
+    "octillion"
+   ],
+   [
+    {
+     "__num": 24
+    },
+    "septillion",
+    "septillion"
+   ],
+   [
+    {
+     "__num": 21
+    },
+    "sextillion",
+    "sextillion"
+   ],
+   [
+    {
+     "__num": 18
+    },
+    "quintillion",
+    "quintillion"
+   ],
+   [
+    {
+     "__num": 15
+    },
+    "quadrillion",
+    "quadrillion"
+   ],
+   [
+    {
+     "__num": 12
+    },
+    "trillion",
+    "trillion"
+   ],
+   [
+    {
+     "__num": 9
+    },
+    "billion",
+    "billion"
+   ],
+   [
+    {
+     "__num": 6
+    },
+    "million",
+    "million"
+   ],
+   [
+    {
+     "__num": 3
+    },
+    "thousand",
+    "thousand"
+   ]
+  ],
+  "banda": [
+   "直达无限之外",
+   "一英吨",
+   "一公吨",
+   "一大堆",
+   "不少",
+   "一些",
+   "一丁点",
+   "没有"
+  ],
+  "roma": "罗马也装不下",
+  "arena": {
+   "__fnRef": "fformato.arena"
+  },
+  "nombres": {
+   "cientifica": "科学计数法",
+   "ingenieria": "工程计数法",
+   "letras": "字母",
+   "palabras": "文字",
+   "logaritmica": "对数",
+   "mixta": "混合",
+   "pila": "沙堆",
+   "arena": "地球之沙",
+   "romanos": "罗马数字",
+   "binario": "二进制",
+   "banda": "一大堆",
+   "ciego": "盲"
+  }
+ },
+ "progreso": {
+  "__fnRef": "fprogreso"
+ },
+ "duracion": {
+  "__fnRef": "fduracion"
+ },
+ "densidadNueva": {
+  "__fnRef": "fdensidadNueva"
+ },
+ "compresionesSeguidas": {
+  "__fnRef": "fcompresionesSeguidas"
+ },
+ "haciaInfinito": "无限",
+ "caminoInfinito": {
+  "__fnRef": "fcaminoInfinito"
+ },
+ "carambano": {
+  "nombre": "通往第 2 层",
+  "valor": {
+   "__fnRef": "fcarambano.valor"
+  }
+ },
+ "auto": "自动",
+ "manual": "手动",
+ "autoDe": {
+  "__fnRef": "fautoDe"
+ },
+ "compresionAuto": "达到目标时自动压缩",
+ "bloqueada": "已锁定",
+ "requisito": {
+  "cascada": {
+   "__fnRef": "frequisito.cascada"
+  },
+  "mutaciones": {
+   "__fnRef": "frequisito.mutaciones"
+  }
+ },
+ "pestanas": {
+  "tienda": "商店",
+  "cascada": "连环崩",
+  "mutaciones": "变异"
+ },
+ "explicacion": {
+  "cascada": "大崩落的收益不止于它的规模：沙堆里的沙粒越多，倍率就越大。",
+  "mutaciones": "永久升级：压缩之后依然保留。"
+ },
+ "cascada": "连环崩",
+ "mutaciones": {
+  "caudal": "流量",
+  "colores": "颜色",
+  "expansion": "扩展",
+  "cascada": "连环崩"
+ },
+ "efectoMutacion": {
+  "caudal": {
+   "__fnRef": "fefectoMutacion.caudal"
+  },
+  "colores": {
+   "__fnRef": "fefectoMutacion.colores"
+  },
+  "expansion": {
+   "__fnRef": "fefectoMutacion.expansion"
+  },
+  "cascada": {
+   "__fnRef": "fefectoMutacion.cascada"
+  }
+ },
+ "nivelMaximo": "最大",
+ "masAlla": "超越无限：每级花费比上一级多 ×10",
+ "infinito": "∞",
+ "capas": {
+  "barra": "层",
+  "arena": "沙",
+  "cristalizacion": "结晶",
+  "automatizacion": "自动化",
+  "capa2": "熔炼",
+  "motor": "引擎",
+  "capa3": "第 3 层",
+  "proximamente": "即将推出",
+  "finCapa1": "你收集了 1e308 晶体。冰层之下，有什么在燃烧。",
+  "finCapa2": {
+   "__fnRef": "fcapas.finCapa2"
+  }
+ },
+ "automat": {
+  "titulo": "自动化",
+  "encender": "全部开启",
+  "apagar": "全部关闭",
+  "grupos": {
+   "arena": "沙",
+   "compresion": "压缩",
+   "cristalizacion": "结晶",
+   "reliquias": "遗物",
+   "escarcha": "霜",
+   "fundicion": "熔炼",
+   "red": "晶格",
+   "estratos": "地层",
+   "temple": "淬火",
+   "optica": "光学"
+  },
+  "nombres": {
+   "caudal": "流量",
+   "cascada": "连环崩",
+   "mutaciones": "变异",
+   "compresion_auto": "压缩",
+   "infinito": "无限",
+   "escarcha": "破霜",
+   "escarcha_mejoras": "霜升级",
+   "fundicion": "熔炼",
+   "red": "晶格节点",
+   "estratos_perm": "地层渗透性",
+   "estratos_pres": "地层压力",
+   "termostato": "恒温器",
+   "bifurcaciones": "音叉",
+   "lupa": "放大镜"
+  },
+  "que": {
+   "red": "升到 4 级，优先最便宜",
+   "cascada": "优先最便宜，留能量给各色",
+   "mutaciones": "四个全买，优先最便宜",
+   "estratos_perm": "优先最便宜的地层，留晶体给晶格",
+   "estratos_pres": "优先最便宜的地层，留晶体给晶格",
+   "termostato": "自行加热与冷却",
+   "bifurcaciones": "升温时用火，降温时用冰",
+   "lupa": "循环开始时对准沙堆，之后对准最热的地方"
+  },
+  "interruptor": {
+   "__fnRef": "fautomat.interruptor"
+  },
+  "cada": "每",
+  "seg": "s",
+  "cantidad": "数量",
+  "cantidades": {
+   "0": "最大",
+   "1": "×1",
+   "10": "×10"
+  },
+  "condicion": "条件",
+  "compresion": {
+   "umbral": "达到目标时",
+   "esperar": "再等一会"
+  },
+  "esperar": "等待秒数",
+  "infinito": {
+   "llegar": "一到就执行",
+   "multiplicar": "倍增我的晶体",
+   "cristales": "达到 X 晶体时"
+  },
+  "veces": "倍率",
+  "entendido": {
+   "__fnRef": "fautomat.entendido"
+  },
+  "numeroMal": "输入数字：1e12、1.5e30 或 1000000。",
+  "cristales": "晶体",
+  "daria": {
+   "__fnRef": "fautomat.daria"
+  },
+  "apenas": "一到就执行无限。",
+  "mejora": "解锁破无限（崩裂 1 级）后，可等到能倍增晶体或给出 X 晶体时再动。",
+  "multiplicarNota": {
+   "__fnRef": "fautomat.multiplicarNota"
+  },
+  "reliquia": "每次无限一件遗物",
+  "bloqueado": {
+   "__fnRef": "fautomat.bloqueado"
+  },
+  "memoria": {
+   "__fnRef": "fautomat.memoria"
+  },
+  "regla": "规则",
+  "deshielo": "需要解冻（晶格第 3 环）",
+  "escarchaNota": {
+   "__fnRef": "fautomat.escarchaNota"
+  },
+  "deshieloFuego": "需要自动解冻（火）",
+  "termostatoEnfria": "达到后冷却",
+  "termostatoCalienta": "低于时加热",
+  "delEquilibrio": "× 平衡点",
+  "termostatoNota": {
+   "__fnRef": "fautomat.termostatoNota"
+  },
+  "escarchaMejorasNota": "购买连续结晶、辉光与回火，优先最便宜。",
+  "reliquiaFuego": "烈焰遗物匣：每次无限各带来一件各类遗物；它们自行融合并镶嵌。",
+  "memoriaEterna": "需要永恒记忆（火）",
+  "fundicion": {
+   "llegar": "一到就执行",
+   "multiplicar": "倍增我的余烬"
+  },
+  "brasasX": "余烬 ×",
+  "fundicionDaria": {
+   "__fnRef": "fautomat.fundicionDaria"
+  },
+  "fundicionApenas": "累计晶体达到 1e308 时立即熔炼（缺陷之外）。",
+  "fundicionMejora": "解锁无限聚变后，可等到能倍增总余烬时再动。",
+  "fundicionNota": {
+   "__fnRef": "fautomat.fundicionNota"
+  },
+  "fundiciones": {
+   "__fnRef": "fautomat.fundiciones"
+  }
+ },
+ "cristal": {
+  "cristales": "晶体",
+  "porSegundo": {
+   "__fnRef": "fcristal.porSegundo"
+  },
+  "porSegundoQue": "温度里程碑：每秒获得上次无限所得的晶体。",
+  "esquirlas": "碎片",
+  "cuantasEsquirlas": {
+   "__fnRef": "fcristal.cuantasEsquirlas"
+  },
+  "escarcha": {
+   "cerrada": "霜在 1.1 里程碑解锁：第 8 地层填满，并清除前四个缺陷。",
+   "vidrio": "玻璃缺陷中没有霜：它既不生长也不提供加成。",
+   "total": {
+    "__fnRef": "fcristal.escarcha.total"
+   },
+   "escena": "沙堆上方的霜板：它会自行增厚，并裂成六边形。",
+   "espesor": "厚度",
+   "porMinuto": {
+    "__fnRef": "fcristal.escarcha.porMinuto"
+   },
+   "aporte": "增加",
+   "aporteQue": "霜按 m × 厚度加到 log₁₀ V 上。由于 V 是以密度为指数，每次崩塌就多值这么多。",
+   "aporteCuenta": {
+    "__fnRef": "fcristal.escarcha.aporteCuenta"
+   },
+   "ruptura": "断裂点",
+   "rupturaQue": "断裂点：厚度的上限。到顶后即可破霜；不破也行，它就停在那儿，什么也不会损失。",
+   "rupturaCuenta": {
+    "__fnRef": "fcristal.escarcha.rupturaCuenta"
+   },
+   "crecimiento": "生长",
+   "crecimientoQue": "每分钟增厚多少。每个因子都会乘上去。",
+   "factores": {
+    "base": "基础",
+    "presion": "压力",
+    "crecimiento": "生长",
+    "germen": "种子",
+    "eco2": "回声 II",
+    "fatiga": "疲劳",
+    "hieloYFuego": "冰与火",
+    "templanza": "回火",
+    "enfriando": "冷却"
+   },
+   "barra": "到断裂点的进度",
+   "rompeEn": {
+    "__fnRef": "fcristal.escarcha.rompeEn"
+   },
+   "lista": "已到断裂点！",
+   "romper": "破霜",
+   "romperDa": {
+    "__fnRef": "fcristal.escarcha.romperDa"
+   },
+   "sola": "解冻会在到顶时自动破霜",
+   "ahora": {
+    "__fnRef": "fcristal.escarcha.ahora"
+   },
+   "siguiente": {
+    "__fnRef": "fcristal.escarcha.siguiente"
+   },
+   "mejoras": {
+    "crecimiento": [
+     "生长",
+     "生长更快：更早到断裂点，破霜更频繁。",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.crecimiento[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.crecimiento[3]"
+     }
+    ],
+    "brillo": [
+     "辉光",
+     "生长期间，厚度每上一个数量级，产量倍率就更高。",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.brillo[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.brillo[3]"
+     }
+    ],
+    "umbral": [
+     "阈值",
+     "抬高断裂点：到顶更慢，但加成更多，碎片也给得更多。",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.umbral[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.umbral[3]"
+     }
+    ]
+   },
+   "nv": {
+    "__fnRef": "fcristal.escarcha.nv"
+   },
+   "que": "它会自行生长到断裂点，生长期间乘算产量。到顶后破霜：给出碎片并重新开始（不破也行，它就停在顶部，什么也不会损失）。用碎片可提升：生长让到顶更快，辉光让倍率更高，阈值抬高上限。",
+   "eterna": {
+    "total": {
+     "__fnRef": "fcristal.escarcha.eterna.total"
+    },
+    "ruptura": "回火",
+    "rupturaQue": {
+     "__fnRef": "fcristal.escarcha.eterna.rupturaQue"
+    },
+    "esquirlas": "碎片每秒",
+    "esquirlasQue": "永恒霜不会破：它一直在产出碎片，越厚越多。",
+    "esquirlasCuenta": {
+     "__fnRef": "fcristal.escarcha.eterna.esquirlasCuenta"
+    },
+    "porSegundo": {
+     "__fnRef": "fcristal.escarcha.eterna.porSegundo"
+    },
+    "sigue": "它永不中断：两次熔炼之间也在持续增长。",
+    "frena": {
+     "__fnRef": "fcristal.escarcha.eterna.frena"
+    },
+    "mejoras": {
+     "crecimiento": [
+      "持续结晶",
+      "增长更快，且无上限。",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.crecimiento[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.crecimiento[3]"
+      }
+     ],
+     "brillo": [
+      "辉光",
+      "厚度每提升一个数量级，产量加成更高。",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.brillo[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.brillo[3]"
+      }
+     ],
+     "umbral": [
+      "回火",
+      "提高永霜开始减速增长的厚度阈值。",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.umbral[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.umbral[3]"
+      }
+     ]
+    },
+    "que": "永霜永不中断：始终增长（超过回火后变慢），提升产量并按秒产出碎片。其升级永久生效。"
+   },
+   "fuego": {
+    "geoda": [
+     "晶洞",
+     {
+      "__fnRef": "fcristal.escarcha.fuego.geoda[1]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.fuego.geoda[2]"
+     }
+    ]
+   },
+   "tenesBrasas": {
+    "__fnRef": "fcristal.escarcha.tenesBrasas"
+   },
+   "refrigerante": "冷却液",
+   "refrigeranteQue": {
+    "__fnRef": "fcristal.escarcha.refrigeranteQue"
+   },
+   "refrigeranteGratis": {
+    "__fnRef": "fcristal.escarcha.refrigeranteGratis"
+   },
+   "refrigeranteEfecto": {
+    "__fnRef": "fcristal.escarcha.refrigeranteEfecto"
+   }
+  },
+  "totales": "晶体总量",
+  "sistemas": "结晶系统",
+  "pantallas": {
+   "red": "晶格",
+   "estratos": "地层",
+   "defectos": "缺陷",
+   "escarcha": "霜",
+   "relicario": "遗物匣"
+  },
+  "vacia": "这里还什么都没有。",
+  "ganados": {
+   "__fnRef": "fcristal.ganados"
+  },
+  "ganadosVarios": {
+   "__fnRef": "fcristal.ganadosVarios"
+  },
+  "topada": "《沙崩》已更新。你的存档已达第 1 层上限（1e308 晶体）：它会停在上限处，等待第 2 层。",
+  "alInfinito": {
+   "__fnRef": "fcristal.alInfinito"
+  },
+  "intro": [
+   "沙堆达到无限并结晶了。",
+   "每次无限都会给你晶体，这里就是花费它们的地方。",
+   "沙会重新开始，而且一次比一次快。"
+  ],
+  "seguir": "继续",
+  "relicario": {
+   "que": "只有镶嵌的遗物才会生效。同色三个可融合为下一个颜色。",
+   "tipos": {
+    "cauce": [
+     "通道",
+     {
+      "__fnRef": "fcristal.relicario.tipos.cauce[1]"
+     }
+    ],
+    "cascada": [
+     "连环崩",
+     {
+      "__fnRef": "fcristal.relicario.tipos.cascada[1]"
+     }
+    ],
+    "mutaciones": [
+     "变异",
+     {
+      "__fnRef": "fcristal.relicario.tipos.mutaciones[1]"
+     }
+    ]
+   },
+   "grado": {
+    "__fnRef": "fcristal.relicario.grado"
+   },
+   "elegir": "选择遗物的效果",
+   "elegirQue": "它收纳本次无限的沙堆。初始为琥珀，同色三个融合为珊瑚。",
+   "deDos": {
+    "__fnRef": "fcristal.relicario.deDos"
+   },
+   "lasDos": "两者类型相同",
+   "ganadas": {
+    "__fnRef": "fcristal.relicario.ganadas"
+   },
+   "faltan": {
+    "__fnRef": "fcristal.relicario.faltan"
+   },
+   "llenoPop": "背包已满：该遗物会暂存一旁，等你融合腾出空间。它不会丢失。",
+   "esperando": {
+    "__fnRef": "fcristal.relicario.esperando"
+   },
+   "notaAuto": {
+    "__fnRef": "fcristal.relicario.notaAuto"
+   },
+   "configurar": "配置",
+   "entendido": "知道了",
+   "espera": "下一个遗物会随下次无限到来。",
+   "ambar": {
+    "__fnRef": "fcristal.relicario.ambar"
+   },
+   "inventario": "背包",
+   "inventarioVacio": "每次无限都会留下一个带着沙堆的遗物。",
+   "ocupados": {
+    "__fnRef": "fcristal.relicario.ocupados"
+   },
+   "lleno": "背包已满：新遗物会暂存一旁，等你融合腾出空间。解锁插槽 II 后它们会自动融合。",
+   "fusionar": "融合",
+   "fusionarTodo": "全部融合",
+   "pulir": {
+    "__fnRef": "fcristal.relicario.pulir"
+   },
+   "disolver": "分解",
+   "disolverSeguro": "分解？再点按一次",
+   "disolverQue": "分解：遗物消失并腾出槽位。解锁霜后还会返还碎片（为其打磨花费的十分之一）。",
+   "llenoAuto": {
+    "__fnRef": "fcristal.relicario.llenoAuto"
+   },
+   "pulidoQue": "打磨：花费碎片，遗物无需融合即可升一个颜色。",
+   "fusion": {
+    "__fnRef": "fcristal.relicario.fusion"
+   },
+   "deInfinito": {
+    "__fnRef": "fcristal.relicario.deInfinito"
+   },
+   "engarces": "插槽",
+   "vacio": "空插槽",
+   "comoEngarzar": "把遗物拖到插槽，或先点按遗物再点按插槽。拖到相同遗物上即可融合。",
+   "puesta": "已镶嵌",
+   "suelta": "未镶嵌：无效果",
+   "total": "镶嵌总计",
+   "nada": "未镶嵌任何遗物：遗物不生效。",
+   "engarzar": {
+    "__fnRef": "fcristal.relicario.engarzar"
+   },
+   "resumen": {
+    "titulo": "已镶嵌",
+    "solas": {
+     "__fnRef": "fcristal.relicario.resumen.solas"
+    },
+    "esperan": {
+     "__fnRef": "fcristal.relicario.resumen.esperan"
+    },
+    "multiplica": "倍数来源",
+    "base": "已镶嵌的遗物",
+    "recocido": {
+     "__fnRef": "fcristal.relicario.resumen.recocido"
+    },
+    "temple": {
+     "__fnRef": "fcristal.relicario.resumen.temple"
+    },
+    "sector": "遗物匣 · 引擎",
+    "lava": "熔岩设定：+1 级",
+    "fuegoX": "火焰遗物匣 · 晶格",
+    "inventario": "背包",
+    "inventarioQue": {
+     "__fnRef": "fcristal.relicario.resumen.inventarioQue"
+    },
+    "total": "进入沙的部分",
+    "enTotal": "总计",
+    "nivel": {
+     "__fnRef": "fcristal.relicario.resumen.nivel"
+    }
+   },
+   "quitar": {
+    "__fnRef": "fcristal.relicario.quitar"
+   },
+   "pieza": {
+    "__fnRef": "fcristal.relicario.pieza"
+   },
+   "regla": {
+    "titulo": "自动选择",
+    "nota": "若 30 秒内未选择，或处于自动无限时。",
+    "modos": {
+     "completar": "完成融合",
+     "fijo": "固定类型",
+     "rotar": "轮换",
+     "subir": "提升最低者",
+     "prioridad": "优先级"
+    },
+    "orden": "顺序",
+    "subir": {
+     "__fnRef": "fcristal.relicario.regla.subir"
+    },
+    "fusionar": "自动融合（需插槽 II）",
+    "equipar": "始终镶嵌最优"
+   },
+   "hay": "有遗物等你挑选",
+   "fuego": "火焰遗物匣：每隔几秒各类型都会来一个遗物。它们自动融合，每类最优者自动镶嵌。",
+   "todoAuto": "全自动"
+  },
+  "defectos": {
+   "que": "缺陷是一次规则被破坏的无限。进入后本轮将没有晶体。达成目标即可获得那次无限的晶体、一个遗物以及永久奖励。随时可以退出，且无惩罚。",
+   "nombres": {
+    "vacancia": "空位",
+    "dislocacion": "位错",
+    "macla": "孪晶",
+    "impureza": "杂质",
+    "fatiga": "疲劳",
+    "frontera": "边界",
+    "inclusion": "包裹体",
+    "vidrio": "玻璃态"
+   },
+   "cristal": {
+    "vacancia": "晶格中缺少一个原子",
+    "dislocacion": "半个晶格发生滑移",
+    "macla": "晶格沿一个平面镜像",
+    "impureza": "一个不属于此处的原子",
+    "fatiga": "晶格因承重而疲劳",
+    "frontera": "两粒无法契合的沙粒",
+    "inclusion": "内部困住的气泡",
+    "vidrio": "没有晶格：原子无序"
+   },
+   "regla": {
+    "vacancia": {
+     "__fnRef": "fcristal.defectos.regla.vacancia"
+    },
+    "dislocacion": {
+     "__fnRef": "fcristal.defectos.regla.dislocacion"
+    },
+    "macla": {
+     "__fnRef": "fcristal.defectos.regla.macla"
+    },
+    "impureza": {
+     "__fnRef": "fcristal.defectos.regla.impureza"
+    },
+    "fatiga": {
+     "__fnRef": "fcristal.defectos.regla.fatiga"
+    },
+    "frontera": {
+     "__fnRef": "fcristal.defectos.regla.frontera"
+    },
+    "inclusion": {
+     "__fnRef": "fcristal.defectos.regla.inclusion"
+    },
+    "vidrio": {
+     "__fnRef": "fcristal.defectos.regla.vidrio"
+    }
+   },
+   "recompensa": {
+    "vacancia": {
+     "__fnRef": "fcristal.defectos.recompensa.vacancia"
+    },
+    "dislocacion": {
+     "__fnRef": "fcristal.defectos.recompensa.dislocacion"
+    },
+    "macla": {
+     "__fnRef": "fcristal.defectos.recompensa.macla"
+    },
+    "impureza": {
+     "__fnRef": "fcristal.defectos.recompensa.impureza"
+    },
+    "fatiga": {
+     "__fnRef": "fcristal.defectos.recompensa.fatiga"
+    },
+    "frontera": {
+     "__fnRef": "fcristal.defectos.recompensa.frontera"
+    },
+    "inclusion": {
+     "__fnRef": "fcristal.defectos.recompensa.inclusion"
+    },
+    "vidrio": {
+     "__fnRef": "fcristal.defectos.recompensa.vidrio"
+    }
+   },
+   "rotulos": {
+    "regla": "规则",
+    "meta": "目标",
+    "requisito": "需求",
+    "recompensa": "奖励",
+    "cambia": "当前有何变化"
+   },
+   "meta": {
+    "__fnRef": "fcristal.defectos.meta"
+   },
+   "requisito": {
+    "__fnRef": "fcristal.defectos.requisito"
+   },
+   "falta": {
+    "hecho": "已通过：奖励归你。",
+    "otro": "另一个缺陷正在进行。",
+    "anterior": {
+     "__fnRef": "fcristal.defectos.falta.anterior"
+    },
+    "red": {
+     "__fnRef": "fcristal.defectos.falta.red"
+    },
+    "estratos": {
+     "__fnRef": "fcristal.defectos.falta.estratos"
+    },
+    "cristales": {
+     "__fnRef": "fcristal.defectos.falta.cristales"
+    }
+   },
+   "entrar": "进入",
+   "entrarQue": "本轮将没有晶体。",
+   "abandonar": "退出",
+   "abandonarQue": "无惩罚：你会回到普通轮次。",
+   "superado": "已通过",
+   "enCurso": "进行中",
+   "cerrado": "未解锁",
+   "volver": {
+    "__fnRef": "fcristal.defectos.volver"
+   },
+   "enArena": {
+    "__fnRef": "fcristal.defectos.enArena"
+   },
+   "entrado": {
+    "__fnRef": "fcristal.defectos.entrado"
+   },
+   "abandonado": {
+    "__fnRef": "fcristal.defectos.abandonado"
+   },
+   "ganado": {
+    "__fnRef": "fcristal.defectos.ganado"
+   },
+   "mult": {
+    "violeta": "紫罗兰",
+    "cascada": "连环崩",
+    "presion": "压强",
+    "densidad": "密度",
+    "mutaciones": "变异",
+    "derrumbes": "每粒沙崩塌次数",
+    "colores": "颜色",
+    "fatiga": "产量",
+    "reloj": "÷10 需时",
+    "escarcha": "霜",
+    "eco": "回声",
+    "reliquias": "遗物"
+   },
+   "fuera": {
+    "__fnRef": "fcristal.defectos.fuera"
+   },
+   "emblema": {
+    "__fnRef": "fcristal.defectos.emblema"
+   },
+   "lista": "四个缺陷，按顺序",
+   "carga": {
+    "__fnRef": "fcristal.defectos.carga"
+   },
+   "cargas": {
+    "__fnRef": "fcristal.defectos.cargas"
+   },
+   "porCarga": {
+    "__fnRef": "fcristal.defectos.porCarga"
+   },
+   "combinada": {
+    "__fnRef": "fcristal.defectos.combinada"
+   },
+   "fundida": {
+    "sin_enfriar": "熔融：不可冷却。",
+    "siempre_frio": "熔融：持续冷却中，不可加热。",
+    "sin_calor_pila": "熔融：崩落不产生热量。",
+    "horno_apagado": "熔融：温度不提供产量倍数。"
+   },
+   "premioOptica": {
+    "__fnRef": "fcristal.defectos.premioOptica"
+   },
+   "premioCiclo": {
+    "temple_x": {
+     "__fnRef": "fcristal.defectos.premioCiclo.temple_x"
+    },
+    "teq_K": {
+     "__fnRef": "fcristal.defectos.premioCiclo.teq_K"
+    },
+    "refrig": {
+     "__fnRef": "fcristal.defectos.premioCiclo.refrig"
+    },
+    "calor_x": {
+     "__fnRef": "fcristal.defectos.premioCiclo.calor_x"
+    }
+   },
+   "cargaGanada": {
+    "__fnRef": "fcristal.defectos.cargaGanada"
+   },
+   "grupos": [
+    "缺陷",
+    "缺陷 II"
+   ]
+  },
+  "estratos": {
+   "cerrado": "地层会带你超越无限。在晶格中用「地层」节点解锁（需先突破无限）。",
+   "que": "沙堆流出的沙会填充第 1 层，每一层都向下一层供给。越满越深，压强越高。跨无限时保留。",
+   "total": {
+    "__fnRef": "fcristal.estratos.total"
+   },
+   "velocidad": "本层速度",
+   "velocidadQue": "本层沙粒每分钟的倍数。每个系数都会加快填充。",
+   "aporteQue": "本层为压强增加的量。由于压强按密度乘方，每次崩塌都多值这么多倍。",
+   "aporteCuenta": {
+    "__fnRef": "fcristal.estratos.aporteCuenta"
+   },
+   "estrato": {
+    "__fnRef": "fcristal.estratos.estrato"
+   },
+   "granos": "沙粒",
+   "ritmo": {
+    "__fnRef": "fcristal.estratos.ritmo"
+   },
+   "tope": "被上一层阻滞",
+   "aporte": "增加压强",
+   "abrir": "开放",
+   "sinAbrir": "封闭",
+   "bajar": "↓ 地层",
+   "escena": "地层，自上而下。点按其中一个查看，或使用箭头。",
+   "roca": {
+    "__fnRef": "fcristal.estratos.roca"
+   },
+   "permEfecto": {
+    "__fnRef": "fcristal.estratos.permEfecto"
+   },
+   "presEfecto": {
+    "__fnRef": "fcristal.estratos.presEfecto"
+   },
+   "arriba": "上一层",
+   "abajo": "下一层",
+   "perm": "渗透率",
+   "pres": "压强",
+   "nv": {
+    "__fnRef": "fcristal.estratos.nv"
+   },
+   "permQue": {
+    "__fnRef": "fcristal.estratos.permQue"
+   },
+   "presQue": {
+    "__fnRef": "fcristal.estratos.presQue"
+   }
+  },
+  "red": {
+   "que": "每个节点有四级：琥珀、珊瑚、翡翠、紫罗兰。第一级即可崩塌沙堆并开启相邻节点。",
+   "nivel": {
+    "__fnRef": "fcristal.red.nivel"
+   },
+   "costo": {
+    "__fnRef": "fcristal.red.costo"
+   },
+   "sinComprar": "未购买",
+   "completo": "已完成",
+   "ahora": {
+    "__fnRef": "fcristal.red.ahora"
+   },
+   "comprar": {
+    "__fnRef": "fcristal.red.comprar"
+   },
+   "escena": "晶格：每个节点都是一座沙堆。点按其中一个即可在卡片中查看；滚动或双指缩放，拖动平移。",
+   "bajoHielo": "冰封之下",
+   "sorpresa": "开启后才会显示其效果。",
+   "zoom": "晶格缩放",
+   "zoomPista": "晶格缩放：滚动或双指缩放；拖动平移。双击：适应屏幕。",
+   "nv": {
+    "__fnRef": "fcristal.red.nv"
+   },
+   "ahoraRotulo": "当前：",
+   "siguienteRotulo": "下一级：",
+   "nivel1": "1 级时：",
+   "verNivel": {
+    "__fnRef": "fcristal.red.verNivel"
+   },
+   "enNivel": {
+    "__fnRef": "fcristal.red.enNivel"
+   },
+   "cerrado": "相邻且更靠近记忆的节点达到 1 级后解锁。",
+   "hielo": "冰封之下：随霜解锁。",
+   "requiere": "随突破无限（破裂 1 级）解锁，可越过无限继续推进。",
+   "nodos": {
+    "memoria": [
+     "记忆",
+     "记",
+     {
+      "__fnRef": "fcristal.red.nodos.memoria[2]"
+     }
+    ],
+    "eco": [
+     "回声",
+     "回声",
+     {
+      "__fnRef": "fcristal.red.nodos.eco[2]"
+     }
+    ],
+    "sedimentacion": [
+     "沉­积",
+     "沉",
+     {
+      "__fnRef": "fcristal.red.nodos.sedimentacion[2]"
+     }
+    ],
+    "estratos": [
+     "地层",
+     "层",
+     {
+      "__fnRef": "fcristal.red.nodos.estratos[2]"
+     }
+    ],
+    "defectos": [
+     "缺陷",
+     "缺",
+     {
+      "__fnRef": "fcristal.red.nodos.defectos[2]"
+     }
+    ],
+    "ruptura": [
+     "破裂",
+     "裂",
+     {
+      "__fnRef": "fcristal.red.nodos.ruptura[2]"
+     }
+    ],
+    "compactacion": [
+     "压­实",
+     "压",
+     {
+      "__fnRef": "fcristal.red.nodos.compactacion[2]"
+     }
+    ],
+    "presion": [
+     "压力",
+     "力",
+     {
+      "__fnRef": "fcristal.red.nodos.presion[2]"
+     }
+    ],
+    "engarces": [
+     "插槽",
+     "槽",
+     {
+      "__fnRef": "fcristal.red.nodos.engarces[2]"
+     }
+    ],
+    "cascada_plus": [
+     "连环崩+",
+     "连崩+",
+     {
+      "__fnRef": "fcristal.red.nodos.cascada_plus[2]"
+     }
+    ],
+    "mutacion_plus": [
+     "变异+",
+     "变+",
+     {
+      "__fnRef": "fcristal.red.nodos.mutacion_plus[2]"
+     }
+    ],
+    "inercia": [
+     "惯性",
+     "惯",
+     {
+      "__fnRef": "fcristal.red.nodos.inercia[2]"
+     }
+    ],
+    "cristalografia": [
+     "结晶­学",
+     "晶",
+     {
+      "__fnRef": "fcristal.red.nodos.cristalografia[2]"
+     }
+    ],
+    "eco2": [
+     "回声 II",
+     "回声2",
+     {
+      "__fnRef": "fcristal.red.nodos.eco2[2]"
+     }
+    ],
+    "defectos2": [
+     "缺陷 II",
+     "缺陷2",
+     {
+      "__fnRef": "fcristal.red.nodos.defectos2[2]"
+     }
+    ],
+    "germen": [
+     "种子",
+     "种子",
+     {
+      "__fnRef": "fcristal.red.nodos.germen[2]"
+     }
+    ],
+    "frio": [
+     "寒冷",
+     "寒冷",
+     {
+      "__fnRef": "fcristal.red.nodos.frio[2]"
+     }
+    ],
+    "compactacion2": [
+     "压­实 II",
+     "压实2",
+     {
+      "__fnRef": "fcristal.red.nodos.compactacion2[2]"
+     }
+    ],
+    "sedimento2": [
+     "沉积 II",
+     "沉积2",
+     {
+      "__fnRef": "fcristal.red.nodos.sedimento2[2]"
+     }
+    ],
+    "capilaridad": [
+     "毛细作用",
+     "毛细",
+     {
+      "__fnRef": "fcristal.red.nodos.capilaridad[2]"
+     }
+    ],
+    "abismo": [
+     "深渊",
+     "深渊",
+     {
+      "__fnRef": "fcristal.red.nodos.abismo[2]"
+     }
+    ],
+    "engarces2": [
+     "插槽 II",
+     "插槽2",
+     {
+      "__fnRef": "fcristal.red.nodos.engarces2[2]"
+     }
+    ],
+    "cristalografia2": [
+     "结晶­学 II",
+     "结晶学2",
+     {
+      "__fnRef": "fcristal.red.nodos.cristalografia2[2]"
+     }
+    ],
+    "deshielo": [
+     "融解",
+     "融解",
+     {
+      "__fnRef": "fcristal.red.nodos.deshielo[2]"
+     }
+    ],
+    "ruptura2": [
+     "破裂 II",
+     "破裂2",
+     {
+      "__fnRef": "fcristal.red.nodos.ruptura2[2]"
+     }
+    ]
+   }
+  }
+ },
+ "resumen": {
+  "subtitulo": "第 1 层完成",
+  "tiempo": "游戏时长",
+  "infinitos": "无限次数",
+  "defectos": "缺陷",
+  "avalancha": "最大崩落",
+  "reliquia": "最佳遗物",
+  "descargar": "下载图片",
+  "archivo": "avalancha-layer1.png",
+  "alt": "本局小结，附你的沙堆快照",
+  "capa2": {
+   "subtitulo": "第 2 层完成",
+   "fundiciones": "熔炼次数",
+   "temperatura": "最高温度",
+   "vidrio": "玻璃",
+   "archivo": "avalancha-layer2.png",
+   "alt": "第 2 层小结，附你的沙堆化为等离子体的快照"
+  }
+ },
+ "comunidad": {
+  "discord": "Discord",
+  "itch": "itch.io",
+  "titulo": "感谢游玩！",
+  "texto": "加入 Discord 并在 itch.io 上关注我们：这对我们继续做游戏帮助很大。",
+  "cerrar": "关闭"
+ },
+ "ausencia": {
+  "calculando": "正在结算你离开期间的变化…",
+  "titulo": "你离开期间",
+  "fuera": {
+   "__fnRef": "fausencia.fuera"
+  },
+  "tiempo": {
+   "__fnRef": "fausencia.tiempo"
+  },
+  "regla": {
+   "__fnRef": "fausencia.regla"
+  },
+  "defecto": "处于缺陷中时，离开期间不会推进任何进度",
+  "energia": "能量",
+  "compresiones": {
+   "__fnRef": "fausencia.compresiones"
+  },
+  "seguir": "继续",
+  "sinInfinito": "离线不进行无限：能量会在阈值处等你",
+  "estratos": "地层",
+  "estrato": {
+   "__fnRef": "fausencia.estrato"
+  },
+  "crecio": {
+   "__fnRef": "fausencia.crecio"
+  },
+  "escarcha": {
+   "__fnRef": "fausencia.escarcha"
+  }
+ },
+ "zoom": {
+  "nombre": "沙堆缩放",
+  "pista": "沙堆缩放。双击：适应整座沙堆。"
+ },
+ "sinWebGL": "此浏览器画不出沙堆（缺少 WebGL2）。游戏仍可运行：请换一个浏览器，或开启硬件加速。",
+ "secreto": "???",
+ "sinGuardar": "存档失败。请在「设置」中导出游戏。",
+ "otraPestana": {
+  "titulo": "游戏已在另一个标签页中打开",
+  "texto": "为保护你的存档，只允许一个标签页游玩并保存。",
+  "jugarAca": "在此标签页游玩"
+ },
+ "guardadoRoto": {
+  "titulo": "存档载入失败",
+  "texto": "存档已损坏。备份仍保留在此浏览器中，我们不会删除它。",
+  "empezar": "重新开始",
+  "copiar": "复制损坏的存档",
+  "copiado": "已复制。重新开始前请先妥善保存。",
+  "copiaAMano": "自动复制失败：请手动选中文本并复制。"
+ },
+ "menu": {
+  "abrir": "设置",
+  "estadisticas": "统计",
+  "cerrar": "关闭",
+  "pestanas": {
+   "estadisticas": "统计",
+   "logros": "成就",
+   "ajustes": "设置"
+  },
+  "logros": "成就",
+  "guardarImagen": "保存图片",
+  "ayuda": "帮助"
+ },
+ "foto": {
+  "guardada": "图片已保存",
+  "mandala": "保存你的曼陀罗",
+  "pie": {
+   "__fnRef": "ffoto.pie"
+  }
+ },
+ "estadisticas": {
+  "titulo": "统计",
+  "pestanas": {
+   "produccion": "产出",
+   "valor": "数值",
+   "corridas": "局数",
+   "avalanchas": "崩落",
+   "general": "常规"
+  },
+  "valorV": {
+   "titulo": "每次崩塌价值",
+   "ayuda": "每个来源为崩塌价值 V 增加多少个数量级（log₁₀）。随后密度会将其整体取 ^D 次方。",
+   "fuentes": {
+    "colores": "颜色",
+    "anillos": "环",
+    "cascada": "连环崩",
+    "mutaciones": "变异",
+    "presion": "压力（地层）",
+    "eco": "回声",
+    "escarcha": "霜",
+    "reliquias": "已镶嵌遗物",
+    "defectos": "缺陷"
+   },
+   "reliquias": {
+    "cauce": "引导（至颜色）",
+    "cascada": "连环崩（至 c）",
+    "mutaciones": "变异（至颜色）"
+   }
+  },
+  "energiaPorSegundo": "每秒能量",
+  "ayudaBarra": "每个因子按其对数量级（log10）占用条形空间。",
+  "factores": {
+   "caudal": "流量",
+   "derrumbes": "每粒沙的崩塌数",
+   "ambar": "琥珀",
+   "coral": "珊瑚",
+   "jade": "翡翠",
+   "violeta": "紫罗兰",
+   "anillos": "环",
+   "cascada": "连环崩",
+   "mutaciones": "变异",
+   "presion": "压力",
+   "densidad": "密度",
+   "escarcha": "霜"
+  },
+  "partes": {
+   "base": {
+    "__fnRef": "festadisticas.partes.base"
+   },
+   "niveles": {
+    "__fnRef": "festadisticas.partes.niveles"
+   },
+   "hitos": {
+    "__fnRef": "festadisticas.partes.hitos"
+   },
+   "k": {
+    "__fnRef": "festadisticas.partes.k"
+   },
+   "granos": {
+    "__fnRef": "festadisticas.partes.granos"
+   },
+   "cantidad": {
+    "__fnRef": "festadisticas.partes.cantidad"
+   },
+   "expansion": {
+    "__fnRef": "festadisticas.partes.expansion"
+   },
+   "c": {
+    "__fnRef": "festadisticas.partes.c"
+   },
+   "mutCaudal": {
+    "__fnRef": "festadisticas.partes.mutCaudal"
+   },
+   "mutColores": {
+    "__fnRef": "festadisticas.partes.mutColores"
+   },
+   "escarchaAporte": {
+    "__fnRef": "festadisticas.partes.escarchaAporte"
+   },
+   "exponente": {
+    "__fnRef": "festadisticas.partes.exponente"
+   }
+  },
+  "expandir": {
+   "__fnRef": "festadisticas.expandir"
+  },
+  "numero": "本局",
+  "duracion": "时间",
+  "energia": "能量",
+  "densidad": "密度",
+  "porMinuto": "能量/分",
+  "masRapida": "最快",
+  "sinCorridas": "你还没有压缩过。最近 10 局会显示在这里。",
+  "ultimas": {
+   "__fnRef": "festadisticas.ultimas"
+  },
+  "leyPotencias": "多数很小，少数极大。这就是沙堆的幂律。",
+  "ejeTamano": "每次崩落的崩塌数",
+  "ejeCantidad": "次崩落",
+  "pendiente": {
+   "__fnRef": "festadisticas.pendiente"
+  },
+  "sinAvalanchas": "暂无崩落。",
+  "record": "记录崩落",
+  "mayorCorrida": "本局最大",
+  "contadas": "已统计崩落",
+  "derrumbesPila": "沙堆中的崩塌数",
+  "tiempoTotal": "游玩时长",
+  "tiempoCorrida": "本局",
+  "partida": "自游戏开始以来",
+  "mejorCorrida": "最快一局",
+  "granosTotales": "已落下沙粒",
+  "derrumbesTotales": "崩塌次数",
+  "compresiones": "压缩次数",
+  "graficoEnergia": "能量随时间变化",
+  "ninguna": "—",
+  "derrumbes": "次崩塌"
+ },
+ "logros": {
+  "deTotal": {
+   "__fnRef": "flogros.deTotal"
+  },
+  "titulo": "成就",
+  "capas": {
+   "pila": "沙",
+   "cristalizacion": "结晶",
+   "fuego": "火",
+   "secretos": "秘密"
+  },
+  "bloqueada": {
+   "cristalizacion": "抵达无限",
+   "fuego": "首次熔炼"
+  },
+  "porCapa": "层",
+  "cuenta": {
+   "__fnRef": "flogros.cuenta"
+  },
+  "volver": "返回沙堆",
+  "conseguido": "已解锁",
+  "pendiente": "未解锁",
+  "nuevo": "成就解锁",
+  "recompensa": {
+   "paleta": "调色板",
+   "efecto": "效果",
+   "marco": "边框",
+   "fondo": "背景",
+   "red": "晶格",
+   "especial": "特殊"
+  },
+  "lista": {
+   "derrumbe": [
+    "初次崩塌",
+    {
+     "__fnRef": "flogros.lista.derrumbe[1]"
+    }
+   ],
+   "granos": [
+    {
+     "__fnRef": "flogros.lista.granos[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.granos[1]"
+    }
+   ],
+   "avalancha": [
+    {
+     "__fnRef": "flogros.lista.avalancha[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.avalancha[1]"
+    }
+   ],
+   "colores": [
+    "四色齐备",
+    {
+     "__fnRef": "flogros.lista.colores[1]"
+    }
+   ],
+   "hito": [
+    "首次 ×4",
+    {
+     "__fnRef": "flogros.lista.hito[1]"
+    }
+   ],
+   "anillo": [
+    {
+     "__fnRef": "flogros.lista.anillo[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anillo[1]"
+    }
+   ],
+   "compresion": [
+    "首次压缩",
+    {
+     "__fnRef": "flogros.lista.compresion[1]"
+    }
+   ],
+   "sinAmbar": [
+    "未买琥珀",
+    {
+     "__fnRef": "flogros.lista.sinAmbar[1]"
+    }
+   ],
+   "cascada": [
+    "连环崩满级",
+    {
+     "__fnRef": "flogros.lista.cascada[1]"
+    }
+   ],
+   "mutacion": [
+    "首次变异",
+    {
+     "__fnRef": "flogros.lista.mutacion[1]"
+    }
+   ],
+   "mutaciones": [
+    "变异全满",
+    {
+     "__fnRef": "flogros.lista.mutaciones[1]"
+    }
+   ],
+   "densidad": [
+    {
+     "__fnRef": "flogros.lista.densidad[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.densidad[1]"
+    }
+   ],
+   "anilloGrande": [
+    {
+     "__fnRef": "flogros.lista.anilloGrande[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anilloGrande[1]"
+    }
+   ],
+   "record": [
+    {
+     "__fnRef": "flogros.lista.record[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.record[1]"
+    }
+   ],
+   "infinito": [
+    "无限",
+    {
+     "__fnRef": "flogros.lista.infinito[1]"
+    }
+   ],
+   "llena": [
+    "满溢",
+    {
+     "__fnRef": "flogros.lista.llena[1]"
+    }
+   ],
+   "alud": [
+    "山崩",
+    {
+     "__fnRef": "flogros.lista.alud[1]"
+    }
+   ],
+   "anilloMedio": [
+    {
+     "__fnRef": "flogros.lista.anilloMedio[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anilloMedio[1]"
+    }
+   ],
+   "mandala": [
+    "曼陀罗全满",
+    {
+     "__fnRef": "flogros.lista.mandala[1]"
+    }
+   ],
+   "diez": [
+    {
+     "__fnRef": "flogros.lista.diez[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.diez[1]"
+    }
+   ],
+   "relampago": [
+    "闪电一局",
+    {
+     "__fnRef": "flogros.lista.relampago[1]"
+    }
+   ],
+   "piloto": [
+    "自动驾驶",
+    {
+     "__fnRef": "flogros.lista.piloto[1]"
+    }
+   ],
+   "densidadAlta": [
+    {
+     "__fnRef": "flogros.lista.densidadAlta[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.densidadAlta[1]"
+    }
+   ],
+   "cristal": [
+    "首颗晶体",
+    {
+     "__fnRef": "flogros.lista.cristal[1]"
+    }
+   ],
+   "escarcha": [
+    "初霜",
+    {
+     "__fnRef": "flogros.lista.escarcha[1]"
+    }
+   ],
+   "romper": [
+    "破冰",
+    {
+     "__fnRef": "flogros.lista.romper[1]"
+    }
+   ],
+   "anillo3": [
+    "冰之环",
+    {
+     "__fnRef": "flogros.lista.anillo3[1]"
+    }
+   ],
+   "fatiga": [
+    "力竭",
+    {
+     "__fnRef": "flogros.lista.fatiga[1]"
+    }
+   ],
+   "frontera": [
+    "一粒一粒",
+    {
+     "__fnRef": "flogros.lista.frontera[1]"
+    }
+   ],
+   "inclusion": [
+    "气泡",
+    {
+     "__fnRef": "flogros.lista.inclusion[1]"
+    }
+   ],
+   "vidrio": [
+    "非晶",
+    {
+     "__fnRef": "flogros.lista.vidrio[1]"
+    }
+   ],
+   "finCapa": [
+    "完全结晶",
+    {
+     "__fnRef": "flogros.lista.finCapa[1]"
+    }
+   ],
+   "chispa": [
+    "初火",
+    {
+     "__fnRef": "flogros.lista.chispa[1]"
+    }
+   ],
+   "puntoFusion": [
+    "熔点",
+    {
+     "__fnRef": "flogros.lista.puntoFusion[1]"
+    }
+   ],
+   "fragua": [
+    "锻造",
+    {
+     "__fnRef": "flogros.lista.fragua[1]"
+    }
+   ],
+   "rojoVivo": [
+    "赤热",
+    {
+     "__fnRef": "flogros.lista.rojoVivo[1]"
+    }
+   ],
+   "rojoBlanco": [
+    "白热",
+    {
+     "__fnRef": "flogros.lista.rojoBlanco[1]"
+    }
+   ],
+   "brasero": [
+    "火盆",
+    {
+     "__fnRef": "flogros.lista.brasero[1]"
+    }
+   ],
+   "primerVidrio": [
+    "首块玻璃",
+    {
+     "__fnRef": "flogros.lista.primerVidrio[1]"
+    }
+   ],
+   "soplador": [
+    "吹制者",
+    {
+     "__fnRef": "flogros.lista.soplador[1]"
+    }
+   ],
+   "lava": [
+    "熔岩入脉",
+    {
+     "__fnRef": "flogros.lista.lava[1]"
+    }
+   ],
+   "redArdiente": [
+    "燃烧的晶格",
+    {
+     "__fnRef": "flogros.lista.redArdiente[1]"
+    }
+   ],
+   "sinLimites": [
+    "无拘无束",
+    {
+     "__fnRef": "flogros.lista.sinLimites[1]"
+    }
+   ],
+   "inviernoEterno": [
+    "永冬",
+    {
+     "__fnRef": "flogros.lista.inviernoEterno[1]"
+    }
+   ],
+   "manosLibres": [
+    "解放双手",
+    {
+     "__fnRef": "flogros.lista.manosLibres[1]"
+    }
+   ],
+   "aFondo": [
+    "一路到底",
+    {
+     "__fnRef": "flogros.lista.aFondo[1]"
+    }
+   ],
+   "todoFalla": [
+    "一切失效",
+    {
+     "__fnRef": "flogros.lista.todoFalla[1]"
+    }
+   ],
+   "masAlla": [
+    "超越",
+    {
+     "__fnRef": "flogros.lista.masAlla[1]"
+    }
+   ],
+   "e1000": [
+    "e1000",
+    {
+     "__fnRef": "flogros.lista.e1000[1]"
+    }
+   ],
+   "relampagoFuego": [
+    "闪电",
+    {
+     "__fnRef": "flogros.lista.relampagoFuego[1]"
+    }
+   ],
+   "ignicion": [
+    "点火",
+    {
+     "__fnRef": "flogros.lista.ignicion[1]"
+    }
+   ]
+  },
+  "secretos": "秘密",
+  "secretosLista": {
+   "aFuegoLento": [
+    "慢火慢炖",
+    "在时长超过 3 小时的一轮中熔炼。",
+    "好东西都靠慢炖……"
+   ],
+   "jugarConFuego": [
+    "玩火",
+    "不购买自动运转的火系节点，照常熔炼。",
+    "玩火者……"
+   ],
+   "lenaAlFuego": [
+    "火上浇油",
+    "点按引擎里的余烬 100 次。",
+    "别添柴……"
+   ],
+   "fenix": [
+    "凤凰",
+    "10 分钟内熔炼三次。",
+    "自灰烬中……"
+   ],
+   "hieloYFuego": [
+    "冰与火",
+    "一整轮里把全部热量都投给霜。",
+    "水火不容……"
+   ],
+   "infinitoRapido": [
+    "无限速通",
+    "在 2 小时游玩时间内达到无限。",
+    "早起的鸟儿先得无限。"
+   ],
+   "galleta": [
+    "这不是点点乐",
+    "10 秒内点按沙堆 50 次。",
+    "沙戳得够多，就会变成饼干。"
+   ],
+   "paciencia": [
+    "地质级耐心",
+    "静看沙堆 10 分钟，什么都不碰。",
+    "手指都别抬，看山慢慢长。"
+   ],
+   "anio1987": [
+    "1987",
+    "单次崩落造成 1,987 次以上崩塌。",
+    "每场崩落都有自己的年份。"
+   ],
+   "tormenta": [
+    "完美风暴",
+    "单次崩落是本轮平均值的 300 倍。",
+    "每朵云都有沙做的衬里。"
+   ],
+   "conmutativo": [
+    "交换律",
+    "同一轮里先买珊瑚、再买琥珀。",
+    "顺序无关紧要：沙出来都一样。"
+   ],
+   "minimalista": [
+    "极简主义",
+    "该轮不购买流量，直接压缩。",
+    "造山不必有河。"
+   ],
+   "monocromo": [
+    "单色",
+    "只购买琥珀的一轮里达到 1e12 能量。",
+    "不管怎么切，全是琥珀。"
+   ],
+   "microscopio": [
+    "显微镜",
+    "以最大缩放从头玩到压缩，整轮不断。",
+    "看得太近，就看不见山。"
+   ],
+   "fotografo": [
+    "摄影师",
+    "为曼陀罗拍摄 111 张照片。",
+    "一张照片胜过一千粒沙。"
+   ],
+   "insomnio": [
+    "失眠",
+    "在时钟的 24 个小时里，每个时段都玩过。",
+    "每个时辰都不缺自己那粒沙。"
+   ],
+   "capicua": [
+    "回文",
+    "手动购买后，流量与颜色等级正读反读都相同。",
+    "正着反着，都是同一座沙堆。"
+   ],
+   "volviste": [
+    "欢迎回来",
+    "7 天没打开游戏后再回来。",
+    "小别沙堆更亲人。"
+   ],
+   "borde": [
+    "边缘之上",
+    "持有 1e307 能量，等 10 分钟且不达到无限。",
+    "深渊边上，欲速则不达。"
+   ],
+   "konami": [
+    "Up up down down",
+    "科乐美秘技。",
+    "识途者闭着眼也能走。"
+   ],
+   "arena": [
+    "沙",
+    "输入「sand」（屡试不爽）。",
+    "闭口不沾沙。"
+   ],
+   "firma": [
+    "e",
+    "在制作名单中点按 Exponent 标志。",
+    "每个数字背后都有一个签名。"
+   ],
+   "tempano": [
+    "冰山",
+    "让霜生长 3 小时游玩时间而不击破它。",
+    "静水冻得深。"
+   ],
+   "terco": [
+    "固执",
+    "三次放弃某个缺陷后，再把它清除。",
+    "第四次就成了。"
+   ]
+  },
+  "secretoOculto": "秘密"
+ },
+ "cosmeticos": {
+  "paleta": {
+   "arena": "沙",
+   "brasa": "余烬",
+   "aurora": "极光",
+   "glaciar": "冰川",
+   "ceniza": "灰烬",
+   "musgo": "苔藓",
+   "tinta": "墨",
+   "negativo": "负片",
+   "oroViejo": "古金",
+   "papelViejo": "旧纸",
+   "todoAmbar": "全琥珀",
+   "simetria": "对称",
+   "escarcha": "霜",
+   "vidrio": "玻璃",
+   "plasma": "等离子"
+  },
+  "efecto": {
+   "normal": "单元格颜色",
+   "blanco": "白色闪光",
+   "estela": "长拖影",
+   "chispas": "火花",
+   "cascada": "双波",
+   "relampago": "闪电",
+   "mutante": "变异",
+   "arcoiris": "彩虹",
+   "oro": "金色",
+   "rayo": "电弧",
+   "lupa": "放大镜",
+   "arcoirisVivo": "流动彩虹",
+   "espejo": "镜像拖影",
+   "horizonte": "地平线拖影",
+   "hexagonos": "碎冰",
+   "latido": "心跳",
+   "burbujas": "气泡"
+  },
+  "marco": {
+   "ninguno": "无外框",
+   "fino": "细线",
+   "doble": "双线",
+   "anillos": "环",
+   "orbitas": "轨道",
+   "muescas": "刻度",
+   "denso": "密",
+   "rosa": "罗盘",
+   "infinito": "无限",
+   "galleta": "饼干",
+   "polaroid": "拍立得",
+   "arenaDorada": "金沙",
+   "exponent": "Exponent",
+   "anilloHelado": "冰封之环",
+   "bordesGrano": "颗粒边界",
+   "terco": "固执"
+  },
+  "fondo": {
+   "noche": "夜",
+   "arenaSeca": "干沙",
+   "milimetrado": "方格纸",
+   "desierto": "沙漠之夜",
+   "fractal": "分形",
+   "hielo": "冰",
+   "aurora": "极光",
+   "vacio": "虚空",
+   "grietas": "裂纹",
+   "tempano": "冰山",
+   "brasas": "余烬"
+  },
+  "cursor": {
+   "sistema": "系统",
+   "arena": "沙",
+   "cristal": "晶体",
+   "brasa": "余烬"
+  },
+  "red": {
+   "hielo": "冰晶格",
+   "lava": "熔岩晶格"
+  },
+  "especial": {
+   "lluvia": "输入「sand」时会下沙粒雨"
+  }
+ },
+ "version": {
+  "hay": "版本 2.0：第 2 层「火」已上线。更新后即可游玩",
+  "actualizar": "更新",
+  "rotulo": "版本"
+ },
+ "opciones": {
+  "creditos": [
+   [
+    "制作者",
+    "feli202"
+   ],
+   [
+    "灵感来源",
+    "Antimatter Dimensions and Revolution Idle"
+   ],
+   [
+    "AI",
+    "代码与文案：AI 辅助 · 图形、素材与音乐：由我们制作"
+   ]
+  ],
+  "pestanas": {
+   "aspecto": "外观",
+   "juego": "游戏",
+   "partida": "存档",
+   "teclado": "操作",
+   "creditos": "制作名单"
+  },
+  "cuantos": {
+   "__fnRef": "fopciones.cuantos"
+  },
+  "bloqueadoPor": {
+   "__fnRef": "fopciones.bloqueadoPor"
+  },
+  "enUso": "已装备",
+  "paletaDesc": "沙粒颜色，从最常见的单元格到最稀有的。",
+  "efectoDesc": "崩塌的单元格如何闪烁。悬停可预览。",
+  "marcoDesc": "沙堆外框，用于画面与曼陀罗快照。",
+  "fondo": "背景",
+  "fondoDesc": "沙堆背后显示的内容。",
+  "cursor": "光标",
+  "cursorDesc": "鼠标指针。移到可点按之处会发亮。",
+  "cursorPide": {
+   "arena": "第 0 层全部成就",
+   "cristal": "第 1 层全部成就",
+   "brasa": "点火"
+  },
+  "red": "晶格",
+  "redDesc": "结晶晶格的外观。",
+  "estudio": "工作室",
+  "logoEstudio": "Exponent",
+  "fotoDesc": "按当前状态保存沙堆，并使用所选外框。",
+  "notacionDesc": "大数的书写方式。",
+  "reducirDesc": "减弱沙堆与界面上的动画和闪光：不显示崩塌闪光、云母闪烁与镜头缩放，也不会有自发运动。",
+  "movimiento": "减弱动态",
+  "calmaDesc": "自动购买不再点亮对应行，数字更新更慢。沙堆变色更慢，闪光更暗。",
+  "avisos": "通知",
+  "avisosDesc": "屏幕底部的消息。可关掉不需要的那些。",
+  "tiposAviso": {
+   "revelado": [
+    "有新东西",
+    "出现新系统或新可购项时。"
+   ],
+   "infinito": [
+    "手动无限",
+    "你自己触发的无限所带来的晶体。"
+   ],
+   "auto": [
+    "自动无限",
+    "自动无限带来的晶体，每 30 秒汇总一次。"
+   ],
+   "reliquia": [
+    "替你选的遗物",
+    "当你没及时选择、由规则代选时。"
+   ],
+   "defectos": [
+    "缺陷",
+    "进入、离开或攻克缺陷时。"
+   ],
+   "logros": [
+    "成就",
+    "获得成就时。"
+   ]
+  },
+  "ahorro": "省电模式",
+  "ahorroDesc": "沙堆以 20 fps、半分辨率运行，无光晕与粒子；一分钟无操作后沙堆静止。收益不变。",
+  "fps": "帧率",
+  "fpsDesc": "沙堆的每秒帧数。调低更省电，收益不变。",
+  "daltonismoDesc": "Okabe-Ito 配色，任何色盲类型都易于分辨。",
+  "tuPartida": "你的存档",
+  "guardadoAuto": "每 10 秒自动保存，关闭标签页时也会保存。",
+  "exportarDesc": "把存档复制成文本，用于备份或转移到其他设备。",
+  "importarDesc": "粘贴导出的存档，从那里继续。",
+  "zonaPeligro": "从头开始",
+  "borrarDesc": "删除整个存档：沙堆、成就与历史。设置会保留。",
+  "aspecto": "沙堆外观",
+  "paleta": "配色",
+  "efecto": "崩落特效",
+  "marco": "沙堆外框",
+  "foto": "拍摄曼陀罗快照",
+  "archivoFoto": "avalancha-mandala.png",
+  "masConLogros": "成就可解锁更多配色、特效与外框。",
+  "daltonismoManda": "已开启色盲配色，沙堆会使用它。",
+  "notacion": "记数法",
+  "idioma": "语言",
+  "idiomaDesc": "更改后会重新载入页面，游戏会先自动存档。",
+  "idiomas": {
+   "es": "Español",
+   "en": "English",
+   "zh": "中文"
+  },
+  "volumen": "主音量",
+  "volumenDesc": "首次点按或按键后才会发声。",
+  "volumenes": {
+   "volEfectos": [
+    "音效",
+    "沙粒、崩落、购买与和弦。"
+   ],
+   "volMusica": [
+    "音乐",
+    "每种颜色叠加一层。"
+   ]
+  },
+  "daltonismo": "色盲配色",
+  "partida": "存档",
+  "guardarAhora": "立即存档",
+  "guardado": "已存档。",
+  "exportar": "导出",
+  "exportado": "已复制到剪贴板，请妥善保存。",
+  "reportar": "报告问题",
+  "reportarDesc": "复制你的存档、游戏版本和最近的错误，粘贴到 Discord 的问题反馈频道。",
+  "reportado": "已复制。请粘贴到 Discord 的 #bugs 频道，并说明当时的情况：",
+  "reportadoSinCopiar": "复制这段文字并粘贴到 Discord 的 #bugs 频道，说明当时的情况：",
+  "reporteEncabezado": {
+   "__fnRef": "fopciones.reporteEncabezado"
+  },
+  "reporteErrores": "最近的错误：",
+  "reportePartida": "存档（已导出）：",
+  "copias": "自动备份",
+  "copiasDesc": "你最近 3 次存档（每分钟最多一次）。若出了问题，可恢复到其中一份。",
+  "copiaDe": {
+   "__fnRef": "fopciones.copiaDe"
+  },
+  "recuperar": "恢复",
+  "recuperarConfirma": "当前存档会被备份替换，原存档保留为「上一次存档」，随时可取回。",
+  "estadisticas": "发送匿名统计",
+  "estadisticasDesc": "只发送游戏里程碑（首次无限、每个缺陷……）和你的游玩时长，不含 cookie，不含个人信息。",
+  "estadisticasDnt": "浏览器请求不被追踪（Do Not Track）：不会发送任何内容。",
+  "privacidad": "隐私",
+  "privacidadLink": "隐私政策",
+  "exportadoSinCopiar": "复制这段文字并妥善保存。",
+  "importar": "导入",
+  "pegar": "在此粘贴导出的存档",
+  "importarMal": "这段文字不是有效的存档。",
+  "noSeEscribio": "没能写入浏览器存储，游戏未受影响。",
+  "importarConfirma": {
+   "__fnRef": "fopciones.importarConfirma"
+  },
+  "descPartida": {
+   "__fnRef": "fopciones.descPartida"
+  },
+  "reemplazar": "替换我的游戏",
+  "cancelar": "取消",
+  "borrar": "删除存档",
+  "borrarConfirma": "删除你的存档？所有进度都会丢失，设置会保留。",
+  "borrarSi": "确认删除",
+  "borrarConfirma2": "最后确认：此操作不可撤销。",
+  "borrarDefinitivo": "永久删除",
+  "teclado": "键盘",
+  "teclas": [
+   [
+    "Space",
+    "撒一把沙"
+   ],
+   [
+    "M",
+    "全部购买"
+   ],
+   [
+    "C",
+    "压缩"
+   ],
+   [
+    "Tab",
+    "在界面中移动"
+   ],
+   [
+    "L",
+    "成就"
+   ],
+   [
+    "E",
+    "统计"
+   ],
+   [
+    "A",
+    "设置"
+   ],
+   [
+    "P",
+    "保存沙堆图片"
+   ],
+   [
+    "H",
+    "玩法说明"
+   ],
+   [
+    "Esc",
+    "返回沙堆"
+   ]
+  ]
+ },
+ "revelado": {
+  "derrumbes": "单元格积到 4 颗沙粒就会崩塌，每次崩塌都会产生能量。",
+  "tienda": "流量：每秒沙粒更多，崩塌也更多。",
+  "color0": "琥珀：3 颗沙粒的单元格更值钱了。",
+  "color1": "珊瑚：2 颗沙粒的单元格更值钱了。",
+  "color2": "翡翠：空单元格更值钱了。",
+  "color3": "紫罗兰：1 颗沙粒的单元格最稀有，现在更值钱了。",
+  "anillos": "环：沙堆的沙粒每次翻倍，一切都更值一点。",
+  "compresion": "压缩：达成目标后，就能压缩沙堆。",
+  "cascada": "连环崩：大规模崩落的收益超过它的规模。",
+  "mutaciones": "变异：压缩后依然保留的升级。",
+  "cristales_s": "温度里程碑：每秒获得上次无限时的晶体。",
+  "auto_compresion_auto": "自动压缩：沙堆到达目标时会自行压缩。"
+ },
+ "autocompradores": {
+  "__fnRef": "fautocompradores"
+ },
+ "ayuda": {
+  "titulo": "帮助",
+  "que": "这是什么",
+  "desbloqueo": "解锁方式",
+  "siempre": "开局即可",
+  "como": "运作方式",
+  "numeros": "关键数值",
+  "consejo": "提示",
+  "bloqueada": "你还没发现它。解锁之后，就能在这里看到它的运作方式。",
+  "volver": "机制",
+  "descubiertas": {
+   "__fnRef": "fayuda.descubiertas"
+  },
+  "m": {
+   "pila": {
+    "titulo": "沙堆",
+    "req": {
+     "__fnRef": "fayuda.m.pila.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.pila.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.pila.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.pila.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.pila.consejo"
+    }
+   },
+   "caudal": {
+    "titulo": "流量",
+    "req": {
+     "__fnRef": "fayuda.m.caudal.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.caudal.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.caudal.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.caudal.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.caudal.consejo"
+    }
+   },
+   "colores": {
+    "titulo": "颜色",
+    "req": {
+     "__fnRef": "fayuda.m.colores.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.colores.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.colores.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.colores.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.colores.consejo"
+    }
+   },
+   "anillos": {
+    "titulo": "环",
+    "req": {
+     "__fnRef": "fayuda.m.anillos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.anillos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.anillos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.anillos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.anillos.consejo"
+    }
+   },
+   "compresion": {
+    "titulo": "压缩",
+    "req": {
+     "__fnRef": "fayuda.m.compresion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.compresion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.compresion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.compresion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.compresion.consejo"
+    }
+   },
+   "cascada": {
+    "titulo": "连环崩",
+    "req": {
+     "__fnRef": "fayuda.m.cascada.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cascada.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cascada.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cascada.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cascada.consejo"
+    }
+   },
+   "mutaciones": {
+    "titulo": "变异",
+    "req": {
+     "__fnRef": "fayuda.m.mutaciones.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.mutaciones.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.mutaciones.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.mutaciones.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.mutaciones.consejo"
+    }
+   },
+   "auto": {
+    "titulo": "自动购买器",
+    "req": {
+     "__fnRef": "fayuda.m.auto.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.auto.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.auto.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.auto.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.auto.consejo"
+    }
+   },
+   "infinito": {
+    "titulo": "无限",
+    "req": {
+     "__fnRef": "fayuda.m.infinito.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.infinito.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.infinito.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.infinito.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.infinito.consejo"
+    }
+   },
+   "offline": {
+    "titulo": "离线",
+    "req": {
+     "__fnRef": "fayuda.m.offline.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.offline.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.offline.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.offline.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.offline.consejo"
+    }
+   },
+   "cristales": {
+    "titulo": "晶体",
+    "req": {
+     "__fnRef": "fayuda.m.cristales.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cristales.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cristales.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cristales.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cristales.consejo"
+    }
+   },
+   "red": {
+    "titulo": "晶格",
+    "req": {
+     "__fnRef": "fayuda.m.red.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.red.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.red.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.red.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.red.consejo"
+    }
+   },
+   "relicario": {
+    "titulo": "遗物匣",
+    "req": {
+     "__fnRef": "fayuda.m.relicario.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.relicario.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.relicario.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.relicario.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.relicario.consejo"
+    }
+   },
+   "automat": {
+    "titulo": "自动化",
+    "req": {
+     "__fnRef": "fayuda.m.automat.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.automat.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.automat.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.automat.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.automat.consejo"
+    }
+   },
+   "estratos": {
+    "titulo": "地层",
+    "req": {
+     "__fnRef": "fayuda.m.estratos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.estratos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.estratos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.estratos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.estratos.consejo"
+    }
+   },
+   "romper": {
+    "titulo": "突破无限",
+    "req": {
+     "__fnRef": "fayuda.m.romper.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.romper.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.romper.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.romper.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.romper.consejo"
+    }
+   },
+   "defectos": {
+    "titulo": "缺陷",
+    "req": {
+     "__fnRef": "fayuda.m.defectos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.defectos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.defectos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.defectos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.defectos.consejo"
+    }
+   },
+   "escarcha": {
+    "titulo": "霜",
+    "req": {
+     "__fnRef": "fayuda.m.escarcha.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.escarcha.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.escarcha.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.escarcha.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.escarcha.consejo"
+    }
+   },
+   "pulido": {
+    "titulo": "打磨",
+    "req": {
+     "__fnRef": "fayuda.m.pulido.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.pulido.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.pulido.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.pulido.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.pulido.consejo"
+    }
+   },
+   "fundicion": {
+    "titulo": "熔炼",
+    "req": {
+     "__fnRef": "fayuda.m.fundicion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fundicion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fundicion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fundicion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fundicion.consejo"
+    }
+   },
+   "temperatura": {
+    "titulo": "温度",
+    "req": {
+     "__fnRef": "fayuda.m.temperatura.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.temperatura.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.temperatura.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.temperatura.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.temperatura.consejo"
+    }
+   },
+   "temple": {
+    "titulo": "淬火",
+    "req": {
+     "__fnRef": "fayuda.m.temple.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.temple.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.temple.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.temple.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.temple.consejo"
+    }
+   },
+   "motor": {
+    "titulo": "余烬引擎",
+    "req": {
+     "__fnRef": "fayuda.m.motor.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.motor.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.motor.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.motor.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.motor.consejo"
+    }
+   },
+   "red_fuego": {
+    "titulo": "火晶格",
+    "req": {
+     "__fnRef": "fayuda.m.red_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.red_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.red_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.red_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.red_fuego.consejo"
+    }
+   },
+   "esquirlas_fuego": {
+    "titulo": "霜的购买项",
+    "req": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.consejo"
+    }
+   },
+   "horno": {
+    "titulo": "窑与玻璃",
+    "req": {
+     "__fnRef": "fayuda.m.horno.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.horno.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.horno.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.horno.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.horno.consejo"
+    }
+   },
+   "lecho": {
+    "titulo": "无尽底床",
+    "req": {
+     "__fnRef": "fayuda.m.lecho.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.lecho.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.lecho.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.lecho.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.lecho.consejo"
+    }
+   },
+   "desborde": {
+    "titulo": "溢出与蜕变",
+    "req": {
+     "__fnRef": "fayuda.m.desborde.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.desborde.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.desborde.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.desborde.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.desborde.consejo"
+    }
+   },
+   "escarcha_eterna": {
+    "titulo": "永恒之霜",
+    "req": {
+     "__fnRef": "fayuda.m.escarcha_eterna.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.escarcha_eterna.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.escarcha_eterna.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.escarcha_eterna.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.escarcha_eterna.consejo"
+    }
+   },
+   "relicario_fuego": {
+    "titulo": "火焰遗物匣",
+    "req": {
+     "__fnRef": "fayuda.m.relicario_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.relicario_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.relicario_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.relicario_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.relicario_fuego.consejo"
+    }
+   },
+   "cargas": {
+    "titulo": "缺陷层级",
+    "req": {
+     "__fnRef": "fayuda.m.cargas.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cargas.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cargas.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cargas.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cargas.consejo"
+    }
+   },
+   "fusion": {
+    "titulo": "无限融合",
+    "req": {
+     "__fnRef": "fayuda.m.fusion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fusion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fusion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fusion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fusion.consejo"
+    }
+   },
+   "fundicion_auto": {
+    "titulo": "自动熔炼",
+    "req": {
+     "__fnRef": "fayuda.m.fundicion_auto.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fundicion_auto.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fundicion_auto.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fundicion_auto.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fundicion_auto.consejo"
+    }
+   },
+   "cristales_s": {
+    "titulo": "每秒晶体",
+    "req": {
+     "__fnRef": "fayuda.m.cristales_s.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cristales_s.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cristales_s.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cristales_s.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cristales_s.consejo"
+    }
+   },
+   "flujo": {
+    "titulo": "流量与瓶颈",
+    "req": {
+     "__fnRef": "fayuda.m.flujo.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.flujo.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.flujo.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.flujo.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.flujo.consejo"
+    }
+   },
+   "hitos": {
+    "titulo": "熔炼里程碑",
+    "req": {
+     "__fnRef": "fayuda.m.hitos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.hitos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.hitos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.hitos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.hitos.consejo"
+    }
+   },
+   "bifurcaciones": {
+    "titulo": "分支：火或冰",
+    "req": {
+     "__fnRef": "fayuda.m.bifurcaciones.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.bifurcaciones.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.bifurcaciones.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.bifurcaciones.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.bifurcaciones.consejo"
+    }
+   },
+   "optica": {
+    "titulo": "光学",
+    "req": {
+     "__fnRef": "fayuda.m.optica.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.optica.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.optica.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.optica.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.optica.consejo"
+    }
+   },
+   "ignicion": {
+    "titulo": "点燃",
+    "req": {
+     "__fnRef": "fayuda.m.ignicion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.ignicion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.ignicion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.ignicion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.ignicion.consejo"
+    }
+   }
+  }
+ },
+ "guia": {
+  "indicador": {
+   "tienda": "在这里提升流量。悬停或长按任意项可查看其作用。",
+   "color0": "琥珀在此。每级让含 3 颗沙粒的单元格更值钱。",
+   "color1": "珊瑚在此。每级让含 2 颗沙粒的单元格更值钱。",
+   "color2": "翡翠在此。每级让空单元格更值钱。",
+   "color3": "紫罗兰在此：最稀有的颜色，也最强。",
+   "anillos": "你的环以及它们倍增什么，就在这里。",
+   "compresion": "你的压缩目标。沙堆外圈的环显示进度。",
+   "cascada": "新页签：连环崩。",
+   "mutaciones": "新页签：变异，永不丢失。",
+   "auto_compresion_auto": "开启后，沙堆会在达标时自行压缩。",
+   "c1_cristales": "你的晶体：每次无限都给你更多。把它们花在晶格与地层上。",
+   "c1_relicario": "每次无限都会留下一件遗物，承载该轮的沙堆。选择它的作用：三件相同会融合，只有已镶嵌的才产生效果。",
+   "c1_red": "每个节点有四层。第一层使其崩塌，并唤醒相邻节点。",
+   "c1_romper": "你打破了无限：能量继续增长，越过 1e308 越远，晶体越多。无限收益最高时它会发光。超过 1e308 后升级更贵（∞），且现在可在晶格中开启地层。",
+   "c1_estratos": "超越无限：地层从下方挤压沙堆，每次崩塌都更值钱。你开启的每层地层都满载而来，替你解开卡点。",
+   "c1_automat": "在这里设置所有自动项：各自动购买多久买一次、何时压缩、何时进入无限。",
+   "c1_defectos": "缺陷是规则被破坏的无限。达标后奖励永久保留。它们按顺序推进，随时可退出。",
+   "c1_escarcha": "霜会自行生长至其破碎点，生长期间倍增产出来。到顶后破碎它：给予碎片并重新开始（不破碎则停在顶部，你不会损失）。碎片可购买生长（更快到顶）、光泽（倍率更高）与阈值（上限更高、碎片更多）。",
+   "c1_anillo3": "第 3 环已解冻：十二个新节点。有几个让霜增长，解冻替你击碎它，缺陷 II 再开出四个缺陷。",
+   "c1_pulido": "用碎片可以打磨：点按一件遗物，无需融合即可将它提升一个颜色等级。若它已镶嵌，则留在原位。",
+   "c1_defectos2": "缺陷 II：四个更难的新缺陷。它们随第 3 环的缺陷 II 节点逐个开启。",
+   "c2_fundicion": "熔炼：本局拥有 1e308 晶体时，可将沙与结晶熔解为余烬，余烬永久保留。",
+   "c2_calor_pila": "沙堆的崩落会加热引擎：越大越热。此数值表示当前的升温速度。",
+   "c2_liberaciones": "借助火节点，连环崩、变异或压缩可越过上限：每多一级收益递减，但没有天花板。",
+   "c2_motor": "当前温度随崩落上升，趋向由余烬决定的平衡值。最高温度永不下降，并计入密度。",
+   "c2_reparto": "把热量分给各扇区：每个扇区按所得比例加成自己的系统。没有完美分配，看哪里卡住就调哪里。",
+   "c2_temple": "加热或冷却：冷却时热量进入霜。每次从热到冷的完整循环都会给予淬火。",
+   "c2_flujo": "流量显示每种货币每秒的来源与去向。上方的「卡住你的是什么」会告诉你现在该做什么。",
+   "c2_hitos": "熔炼里程碑：每完成若干次熔炼便永久获得一项奖励，通常是新的自动化。",
+   "c2_bif": "部分火节点会分叉：淬火开启它们的冰侧。选择火或冰；每局开始时切换免费。",
+   "c2_camino": "通往点火之路：本层的目标是把最高温度提升到点火。标记显示沿途开启的内容。",
+   "c2_brasas": "第五格是节点的火：节点满级后，用余烬点燃它。点燃后永久保持。",
+   "c2_conexiones": "此栏说明本界面的来源与去处。悬停或长按标签即可看到具体数值。",
+   "c2_relicario": "自熔炼起，遗物匣会自动运作：替你融合并装上最好的遗物。",
+   "c2_horno": "最底层是窑炉，第 9 地层：借引擎的热量熔解玻璃，用于支付自身升级与光学。",
+   "c2_optica": "光学：带等级的玻璃构件。放大镜聚焦热量，棱镜强化颜色，镜子复制一份火，透镜在冷却时留住热量。",
+   "c2_escarcha": "永恒之霜：不再破碎。它永久增长并每秒产出碎片；冷却引擎能让它长得更快。",
+   "c2_giro": "第 4、5 阶各有变数：第 4 阶叠加搭档的规则，第 5 阶叠加一条热规则。它们提供光学等级与淬火升级。"
+  },
+  "auto": "此开关用于开启或关闭自动购买。",
+  "cerrar": "关闭",
+  "verAyuda": "查看帮助",
+  "ahora": {
+   "__fnRef": "fguia.ahora"
+  },
+  "proximo": {
+   "__fnRef": "fguia.proximo"
+  },
+  "conCompresion": {
+   "__fnRef": "fguia.conCompresion"
+  },
+  "proximoAnillo": {
+   "__fnRef": "fguia.proximoAnillo"
+  },
+  "produccion": "每秒能量",
+  "queColor": {
+   "__fnRef": "fguia.queColor"
+  },
+  "que": {
+   "caudal": "沙堆中心每秒落下的沙粒。沙粒越多，崩塌越多。",
+   "cascada": "按沙堆的沙粒数相乘：大沙堆的产出超过它的体积。",
+   "mut_caudal": "每局流量更多。压缩时保留。",
+   "mut_colores": "乘以每次崩塌的价值。压缩时保留。",
+   "mut_expansion": "每环再乘一点。压缩时保留。",
+   "mut_cascada": "让连环崩更强，需至少一级。压缩时保留。",
+   "energia": "沙堆中的崩塌产生它。一切都用它购买。",
+   "produccion": "每秒沙粒 × 每粒崩塌 × 每次崩塌价值，再取密度的幂。",
+   "produccionSinDensidad": "每秒沙粒 × 每粒崩塌 × 每次崩塌价值。",
+   "densidad": "压缩提供的指数。它作用于每次崩塌的价值，因此每项升级都更有分量。",
+   "anillos": "沙堆每多一倍沙粒便获得一环，万物价值也随之微涨。",
+   "escala": "屏幕上的沙堆已满：你看到的每粒沙代表真实沙堆中的许多粒。",
+   "comprimir": "重置沙堆以换取密度。失去能量、沙粒与等级；保留颜色、变异与自动购买。",
+   "auto": "每秒购买你买得起的全部等级。点按可开启或关闭。",
+   "sismografo": "每个尖峰是沙堆的一次崩落，采用对数刻度：尖峰高一倍，崩塌远不止一倍。"
+  },
+  "factor": {
+   "caudal": "每秒落下的沙粒。",
+   "derrumbes": "每粒沙引发多少次崩塌：随沙堆中的沙粒数增长。",
+   "color": "该颜色对每次崩塌价值的乘数。",
+   "anillos": "沙堆每翻倍一次便再增加一点。",
+   "cascada": "大沙堆的奖励。",
+   "mutaciones": "流量与颜色变异。",
+   "presion": "地层的压力：越满越深，每次崩塌越值钱。",
+   "densidad": "该指数带来的加成：每次崩塌价值取密度的幂。"
+  },
+  "aporta": {
+   "__fnRef": "fguia.aporta"
+  },
+  "cifra": {
+   "record": "整局游戏中，屏幕沙堆里崩塌次数最多的一次崩落。",
+   "mayorCorrida": "自上次压缩以来最大的一次崩落。",
+   "contadas": "计入直方图的每一次崩落。",
+   "derrumbesPila": "屏幕沙堆中的崩塌次数。真实沙堆要多得多。",
+   "tiempoTotal": "游玩时长，含离线时间。",
+   "tiempoCorrida": "距上次压缩的时间。",
+   "partida": "开局以来的真实时间。",
+   "mejorCorrida": "以压缩结束的最短一局（不计第一次）。",
+   "compresiones": "你压缩沙堆的次数。",
+   "granosTotales": "落下的每一粒沙：流量与零散所得。",
+   "derrumbesTotales": "整局游戏真实沙堆中的崩塌总数。"
+  },
+  "titulo": "运作方式",
+  "curiosos": "深入原理",
+  "v": {
+   "nivel": "等级",
+   "mut": "变异",
+   "anillos": "环",
+   "comp": "压缩",
+   "expansion": "扩张"
+  },
+  "c1": {
+   "abre": "等级 1 时更靠近记忆的相邻项",
+   "multRed": "倍率 = 破裂 + 结晶学 + 结晶学 II × 已完成缺陷数",
+   "costoRed": "10^(环基数 + 环步长 × L)",
+   "cauce": {
+    "__fnRef": "fguia.c1.cauce"
+   },
+   "presion": {
+    "__fnRef": "fguia.c1.presion"
+   },
+   "gamma": {
+    "__fnRef": "fguia.c1.gamma"
+   },
+   "anillo": {
+    "__fnRef": "fguia.c1.anillo"
+   },
+   "completos": {
+    "__fnRef": "fguia.c1.completos"
+   },
+   "fusion": "3 个相同的 n 级 → 1 个 n + 1 级（n 级 = 3ⁿ 琥珀）",
+   "engarces": {
+    "__fnRef": "fguia.c1.engarces"
+   },
+   "porMinuto": {
+    "__fnRef": "fguia.c1.porMinuto"
+   },
+   "proximo": {
+    "__fnRef": "fguia.c1.proximo"
+   },
+   "todos": "八个已全部开启",
+   "intervalo": {
+    "__fnRef": "fguia.c1.intervalo"
+   },
+   "espera": "到账即触发；开启突破无限后，则在晶体乘以 N 时或在 X 晶体时触发",
+   "gEsc": {
+    "__fnRef": "fguia.c1.gEsc"
+   },
+   "aporteEsc": "log₁₀ V + m × logX · m = 闪光",
+   "frenoEsc": {
+    "__fnRef": "fguia.c1.frenoEsc"
+   },
+   "romperEsc": {
+    "__fnRef": "fguia.c1.romperEsc"
+   }
+  },
+  "rotulo": {
+   "roto": "打破无限时的晶体（log₁₀）",
+   "blando": "软上限",
+   "softcap": "超过 1e308 的升级",
+   "caudal": "每秒沙粒",
+   "costo": "下一级的花费",
+   "produccion": "每秒能量",
+   "mult": "倍率",
+   "anillos": "环",
+   "multAnillos": "环倍率",
+   "proximoAnillo": "下一个环",
+   "densidad": "密度",
+   "meta": "下一个目标",
+   "c": "连环崩强度",
+   "derrumbes": "每粒沙引发的崩塌次数",
+   "total": "逐颗投入 N 粒沙产生的崩塌",
+   "cristales": "下次无限得到的晶体",
+   "multRed": "晶格倍率（log₁₀）",
+   "totales": "晶体总数",
+   "anillo": "节点的环",
+   "costoRed": "L 级的花费",
+   "abre": "解锁于",
+   "completos": "已完成的节点",
+   "efectoRel": "n 级遗物的效果",
+   "fusion": "融合",
+   "engarces": "插槽",
+   "pulido": "抛光（单一颜色，用碎片）",
+   "presion": "压力",
+   "velocidad": "地层 1 的局部速度",
+   "abrir": "地层 k 开启时",
+   "proximo": "下一个地层",
+   "intervalo": "自动购买器间隔",
+   "memoria": "记忆",
+   "infinitoAuto": "自动无限",
+   "gEsc": "每秒生长",
+   "aporteEsc": "增加到 V",
+   "frenoEsc": "临界点",
+   "romperEsc": "打破"
+  },
+  "granosUnidad": {
+   "__fnRef": "fguia.granosUnidad"
+  },
+  "derrumbesUnidad": {
+   "__fnRef": "fguia.derrumbesUnidad"
+  },
+  "sinMetas": "没有剩余目标：沙堆会自行达到无限。",
+  "autoEn": {
+   "__fnRef": "fguia.autoEn"
+  },
+  "compresionAuto": "自动压缩",
+  "derrumbesTitulo": {
+   "__fnRef": "fguia.derrumbesTitulo"
+  },
+  "derrumbesTexto": "沙粒从中心进入，但沙堆最终必须保持稳定：进来的沙粒都会向外扩散到边缘。沙堆是一个圆盘，面积随 G 增长，所以每颗新沙粒推动的崩塌会波及整个圆盘，而这也随 G 增长。逐颗投入 N 粒沙，崩塌总数是 N 的抛物线；它的导数就是每颗新沙粒带来的崩塌。",
+  "potenciasTitulo": "为什么几乎所有崩落都很小？",
+  "potenciasTexto": "沙堆恰好停在崩塌边缘，自行稳定下来：物理学家称之为临界状态。一粒沙可能什么都不推动，也可能引发整座沙堆的崩落，而且没有典型规模。这就是为什么你的直方图在对数坐标下几乎是一条直线：幂律。",
+  "potenciasFormula": "大小为 s 的崩落 ∝ s^−τ",
+  "ordenTitulo": "为什么顺序无关紧要？",
+  "ordenTexto": "如果两个单元格即将崩塌，先塌哪一个都无所谓：一次崩塌只会给相邻格添加沙粒，而不稳定的单元格在轮到自己之前始终不稳定。你最终会得到完全相同的沙堆和相同的崩塌次数。这就是它被称作阿贝尔的原因，就像 a + b = b + a 这类运算。游戏利用了这一点：它按最快的顺序崩塌，结果却一样。",
+  "mini": {
+   "titulo": "试试看",
+   "ayuda": "点按一个单元格放下一粒沙。每次崩塌都以慢动作播放。在一次崩落中途再放下几粒：无论顺序如何，最终结果都一样。",
+   "pila": "一个 15×15 的迷你沙堆。点按单元格放下一粒沙；用键盘时，按 Enter 在中心放下一粒。",
+   "derrumbes": {
+    "__fnRef": "fguia.mini.derrumbes"
+   },
+   "caidos": {
+    "__fnRef": "fguia.mini.caidos"
+   },
+   "reiniciar": "重置"
+  }
+ },
+ "debug": {
+  "titulo": "调试",
+  "velocidad": "速度",
+  "darEnergia": "给予能量",
+  "casiInfinito": "能量至 1e307（接近无限）",
+  "darCristales": "晶体 ×10（+10）",
+  "listaDefectos": "为缺陷做好准备（1.1 中期）",
+  "listaDefectos2": "为缺陷 II 做好准备（1.2）",
+  "finCapa": "第 1 层结束",
+  "infinitoYa": "立即达到无限",
+  "saltar": "跳转到压缩",
+  "ir": "开始",
+  "exportar": "导出状态（JSON）",
+  "caudalMas": "流量 +1 级",
+  "pilaA": {
+   "__fnRef": "fdebug.pilaA"
+  },
+  "pilaLlena": "填满沙堆（圆形）",
+  "avalancha": "大型崩落",
+  "borrar": "删除存档",
+  "nivelColores": "颜色级别（0 = 真实）",
+  "fps": "fps",
+  "peorCuadro": "最差帧（ms）",
+  "granosSeg": "沙堆中的沙粒/秒",
+  "derrumbesSeg": "崩塌/秒",
+  "workerMs": "工作线程（每秒毫秒）",
+  "cuadroMs": "主线程（每帧毫秒）",
+  "grabar": "录制 9:16 短片",
+  "grabarTodo": "全部",
+  "grabando": {
+   "__fnRef": "fdebug.grabando"
+  },
+  "convirtiendo": "正在转换为 MP4…",
+  "grabado": {
+   "__fnRef": "fdebug.grabado"
+  },
+  "falloClip": {
+   "__fnRef": "fdebug.falloClip"
+  }
+ },
+ "clips": {
+  "lema": "一款增量沙堆游戏",
+  "regla": [
+   "1 条规则。",
+   "4 粒沙就崩塌。"
+  ],
+  "avalancha": [
+   "多了一粒……",
+   "……然后整个塌下来。",
+   "任何一粒都能引发。"
+  ],
+  "compresion": [
+   "压缩。",
+   "重新开始。",
+   "更强。"
+  ],
+  "infinito": {
+   "compresion": {
+    "__fnRef": "fclips.infinito.compresion"
+   },
+   "fin": "你达到了无限"
+  },
+  "unica": [
+   "每座沙堆都独一无二。",
+   "同样的规则。全新的形状。"
+  ]
+ },
+ "instalar": {
+  "titulo": "将 Avalancha 安装为应用",
+  "texto": "它从主屏幕以全屏打开，和任何应用一样，没有浏览器栏。",
+  "instalar": "安装",
+  "ahoraNo": "稍后",
+  "cerrar": "关闭",
+  "iosPaso1": [
+   "点按",
+   "分享",
+   "在 Safari 底部（iPad 上在顶部）。"
+  ],
+  "iosPaso2": [
+   "选择",
+   "添加到主屏幕",
+   "并用「添加」确认。"
+  ],
+  "otro": "打开浏览器菜单（⋮ 或 ☰），选择「安装应用」或「添加到主屏幕」。如果没有，请在 Android 上试试 Chrome 或 Edge，在 iPhone 上试试 Safari。",
+  "itch": "为了安装它，游戏会打开自己的页面（feli202.github.io），并带上你的存档。安装选项在那里提供。",
+  "itchBoton": "安装为应用",
+  "itchPreparando": "正在准备你的存档…",
+  "manualTitulo": "你的存档太大，没法通过链接传送。请手动迁移：",
+  "manual": [
+   "复制你的存档代码。",
+   "打开游戏页面。",
+   "在那里：设置 → 存档 → 导入，粘贴代码并导入。"
+  ],
+  "copiar": "复制代码",
+  "copiado": "已复制",
+  "abrir": "打开 feli202.github.io",
+  "bloqueado": "浏览器拦下了新页面。请手动迁移你的存档：",
+  "iosCopiar": [
+   "复制",
+   "你的存档",
+   "：已安装的应用从空白开始，会向你索要它。"
+  ],
+  "copiarPartida": "复制存档",
+  "copiada": "已复制",
+  "ajustes": "安装为应用",
+  "ajustesDesc": "从手机或电脑的主屏幕全屏游玩。"
+ },
+ "pase": {
+  "preguntaSafari": "载入你的 Safari 存档？",
+  "textoSafari": "已安装的应用和 Safari 各自保留独立的存档。请选择在应用中保留哪一个。",
+  "deSafari": "来自 Safari",
+  "cargarSafari": "载入 Safari 存档",
+  "traerTitulo": "你之前在 Safari 里玩吗？",
+  "traerTexto": "在 iPhone 上，已安装的应用与 Safari 的存档彼此独立。要继续：在 Safari 中，设置 → 存档 → 导出（或安装指南里的「复制存档」）。然后在这里粘贴。",
+  "traerPegar": "按住，然后粘贴",
+  "traerCargar": "载入",
+  "traerNueva": "从头开始",
+  "traerMal": "这不是存档。请从 Safari 重新复制，并把全部内容粘贴过来。",
+  "pregunta": "载入你的 itch.io 存档？",
+  "texto": "有一个存档来自 itch.io。itch.io 上的存档和本页面的存档是分开的：请选择在这里保留哪一个。",
+  "esta": "这一个",
+  "itch": "来自 itch.io",
+  "sinPartida": "没有存档",
+  "tiempo": "游玩时长",
+  "energia": "能量",
+  "cristales": "晶体总数",
+  "cargar": "载入 itch.io 存档",
+  "quedarme": "保留这一个",
+  "respaldo": "替换之前会保留这一个的副本：可在设置 → 存档 中取回。",
+  "fallo": "没能载入 itch.io 存档",
+  "motivos": {
+   "formato": "链接被截断了，或者它不是存档。",
+   "corrupto": "代码在传输中损坏了（校验和不匹配）。",
+   "nueva": "该存档来自更新版本的游戏。请更新此页面（重新加载）后重试。",
+   "invalida": "这段代码里没有本游戏能读取的存档。",
+   "escribir": "浏览器没能保存存档（空间不足或没有权限）。"
+  },
+  "nadaPerdido": "没有任何改动：你在这里的存档和 itch.io 上的存档都保持原样。你可以手动迁移：在 itch.io 上，设置 → 存档 → 导出；在这里，设置 → 存档 → 导入。",
+  "entendido": "明白了",
+  "respaldoTitulo": "上一个存档",
+  "respaldoDesc": {
+   "__fnRef": "fpase.respaldoDesc"
+  },
+  "volver": "回到它",
+  "volverConfirma": "你当前的存档会变成副本，这样你还能再切回来。"
+ },
+ "beta": {
+  "jugar": "游玩测试版",
+  "cerrada": "测试版尚未开放",
+  "titulo": "第 2 层测试版",
+  "codigo": "测试版代码",
+  "entrar": "确认",
+  "codigoMal": "该代码无效。请在邮件中核对。",
+  "sinCodigo": "没有代码？申请一个",
+  "comoPedir": "通过邮件或在 Discord 的测试版频道询问。我们会尽快发给你一个。",
+  "porMail": "通过邮件询问",
+  "asunto": "Avalancha 测试版代码",
+  "cuerpo": "你好，我想试试 Avalancha 第 2 层测试版。\n\n名字或 Discord 用户名（可选）： ",
+  "mailA": {
+   "__fnRef": "fbeta.mailA"
+  },
+  "privacidad": "隐私",
+  "avisoTitulo": "进入之前",
+  "aviso": "测试版可能会有改动并重置你的第 2 层进度。你当前的存档会保存为「进入测试版之前」：可随时在设置 → 存档 中回到它。",
+  "confirmar": "进入测试版",
+  "cancelar": "取消",
+  "cerrar": "关闭",
+  "noSeEscribio": "浏览器没能保存（空间不足或没有权限）。没有任何改动。",
+  "volverTitulo": "回到我进入测试版之前的存档",
+  "volverDesc": {
+   "__fnRef": "fbeta.volverDesc"
+  },
+  "volver": "返回",
+  "volverConfirma": "你的测试版存档会留在上方的备份中，所以你可以回到它。"
+ },
+ "fuego": {
+  "brasas": "余烬",
+  "kelvin": {
+   "__fnRef": "ffuego.kelvin"
+  },
+  "actualMax": {
+   "__fnRef": "ffuego.actualMax"
+  },
+  "conexiones": {
+   "titulo": "连接方式",
+   "entra": "输入来自：",
+   "sale": "供给：",
+   "ir": {
+    "__fnRef": "ffuego.conexiones.ir"
+   },
+   "lugares": {
+    "arena": "沙",
+    "motor": "引擎",
+    "horno": "窑炉",
+    "relicario": "遗物库",
+    "red": "晶格",
+    "estratos": "地层",
+    "escarcha": "霜",
+    "defectos": "缺陷"
+   },
+   "nombres": {
+    "infinito": "无限",
+    "fundicion": "余烬",
+    "calor": "温度",
+    "motor": "引擎热量",
+    "recocido": "退火",
+    "temple": "淬火",
+    "arena": "沙",
+    "presion": "压力",
+    "horno": "窑炉",
+    "vidrio": "玻璃",
+    "lupa": "放大镜",
+    "espejo": "镜面",
+    "enfriar": "冷却",
+    "refrigerante": "冷却剂",
+    "lente": "冰透镜",
+    "produccion": "沙",
+    "energia": "能量",
+    "brasas": "余烬",
+    "optica": "光学",
+    "ciclo": "淬火循环",
+    "cristales": "晶体"
+   },
+   "que": {
+    "infinito": "每次无限都会带来新的遗物。",
+    "recocido": "窑炉的退火（配合淬火）会倍增成套遗物提供的效果。",
+    "temple": "周期产生的淬火会强化已镶嵌的遗物。",
+    "motor": "在引擎的热量分配中，你分配给本扇区的热量份额。",
+    "arena": "该项在沙中倍乘的内容。",
+    "presion": "沙堆每次崩塌的收益都会提高这么多。",
+    "horno": "第 9 层：用热量熔出玻璃。",
+    "vidrio": "窑熔出的玻璃用于支付其升级与光学。",
+    "calor": "引擎的当前温度：温度越高，每秒玻璃越多。",
+    "calorPila": "沙堆的崩落会加热引擎：崩落越大，热量越多。",
+    "lupa": "放大镜把热量集中到引擎的一个扇区。",
+    "espejo": "镜面复制晶格的一个火节点。",
+    "enfriar": "在引擎中冷却时，热量会流入永霜，使其增长得更快。",
+    "refrigerante": "碎片用于支付冷却剂：冷却下降更快，淬火周期更短。",
+    "lente": "碎片用于支付窑的冰透镜。",
+    "produccion": "厚度会倍乘沙的产量。",
+    "cristales": "每次无限获得的晶体用于支付节点费用。",
+    "fundicion": "每次熔炼获得的余烬用于点亮节点的火。",
+    "energia": "每个缺陷都是一次规则破损的无限：它在沙中进行。",
+    "brasas": "每完成一次充能，熔炼时的余烬都会倍乘。",
+    "optica": "每第 4 次充能会将窑的一件光学组件提升一级。",
+    "ciclo": "每第 5 次充能会改善引擎的淬火周期。"
+   },
+   "ahora": {
+    "__fnRef": "ffuego.conexiones.ahora"
+   },
+   "cristalesInf": {
+    "__fnRef": "ffuego.conexiones.cristalesInf"
+   },
+   "brasasFund": {
+    "__fnRef": "ffuego.conexiones.brasasFund"
+   },
+   "energiaHay": {
+    "__fnRef": "ffuego.conexiones.energiaHay"
+   },
+   "reliquias": {
+    "__fnRef": "ffuego.conexiones.reliquias"
+   },
+   "porSeg": {
+    "__fnRef": "ffuego.conexiones.porSeg"
+   },
+   "cargas": {
+    "__fnRef": "ffuego.conexiones.cargas"
+   },
+   "niveles": {
+    "__fnRef": "ffuego.conexiones.niveles"
+   },
+   "avalanchas": {
+    "__fnRef": "ffuego.conexiones.avalanchas"
+   }
+  },
+  "que": "你会熔解整个沙层与结晶层，换取余烬。余烬会释放热量，而温度会为密度提供加成。",
+  "fundir": "熔炼",
+  "daria": {
+   "__fnRef": "ffuego.daria"
+  },
+  "requisito": "本轮需要累计 1e308 晶体。",
+  "hechas": {
+   "__fnRef": "ffuego.hechas"
+  },
+  "confirmaTitulo": "熔炼之前",
+  "confirmaOtra": "现在熔炼？",
+  "requisitoCorto": "本轮达到 1e308 晶体时",
+  "confirmaDa": {
+   "__fnRef": "ffuego.confirmaDa"
+  },
+  "tabla": [
+   [
+    "重置内容",
+    "沙的全部内容（能量、沙粒、购买、压缩、变异）以及结晶的全部内容（晶体、晶格等级、遗物、地层、霜与碎片、缺陷）。"
+   ],
+   [
+    "保留内容",
+    "自动化及其设置。"
+   ],
+   [
+    "永久保留",
+    "余烬、温度以及一切由火构成的事物：节点的火焰等级、玻璃与窑、永霜、缺陷层级和热量分配。"
+   ]
+  ],
+  "confirmar": "熔炼",
+  "cancelar": "取消",
+  "llama": "查看火焰等级",
+  "conFuego": "带火时：",
+  "encendido": "点亮：其火焰从每轮开始便处于激活状态。",
+  "encender": "点燃",
+  "precio": {
+   "__fnRef": "ffuego.precio"
+  },
+  "pideNv4": "本轮中节点达到 4 级时会点亮。",
+  "nombres": {
+   "memoria": "永恒记忆",
+   "sedimentacion": "无尽河床",
+   "cascada_plus": "溢出",
+   "estratos": "窑",
+   "mutacion_plus": "蜕变",
+   "eco": "共鸣",
+   "compactacion": "火成密度",
+   "defectos": "断层",
+   "frio": "永霜",
+   "inercia": "永恒惯性",
+   "presion": "岩浆",
+   "cristalografia": "熔融晶体",
+   "ruptura": "无限融合",
+   "germen": "冰与火",
+   "engarces": "火焰圣物匣",
+   "capilaridad": "热流",
+   "sedimento2": "浇铸",
+   "defectos2": "深层断层",
+   "compactacion2": "热压缩",
+   "eco2": "淬火回响",
+   "deshielo": "解冻",
+   "cristalografia2": "火焰棱面",
+   "engarces2": "熔岩镶嵌",
+   "abismo": "燃烧深渊",
+   "ruptura2": "融合"
+  },
+  "fundidaSola": {
+   "__fnRef": "ffuego.fundidaSola"
+  },
+  "efectos": {
+   "memoria": {
+    "__fnRef": "ffuego.efectos.memoria"
+   },
+   "sedimentacion": {
+    "__fnRef": "ffuego.efectos.sedimentacion"
+   },
+   "eco": {
+    "__fnRef": "ffuego.efectos.eco"
+   },
+   "estratos": {
+    "__fnRef": "ffuego.efectos.estratos"
+   },
+   "cristalografia": {
+    "__fnRef": "ffuego.efectos.cristalografia"
+   },
+   "cascada_plus": {
+    "__fnRef": "ffuego.efectos.cascada_plus"
+   },
+   "mutacion_plus": {
+    "__fnRef": "ffuego.efectos.mutacion_plus"
+   },
+   "compactacion": {
+    "__fnRef": "ffuego.efectos.compactacion"
+   },
+   "inercia": {
+    "__fnRef": "ffuego.efectos.inercia"
+   },
+   "presion": {
+    "__fnRef": "ffuego.efectos.presion"
+   },
+   "frio": {
+    "__fnRef": "ffuego.efectos.frio"
+   },
+   "germen": {
+    "__fnRef": "ffuego.efectos.germen"
+   },
+   "engarces": {
+    "__fnRef": "ffuego.efectos.engarces"
+   },
+   "deshielo": {
+    "__fnRef": "ffuego.efectos.deshielo"
+   },
+   "engarces2": {
+    "__fnRef": "ffuego.efectos.engarces2"
+   },
+   "ruptura": {
+    "__fnRef": "ffuego.efectos.ruptura"
+   },
+   "capilaridad": {
+    "__fnRef": "ffuego.efectos.capilaridad"
+   },
+   "sedimento2": {
+    "__fnRef": "ffuego.efectos.sedimento2"
+   },
+   "compactacion2": {
+    "__fnRef": "ffuego.efectos.compactacion2"
+   },
+   "eco2": {
+    "__fnRef": "ffuego.efectos.eco2"
+   },
+   "abismo": {
+    "__fnRef": "ffuego.efectos.abismo"
+   },
+   "ruptura2": {
+    "__fnRef": "ffuego.efectos.ruptura2"
+   },
+   "cristalografia2": {
+    "__fnRef": "ffuego.efectos.cristalografia2"
+   }
+  },
+  "palabras": {
+   "sedimentacion": "基岩",
+   "cascada_plus": "溢出",
+   "mutacion_plus": "蜕变",
+   "inercia": "永恒"
+  },
+  "descripciones": {
+   "cascada_plus": "连环崩无等级上限；每多一级收益递减",
+   "estratos": "点亮第 9 层：玻璃",
+   "mutacion_plus": "变异无等级上限；每多一级收益递减",
+   "compactacion": "温度对密度的加成更多",
+   "defectos": "开放缺陷 1 至 4 的第 2 至 5 层级，并永久清除全部 8 个缺陷的第 1 层级",
+   "frio": "霜永不破碎，且每秒产出碎片",
+   "inercia": "地层动量随本轮的小时数增长",
+   "presion": "地层权重随温度增长",
+   "cristalografia": "每次无限都会增加数秒玻璃",
+   "ruptura": "晶体可超过 1e308",
+   "germen": "霜随温度增长得更快",
+   "engarces": "更强的遗物，且每隔几秒每种类型各到一个，已融合并镶嵌",
+   "capilaridad": "沙堆的热量会加速地层",
+   "sedimento2": "第 8 层与回响熔出更多玻璃",
+   "defectos2": "开放缺陷 5 至 8 的第 2 至 5 层级",
+   "compactacion2": "每次压缩都会提高温度",
+   "eco2": "每个周期给予更多淬火",
+   "deshielo": "冷却排放更快",
+   "cristalografia2": "每完成一层缺陷都会获得更多余烬",
+   "engarces2": "多一个遗物插槽；已装备的遗物按高一级计算",
+   "abismo": "每满一层地层给予更多玻璃",
+   "ruptura2": "余烬随晶体的成长更好"
+  },
+  "cortos": {
+   "memoria": "永恒",
+   "sedimentacion": "基岩",
+   "cascada_plus": "溢出",
+   "estratos": "窑",
+   "mutacion_plus": "蜕变",
+   "eco": "共鸣",
+   "compactacion": "火成",
+   "defectos": "断层",
+   "frio": "霜 ∞",
+   "inercia": "惯性 ∞",
+   "presion": "岩浆",
+   "cristalografia": "熔融",
+   "ruptura": "融合",
+   "germen": "冰/火",
+   "engarces": "遗物",
+   "capilaridad": "热流",
+   "sedimento2": "浇铸",
+   "defectos2": "断层 II",
+   "compactacion2": "热压",
+   "eco2": "淬火回响",
+   "deshielo": "解冻",
+   "cristalografia2": "棱面",
+   "engarces2": "镶嵌",
+   "abismo": "深渊",
+   "ruptura2": "融合 II"
+  },
+  "ahora": "当前：",
+  "bif": {
+   "titulo": "分叉",
+   "fuego": "火",
+   "hielo": "冰",
+   "llama": {
+    "__fnRef": "ffuego.bif.llama"
+   },
+   "cristal": {
+    "__fnRef": "ffuego.bif.cristal"
+   },
+   "conHielo": "带冰时：",
+   "abre": {
+    "__fnRef": "ffuego.bif.abre"
+   },
+   "pasar": {
+    "__fnRef": "ffuego.bif.pasar"
+   },
+   "gratis": "免费，",
+   "cuesta": {
+    "__fnRef": "ffuego.bif.cuesta"
+   },
+   "gratisAhora": "本轮开始时切换侧面免费；之后消耗余烬。",
+   "solas": "它们会自行切换：加热时用火，冷却时用冰。",
+   "nombres": {
+    "compactacion": "冰封密度",
+    "presion": "冰川",
+    "eco": "寒冷回声",
+    "cristalografia": "淬火晶体",
+    "abismo": "冰封深渊"
+   },
+   "efectos": {
+    "compactacion": {
+     "__fnRef": "ffuego.bif.efectos.compactacion"
+    },
+    "presion": {
+     "__fnRef": "ffuego.bif.efectos.presion"
+    },
+    "eco": {
+     "__fnRef": "ffuego.bif.efectos.eco"
+    },
+    "cristalografia": {
+     "__fnRef": "ffuego.bif.efectos.cristalografia"
+    },
+    "abismo": {
+     "__fnRef": "ffuego.bif.efectos.abismo"
+    }
+   }
+  },
+  "hitos": {
+   "titulo": "熔炼里程碑",
+   "vista": "里程碑",
+   "progreso": {
+    "__fnRef": "ffuego.hitos.progreso"
+   },
+   "todos": "所有里程碑已达成",
+   "proximo": "下一个",
+   "proximamente": "即将推出",
+   "nombres": {
+    "red_auto": "晶格自动购买器（最高 lv4）与开局自动无限",
+    "estratos_auto": "渗透性与压力自动购买器；地层开局即开启",
+    "escarcha_auto": "霜升级自动购买器",
+    "fundicion_auto": "自动熔炼",
+    "compresiones": "保留压缩；连环崩与变异以最大值开始",
+    "cristales_1e50": "每个循环以 1e50 晶体开始",
+    "termostato": "恒温器：冷热循环自行切换",
+    "lupa_auto": "放大镜随循环阶段自行移动",
+    "bifurcaciones_auto": "分叉器随模式自行切换"
+   }
+  },
+  "temple": {
+   "calentar": "加热",
+   "enfriar": "冷却",
+   "modo": "加热模式",
+   "calentando": "加热：沙堆的热量提升温度",
+   "enfriando": "冷却：热量流入永恒之霜",
+   "cambiarA": {
+    "__fnRef": "ffuego.temple.cambiarA"
+   },
+   "sinEscarcha": {
+    "__fnRef": "ffuego.temple.sinEscarcha"
+   },
+   "temple": "淬火",
+   "ciclos": {
+    "__fnRef": "ffuego.temple.ciclos"
+   },
+   "medidor": "淬火循环：当前温度介于 300 K 与平衡之间",
+   "pico": "峰值",
+   "valle": "低谷",
+   "abre": {
+    "__fnRef": "ffuego.temple.abre"
+   },
+   "cierra": {
+    "__fnRef": "ffuego.temple.cierra"
+   },
+   "eq": {
+    "__fnRef": "ffuego.temple.eq"
+   },
+   "proximo": {
+    "__fnRef": "ffuego.temple.proximo"
+   },
+   "umbrales": [
+    "放大镜与冰封密度（压缩的冰侧）",
+    "冰川（压力的冰侧）",
+    "寒冷回声（回声的冰侧）",
+    "淬火晶体（结晶学的冰侧）",
+    "冰封深渊（深渊的冰侧）"
+   ],
+   "termostato": {
+    "__fnRef": "ffuego.temple.termostato"
+   },
+   "que": "现在加热收益更高（产量与玻璃）；冷却会滋养永恒之霜，且当大幅循环结束时给予淬火：熔炼时更多余烬、遗物更强。"
+  },
+  "motor": {
+   "titulo": "余烬引擎",
+   "temperatura": "温度",
+   "maxima": {
+    "__fnRef": "ffuego.motor.maxima"
+   },
+   "densidad": {
+    "__fnRef": "ffuego.motor.densidad"
+   },
+   "ignicion": {
+    "__fnRef": "ffuego.motor.ignicion"
+   },
+   "reparto": "热量分配",
+   "guardado": {
+    "__fnRef": "ffuego.motor.guardado"
+   },
+   "sectores": {
+    "pila": "沙堆",
+    "red": "晶格",
+    "estratos": "地层",
+    "escarcha": "霜",
+    "relicario": "遗物库"
+   },
+   "efecto": {
+    "pila": {
+     "__fnRef": "ffuego.motor.efecto.pila"
+    },
+    "red": {
+     "__fnRef": "ffuego.motor.efecto.red"
+    },
+    "estratos": {
+     "__fnRef": "ffuego.motor.efecto.estratos"
+    },
+    "escarcha": {
+     "__fnRef": "ffuego.motor.efecto.escarcha"
+    },
+    "relicario": {
+     "__fnRef": "ffuego.motor.efecto.relicario"
+    }
+   },
+   "parte": {
+    "__fnRef": "ffuego.motor.parte"
+   },
+   "menos": {
+    "__fnRef": "ffuego.motor.menos"
+   },
+   "mas": {
+    "__fnRef": "ffuego.motor.mas"
+   },
+   "borde": {
+    "__fnRef": "ffuego.motor.borde"
+   },
+   "abreCon": {
+    "__fnRef": "ffuego.motor.abreCon"
+   },
+   "abierto": "引擎已完全开启。",
+   "cerrado": "未解锁",
+   "seAbreCon": {
+    "__fnRef": "ffuego.motor.seAbreCon"
+   },
+   "progresoNivel": {
+    "__fnRef": "ffuego.motor.progresoNivel"
+   },
+   "progresoBrasas": {
+    "__fnRef": "ffuego.motor.progresoBrasas"
+   },
+   "verRequisito": {
+    "__fnRef": "ffuego.motor.verRequisito"
+   },
+   "que": {
+    "__fnRef": "ffuego.motor.que"
+   },
+   "brasa": "余烬",
+   "escena": "余烬引擎：内有火焰、外绕分配环的石制圆环",
+   "vidrio": "玻璃"
+  },
+  "pagina": {
+   "secciones": {
+    "frenos": "瓶颈所在",
+    "reparto": "热量分配",
+    "hitos": "里程碑",
+    "bif": "分叉",
+    "temple": "回火",
+    "flujo": "流量",
+    "camino": "点燃之路"
+   },
+   "cortos": {
+    "frenos": "瓶颈",
+    "reparto": "分配",
+    "hitos": "里程碑",
+    "temple": "回火",
+    "flujo": "流量",
+    "camino": "点火"
+   },
+   "tarjetas": "引擎分区",
+   "sinFrenos": "当前没有任何瓶颈。",
+   "frenos": {
+    "fundir_da": {
+     "__fnRef": "ffuego.pagina.frenos.fundir_da"
+    },
+    "cerrar_ciclo": {
+     "__fnRef": "ffuego.pagina.frenos.cerrar_ciclo"
+    },
+    "recalentar": {
+     "__fnRef": "ffuego.pagina.frenos.recalentar"
+    },
+    "horno_frio": {
+     "__fnRef": "ffuego.pagina.frenos.horno_frio"
+    },
+    "escarcha_sin_calor": {
+     "__fnRef": "ffuego.pagina.frenos.escarcha_sin_calor"
+    },
+    "espejo_suelto": {
+     "__fnRef": "ffuego.pagina.frenos.espejo_suelto"
+    },
+    "lupa_sin_calor": {
+     "__fnRef": "ffuego.pagina.frenos.lupa_sin_calor"
+    },
+    "nodo_fuego": {
+     "__fnRef": "ffuego.pagina.frenos.nodo_fuego"
+    },
+    "optica": {
+     "__fnRef": "ffuego.pagina.frenos.optica"
+    },
+    "refrigerante": {
+     "__fnRef": "ffuego.pagina.frenos.refrigerante"
+    }
+   },
+   "flujo": {
+    "entra": "进",
+    "sale": "出",
+    "monedas": {
+     "calor": "热量",
+     "vidrio": "玻璃",
+     "esquirlas": "碎片",
+     "temple": "回火",
+     "brasas": "余烬",
+     "cristales": "晶体"
+    },
+    "vias": {
+     "calor.pila": "沙堆崩落",
+     "calor.escarcha": "释放进霜中",
+     "calor.horno": "使窑炉熔炼",
+     "calor.motor": "引擎分配",
+     "calor.lupa": "由放大镜聚焦",
+     "vidrio.horno": "窑炉",
+     "vidrio.cristalografia": "熔融晶体",
+     "vidrio.mejoras_horno": "窑炉升级",
+     "vidrio.optica": "光学部件",
+     "esquirlas.escarcha": "永恒之霜",
+     "esquirlas.refrigerante": "冷却剂",
+     "esquirlas.mejoras_escarcha": "霜升级",
+     "esquirlas.lente": "冰透镜",
+     "temple.ciclo": "热 → 冷循环",
+     "temple.templado": "淬火晶体（每次无限）",
+     "temple.brasas": "倍乘余烬",
+     "temple.reliquias": "强化遗物",
+     "brasas.fundicion": "熔炼",
+     "brasas.nodos": "火节点",
+     "brasas.geoda": "晶洞",
+     "brasas.espejo": "镜子",
+     "brasas.bifurcaciones": "切换朝向",
+     "cristales.infinito": "无限",
+     "cristales.hito": "3,000 K 里程碑",
+     "cristales.red": "网络",
+     "cristales.estratos": "地层"
+    },
+    "kps": {
+     "__fnRef": "ffuego.pagina.flujo.kps"
+    },
+    "ps": {
+     "__fnRef": "ffuego.pagina.flujo.ps"
+    },
+    "quieto": "静止",
+    "equilibrio": {
+     "__fnRef": "ffuego.pagina.flujo.equilibrio"
+    },
+    "vez": {
+     "brasas": {
+      "__fnRef": "ffuego.pagina.flujo.vez.brasas"
+     },
+     "temple": {
+      "__fnRef": "ffuego.pagina.flujo.vez.temple"
+     },
+     "cristales": {
+      "__fnRef": "ffuego.pagina.flujo.vez.cristales"
+     },
+     "vidrio": {
+      "__fnRef": "ffuego.pagina.flujo.vez.vidrio"
+     }
+    }
+   },
+   "temple": {
+    "brasas": {
+     "__fnRef": "ffuego.pagina.temple.brasas"
+    },
+    "reliquias": {
+     "__fnRef": "ffuego.pagina.temple.reliquias"
+    },
+    "umbral": {
+     "__fnRef": "ffuego.pagina.temple.umbral"
+    },
+    "todos": "所有门槛已开启。",
+    "termostato": "恒温器",
+    "termoNota": {
+     "__fnRef": "ffuego.pagina.temple.termoNota"
+    }
+   },
+   "camino": {
+    "marcas": {
+     "rojoVivo": "红热",
+     "cristales": "晶体/s",
+     "rojoBlanco": "白热",
+     "ignicion": "点火"
+    },
+    "tope": {
+     "__fnRef": "ffuego.pagina.camino.tope"
+    },
+    "falta": {
+     "__fnRef": "ffuego.pagina.camino.falta"
+    },
+    "llegaste": "点燃！",
+    "barra": {
+     "__fnRef": "ffuego.pagina.camino.barra"
+    }
+   }
+  },
+  "horno": {
+   "titulo": "窑炉",
+   "vidrio": "玻璃",
+   "porSegundo": "每秒",
+   "ritmo": {
+    "__fnRef": "ffuego.horno.ritmo"
+   },
+   "apagado": "8 层地层全部开启后熔炼。",
+   "que": "漏斗底部把落下的沙熔成玻璃：第 8 层地层越满越快。玻璃永久保留。",
+   "nombres": {
+    "temperatura": "窑炉温度",
+    "tiro": "通风",
+    "crisol": "坩埚",
+    "calor_latente": "潜热",
+    "templado": "退火"
+   },
+   "efectos": {
+    "temperatura": {
+     "__fnRef": "ffuego.horno.efectos.temperatura"
+    },
+    "tiro": {
+     "__fnRef": "ffuego.horno.efectos.tiro"
+    },
+    "crisol": {
+     "__fnRef": "ffuego.horno.efectos.crisol"
+    },
+    "calor_latente": {
+     "__fnRef": "ffuego.horno.efectos.calor_latente"
+    },
+    "templado": {
+     "__fnRef": "ffuego.horno.efectos.templado"
+    }
+   },
+   "mejorar": {
+    "__fnRef": "ffuego.horno.mejorar"
+   }
+  },
+  "optica": {
+   "titulo": "光学部件",
+   "que": "玻璃部件：另一种花费玻璃的方式。",
+   "nombres": {
+    "lupa": "放大镜",
+    "prisma": "棱镜",
+    "espejo": "镜子",
+    "lente": "冰透镜"
+   },
+   "efectos": {
+    "lupa": {
+     "__fnRef": "ffuego.optica.efectos.lupa"
+    },
+    "prisma": {
+     "__fnRef": "ffuego.optica.efectos.prisma"
+    },
+    "espejo": {
+     "__fnRef": "ffuego.optica.efectos.espejo"
+    },
+    "lente": {
+     "__fnRef": "ffuego.optica.efectos.lente"
+    }
+   },
+   "abre": {
+    "lupa": {
+     "__fnRef": "ffuego.optica.abre.lupa"
+    },
+    "espejo": {
+     "__fnRef": "ffuego.optica.abre.espejo"
+    },
+    "lente": {
+     "__fnRef": "ffuego.optica.abre.lente"
+    }
+   },
+   "lupaEn": {
+    "__fnRef": "ffuego.optica.lupaEn"
+   },
+   "lupaSola": {
+    "__fnRef": "ffuego.optica.lupaSola"
+   },
+   "espejoEn": {
+    "__fnRef": "ffuego.optica.espejoEn"
+   },
+   "espejoSuelto": "无节点：在网络中的火节点卡片上对准它。",
+   "brasas": {
+    "__fnRef": "ffuego.optica.brasas"
+   },
+   "esquirlas": {
+    "__fnRef": "ffuego.optica.esquirlas"
+   },
+   "mejorar": {
+    "__fnRef": "ffuego.optica.mejorar"
+   },
+   "lupa": {
+    "__fnRef": "ffuego.optica.lupa"
+   },
+   "lupaQuieta": {
+    "__fnRef": "ffuego.optica.lupaQuieta"
+   },
+   "apuntar": "把镜子对准此处",
+   "apuntado": {
+    "__fnRef": "ffuego.optica.apuntado"
+   }
+  }
+ }
+}

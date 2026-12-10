@@ -1,0 +1,13 @@
+import { chromium } from "playwright-core";
+import fs from "node:fs";
+const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+const data = fs.readFileSync("save/endgame-zh.json", "utf8");
+const browser = await chromium.launch({ executablePath: EDGE, headless: true, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox", "--mute-audio"] });
+const page = await browser.newPage({ viewport: { width: 1400, height: 950 } });
+let errs = [];
+page.on("pageerror", e => errs.push(e.message.slice(0, 60)));
+await page.addInitScript((d) => { if (!localStorage.getItem("__s6")) { localStorage.setItem("avalancha.guardado", d); localStorage.setItem("avalancha.ajustes", JSON.stringify({ idioma: "en", notacion: "cientifica", volumen: 0, volEfectos: 0, volMusica: 0, bateria: true, calma: true, estadisticasElegidas: true })); localStorage.setItem("__s6", "1"); } }, data);
+await page.goto("http://127.0.0.1:8931/../".replace("../", "") , { waitUntil: "load" }).catch(() => {});
+await page.goto("http://127.0.0.1:8931/orig.html", { waitUntil: "load" }).catch(() => {});
+console.log("skip");
+await browser.close();

@@ -1,0 +1,4136 @@
+{
+ "locale": "s0",
+ "decimal": "s1",
+ "potencia": {
+  "__fnRef": "fpotencia"
+ },
+ "diezALa": "s2",
+ "titulo": "s3",
+ "jugar": "s4",
+ "continuar": "s5",
+ "elegirStats": {
+  "titulo": "s6",
+  "texto": "s7"
+ },
+ "energia": "s8",
+ "energiaPorSegundo": "s9",
+ "densidad": "s10",
+ "pila": "s11",
+ "pista": "s12",
+ "escala": {
+  "__fnRef": "fescala"
+ },
+ "avalancha": {
+  "__fnRef": "favalancha"
+ },
+ "anillo": {
+  "__fnRef": "fanillo"
+ },
+ "reducirDestellos": "s13",
+ "ajustes": "s14",
+ "sismografo": "s15",
+ "anillos": {
+  "__fnRef": "fanillos"
+ },
+ "tienda": "s16",
+ "abrirTienda": "s17",
+ "cerrarTienda": "s18",
+ "modo": "s19",
+ "modos": {
+  "x1": "s20",
+  "x10": "s21",
+  "max": "s22"
+ },
+ "comprarTodo": "s23",
+ "teclaComprarTodo": "s24",
+ "nivel": {
+  "__fnRef": "fnivel"
+ },
+ "comprar": "s25",
+ "comprarCuantos": {
+  "__fnRef": "fcomprarCuantos"
+ },
+ "caudal": "s26",
+ "efectoCaudal": {
+  "__fnRef": "fefectoCaudal"
+ },
+ "colores": [
+  "s27",
+  "s28",
+  "s29",
+  "s30"
+ ],
+ "alturaColor": [
+  "s31",
+  "s32",
+  "s33",
+  "s34"
+ ],
+ "mult": {
+  "__fnRef": "fmult"
+ },
+ "factor": {
+  "base": "s35",
+  "niveles": "s36",
+  "hitos": "s37",
+  "mutacion": "s38",
+  "reliquia": "s39",
+  "cauce": "s40",
+  "densidad": "s41",
+  "estratos": "s42",
+  "inercia": "s43",
+  "perm": "s44",
+  "caudal": "s45",
+  "empuje": "s46"
+ },
+ "compresionesHechas": {
+  "__fnRef": "fcompresionesHechas"
+ },
+ "compresionesTodas": "s47",
+ "compresion": {
+  "__fnRef": "fcompresion"
+ },
+ "meta": {
+  "__fnRef": "fmeta"
+ },
+ "comprimir": "s48",
+ "formato": {
+  "palabras": [
+   [
+    {
+     "__num": 63
+    },
+    "s49",
+    "s50"
+   ],
+   [
+    {
+     "__num": 60
+    },
+    "s51",
+    "s52"
+   ],
+   [
+    {
+     "__num": 57
+    },
+    "s53",
+    "s54"
+   ],
+   [
+    {
+     "__num": 54
+    },
+    "s55",
+    "s56"
+   ],
+   [
+    {
+     "__num": 51
+    },
+    "s57",
+    "s58"
+   ],
+   [
+    {
+     "__num": 48
+    },
+    "s59",
+    "s60"
+   ],
+   [
+    {
+     "__num": 45
+    },
+    "s61",
+    "s62"
+   ],
+   [
+    {
+     "__num": 42
+    },
+    "s63",
+    "s64"
+   ],
+   [
+    {
+     "__num": 39
+    },
+    "s65",
+    "s66"
+   ],
+   [
+    {
+     "__num": 36
+    },
+    "s67",
+    "s68"
+   ],
+   [
+    {
+     "__num": 33
+    },
+    "s69",
+    "s70"
+   ],
+   [
+    {
+     "__num": 30
+    },
+    "s71",
+    "s72"
+   ],
+   [
+    {
+     "__num": 27
+    },
+    "s73",
+    "s74"
+   ],
+   [
+    {
+     "__num": 24
+    },
+    "s75",
+    "s76"
+   ],
+   [
+    {
+     "__num": 21
+    },
+    "s77",
+    "s78"
+   ],
+   [
+    {
+     "__num": 18
+    },
+    "s79",
+    "s80"
+   ],
+   [
+    {
+     "__num": 15
+    },
+    "s81",
+    "s82"
+   ],
+   [
+    {
+     "__num": 12
+    },
+    "s83",
+    "s84"
+   ],
+   [
+    {
+     "__num": 9
+    },
+    "s85",
+    "s86"
+   ],
+   [
+    {
+     "__num": 6
+    },
+    "s87",
+    "s88"
+   ],
+   [
+    {
+     "__num": 3
+    },
+    "s89",
+    "s90"
+   ]
+  ],
+  "banda": [
+   "s91",
+   "s92",
+   "s93",
+   "s94",
+   "s95",
+   "s96",
+   "s97",
+   "s98"
+  ],
+  "roma": "s99",
+  "arena": {
+   "__fnRef": "fformato.arena"
+  },
+  "nombres": {
+   "cientifica": "s100",
+   "ingenieria": "s101",
+   "letras": "s102",
+   "palabras": "s103",
+   "logaritmica": "s104",
+   "mixta": "s105",
+   "pila": "s106",
+   "arena": "s107",
+   "romanos": "s108",
+   "binario": "s109",
+   "banda": "s110",
+   "ciego": "s111"
+  }
+ },
+ "progreso": {
+  "__fnRef": "fprogreso"
+ },
+ "duracion": {
+  "__fnRef": "fduracion"
+ },
+ "densidadNueva": {
+  "__fnRef": "fdensidadNueva"
+ },
+ "compresionesSeguidas": {
+  "__fnRef": "fcompresionesSeguidas"
+ },
+ "haciaInfinito": "s112",
+ "caminoInfinito": {
+  "__fnRef": "fcaminoInfinito"
+ },
+ "carambano": {
+  "nombre": "s113",
+  "valor": {
+   "__fnRef": "fcarambano.valor"
+  }
+ },
+ "auto": "s114",
+ "manual": "s115",
+ "autoDe": {
+  "__fnRef": "fautoDe"
+ },
+ "compresionAuto": "s116",
+ "bloqueada": "s117",
+ "requisito": {
+  "cascada": {
+   "__fnRef": "frequisito.cascada"
+  },
+  "mutaciones": {
+   "__fnRef": "frequisito.mutaciones"
+  }
+ },
+ "pestanas": {
+  "tienda": "s118",
+  "cascada": "s119",
+  "mutaciones": "s120"
+ },
+ "explicacion": {
+  "cascada": "s121",
+  "mutaciones": "s122"
+ },
+ "cascada": "s123",
+ "mutaciones": {
+  "caudal": "s124",
+  "colores": "s125",
+  "expansion": "s126",
+  "cascada": "s127"
+ },
+ "efectoMutacion": {
+  "caudal": {
+   "__fnRef": "fefectoMutacion.caudal"
+  },
+  "colores": {
+   "__fnRef": "fefectoMutacion.colores"
+  },
+  "expansion": {
+   "__fnRef": "fefectoMutacion.expansion"
+  },
+  "cascada": {
+   "__fnRef": "fefectoMutacion.cascada"
+  }
+ },
+ "nivelMaximo": "s128",
+ "masAlla": "s129",
+ "infinito": "s130",
+ "capas": {
+  "barra": "s131",
+  "arena": "s132",
+  "cristalizacion": "s133",
+  "automatizacion": "s134",
+  "capa2": "s135",
+  "motor": "s136",
+  "capa3": "s137",
+  "proximamente": "s138",
+  "finCapa1": "s139",
+  "finCapa2": {
+   "__fnRef": "fcapas.finCapa2"
+  }
+ },
+ "automat": {
+  "titulo": "s140",
+  "encender": "s141",
+  "apagar": "s142",
+  "grupos": {
+   "arena": "s143",
+   "compresion": "s144",
+   "cristalizacion": "s145",
+   "reliquias": "s146",
+   "escarcha": "s147",
+   "fundicion": "s148",
+   "red": "s149",
+   "estratos": "s150",
+   "temple": "s151",
+   "optica": "s152"
+  },
+  "nombres": {
+   "caudal": "s153",
+   "cascada": "s154",
+   "mutaciones": "s155",
+   "compresion_auto": "s156",
+   "infinito": "s157",
+   "escarcha": "s158",
+   "escarcha_mejoras": "s159",
+   "fundicion": "s160",
+   "red": "s161",
+   "estratos_perm": "s162",
+   "estratos_pres": "s163",
+   "termostato": "s164",
+   "bifurcaciones": "s165",
+   "lupa": "s166"
+  },
+  "que": {
+   "red": "s167",
+   "cascada": "s168",
+   "mutaciones": "s169",
+   "estratos_perm": "s170",
+   "estratos_pres": "s171",
+   "termostato": "s172",
+   "bifurcaciones": "s173",
+   "lupa": "s174"
+  },
+  "interruptor": {
+   "__fnRef": "fautomat.interruptor"
+  },
+  "cada": "s175",
+  "seg": "s176",
+  "cantidad": "s177",
+  "cantidades": {
+   "0": "s178",
+   "1": "s179",
+   "10": "s180"
+  },
+  "condicion": "s181",
+  "compresion": {
+   "umbral": "s182",
+   "esperar": "s183"
+  },
+  "esperar": "s184",
+  "infinito": {
+   "llegar": "s185",
+   "multiplicar": "s186",
+   "cristales": "s187"
+  },
+  "veces": "s188",
+  "entendido": {
+   "__fnRef": "fautomat.entendido"
+  },
+  "numeroMal": "s189",
+  "cristales": "s190",
+  "daria": {
+   "__fnRef": "fautomat.daria"
+  },
+  "apenas": "s191",
+  "mejora": "s192",
+  "multiplicarNota": {
+   "__fnRef": "fautomat.multiplicarNota"
+  },
+  "reliquia": "s193",
+  "bloqueado": {
+   "__fnRef": "fautomat.bloqueado"
+  },
+  "memoria": {
+   "__fnRef": "fautomat.memoria"
+  },
+  "regla": "s194",
+  "deshielo": "s195",
+  "escarchaNota": {
+   "__fnRef": "fautomat.escarchaNota"
+  },
+  "deshieloFuego": "s196",
+  "termostatoEnfria": "s197",
+  "termostatoCalienta": "s198",
+  "delEquilibrio": "s199",
+  "termostatoNota": {
+   "__fnRef": "fautomat.termostatoNota"
+  },
+  "escarchaMejorasNota": "s200",
+  "reliquiaFuego": "s201",
+  "memoriaEterna": "s202",
+  "fundicion": {
+   "llegar": "s203",
+   "multiplicar": "s204"
+  },
+  "brasasX": "s205",
+  "fundicionDaria": {
+   "__fnRef": "fautomat.fundicionDaria"
+  },
+  "fundicionApenas": "s206",
+  "fundicionMejora": "s207",
+  "fundicionNota": {
+   "__fnRef": "fautomat.fundicionNota"
+  },
+  "fundiciones": {
+   "__fnRef": "fautomat.fundiciones"
+  }
+ },
+ "cristal": {
+  "cristales": "s208",
+  "porSegundo": {
+   "__fnRef": "fcristal.porSegundo"
+  },
+  "porSegundoQue": "s209",
+  "esquirlas": "s210",
+  "cuantasEsquirlas": {
+   "__fnRef": "fcristal.cuantasEsquirlas"
+  },
+  "escarcha": {
+   "cerrada": "s211",
+   "vidrio": "s212",
+   "total": {
+    "__fnRef": "fcristal.escarcha.total"
+   },
+   "escena": "s213",
+   "espesor": "s214",
+   "porMinuto": {
+    "__fnRef": "fcristal.escarcha.porMinuto"
+   },
+   "aporte": "s215",
+   "aporteQue": "s216",
+   "aporteCuenta": {
+    "__fnRef": "fcristal.escarcha.aporteCuenta"
+   },
+   "ruptura": "s217",
+   "rupturaQue": "s218",
+   "rupturaCuenta": {
+    "__fnRef": "fcristal.escarcha.rupturaCuenta"
+   },
+   "crecimiento": "s219",
+   "crecimientoQue": "s220",
+   "factores": {
+    "base": "s221",
+    "presion": "s222",
+    "crecimiento": "s223",
+    "germen": "s224",
+    "eco2": "s225",
+    "fatiga": "s226",
+    "hieloYFuego": "s227",
+    "templanza": "s228",
+    "enfriando": "s229"
+   },
+   "barra": "s230",
+   "rompeEn": {
+    "__fnRef": "fcristal.escarcha.rompeEn"
+   },
+   "lista": "s231",
+   "romper": "s232",
+   "romperDa": {
+    "__fnRef": "fcristal.escarcha.romperDa"
+   },
+   "sola": "s233",
+   "ahora": {
+    "__fnRef": "fcristal.escarcha.ahora"
+   },
+   "siguiente": {
+    "__fnRef": "fcristal.escarcha.siguiente"
+   },
+   "mejoras": {
+    "crecimiento": [
+     "s234",
+     "s235",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.crecimiento[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.crecimiento[3]"
+     }
+    ],
+    "brillo": [
+     "s236",
+     "s237",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.brillo[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.brillo[3]"
+     }
+    ],
+    "umbral": [
+     "s238",
+     "s239",
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.umbral[2]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.mejoras.umbral[3]"
+     }
+    ]
+   },
+   "nv": {
+    "__fnRef": "fcristal.escarcha.nv"
+   },
+   "que": "s240",
+   "eterna": {
+    "total": {
+     "__fnRef": "fcristal.escarcha.eterna.total"
+    },
+    "ruptura": "s241",
+    "rupturaQue": {
+     "__fnRef": "fcristal.escarcha.eterna.rupturaQue"
+    },
+    "esquirlas": "s242",
+    "esquirlasQue": "s243",
+    "esquirlasCuenta": {
+     "__fnRef": "fcristal.escarcha.eterna.esquirlasCuenta"
+    },
+    "porSegundo": {
+     "__fnRef": "fcristal.escarcha.eterna.porSegundo"
+    },
+    "sigue": "s244",
+    "frena": {
+     "__fnRef": "fcristal.escarcha.eterna.frena"
+    },
+    "mejoras": {
+     "crecimiento": [
+      "s245",
+      "s246",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.crecimiento[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.crecimiento[3]"
+      }
+     ],
+     "brillo": [
+      "s247",
+      "s248",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.brillo[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.brillo[3]"
+      }
+     ],
+     "umbral": [
+      "s249",
+      "s250",
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.umbral[2]"
+      },
+      {
+       "__fnRef": "fcristal.escarcha.eterna.mejoras.umbral[3]"
+      }
+     ]
+    },
+    "que": "s251"
+   },
+   "fuego": {
+    "geoda": [
+     "s252",
+     {
+      "__fnRef": "fcristal.escarcha.fuego.geoda[1]"
+     },
+     {
+      "__fnRef": "fcristal.escarcha.fuego.geoda[2]"
+     }
+    ]
+   },
+   "tenesBrasas": {
+    "__fnRef": "fcristal.escarcha.tenesBrasas"
+   },
+   "refrigerante": "s253",
+   "refrigeranteQue": {
+    "__fnRef": "fcristal.escarcha.refrigeranteQue"
+   },
+   "refrigeranteGratis": {
+    "__fnRef": "fcristal.escarcha.refrigeranteGratis"
+   },
+   "refrigeranteEfecto": {
+    "__fnRef": "fcristal.escarcha.refrigeranteEfecto"
+   }
+  },
+  "totales": "s254",
+  "sistemas": "s255",
+  "pantallas": {
+   "red": "s256",
+   "estratos": "s257",
+   "defectos": "s258",
+   "escarcha": "s259",
+   "relicario": "s260"
+  },
+  "vacia": "s261",
+  "ganados": {
+   "__fnRef": "fcristal.ganados"
+  },
+  "ganadosVarios": {
+   "__fnRef": "fcristal.ganadosVarios"
+  },
+  "topada": "s262",
+  "alInfinito": {
+   "__fnRef": "fcristal.alInfinito"
+  },
+  "intro": [
+   "s263",
+   "s264",
+   "s265"
+  ],
+  "seguir": "s266",
+  "relicario": {
+   "que": "s267",
+   "tipos": {
+    "cauce": [
+     "s268",
+     {
+      "__fnRef": "fcristal.relicario.tipos.cauce[1]"
+     }
+    ],
+    "cascada": [
+     "s269",
+     {
+      "__fnRef": "fcristal.relicario.tipos.cascada[1]"
+     }
+    ],
+    "mutaciones": [
+     "s270",
+     {
+      "__fnRef": "fcristal.relicario.tipos.mutaciones[1]"
+     }
+    ]
+   },
+   "grado": {
+    "__fnRef": "fcristal.relicario.grado"
+   },
+   "elegir": "s271",
+   "elegirQue": "s272",
+   "deDos": {
+    "__fnRef": "fcristal.relicario.deDos"
+   },
+   "lasDos": "s273",
+   "ganadas": {
+    "__fnRef": "fcristal.relicario.ganadas"
+   },
+   "faltan": {
+    "__fnRef": "fcristal.relicario.faltan"
+   },
+   "llenoPop": "s274",
+   "esperando": {
+    "__fnRef": "fcristal.relicario.esperando"
+   },
+   "notaAuto": {
+    "__fnRef": "fcristal.relicario.notaAuto"
+   },
+   "configurar": "s275",
+   "entendido": "s276",
+   "espera": "s277",
+   "ambar": {
+    "__fnRef": "fcristal.relicario.ambar"
+   },
+   "inventario": "s278",
+   "inventarioVacio": "s279",
+   "ocupados": {
+    "__fnRef": "fcristal.relicario.ocupados"
+   },
+   "lleno": "s280",
+   "fusionar": "s281",
+   "fusionarTodo": "s282",
+   "pulir": {
+    "__fnRef": "fcristal.relicario.pulir"
+   },
+   "disolver": "s283",
+   "disolverSeguro": "s284",
+   "disolverQue": "s285",
+   "llenoAuto": {
+    "__fnRef": "fcristal.relicario.llenoAuto"
+   },
+   "pulidoQue": "s286",
+   "fusion": {
+    "__fnRef": "fcristal.relicario.fusion"
+   },
+   "deInfinito": {
+    "__fnRef": "fcristal.relicario.deInfinito"
+   },
+   "engarces": "s287",
+   "vacio": "s288",
+   "comoEngarzar": "s289",
+   "puesta": "s290",
+   "suelta": "s291",
+   "total": "s292",
+   "nada": "s293",
+   "engarzar": {
+    "__fnRef": "fcristal.relicario.engarzar"
+   },
+   "resumen": {
+    "titulo": "s294",
+    "solas": {
+     "__fnRef": "fcristal.relicario.resumen.solas"
+    },
+    "esperan": {
+     "__fnRef": "fcristal.relicario.resumen.esperan"
+    },
+    "multiplica": "s295",
+    "base": "s296",
+    "recocido": {
+     "__fnRef": "fcristal.relicario.resumen.recocido"
+    },
+    "temple": {
+     "__fnRef": "fcristal.relicario.resumen.temple"
+    },
+    "sector": "s297",
+    "lava": "s298",
+    "fuegoX": "s299",
+    "inventario": "s300",
+    "inventarioQue": {
+     "__fnRef": "fcristal.relicario.resumen.inventarioQue"
+    },
+    "total": "s301",
+    "enTotal": "s302",
+    "nivel": {
+     "__fnRef": "fcristal.relicario.resumen.nivel"
+    }
+   },
+   "quitar": {
+    "__fnRef": "fcristal.relicario.quitar"
+   },
+   "pieza": {
+    "__fnRef": "fcristal.relicario.pieza"
+   },
+   "regla": {
+    "titulo": "s303",
+    "nota": "s304",
+    "modos": {
+     "completar": "s305",
+     "fijo": "s306",
+     "rotar": "s307",
+     "subir": "s308",
+     "prioridad": "s309"
+    },
+    "orden": "s310",
+    "subir": {
+     "__fnRef": "fcristal.relicario.regla.subir"
+    },
+    "fusionar": "s311",
+    "equipar": "s312"
+   },
+   "hay": "s313",
+   "fuego": "s314",
+   "todoAuto": "s315"
+  },
+  "defectos": {
+   "que": "s316",
+   "nombres": {
+    "vacancia": "s317",
+    "dislocacion": "s318",
+    "macla": "s319",
+    "impureza": "s320",
+    "fatiga": "s321",
+    "frontera": "s322",
+    "inclusion": "s323",
+    "vidrio": "s324"
+   },
+   "cristal": {
+    "vacancia": "s325",
+    "dislocacion": "s326",
+    "macla": "s327",
+    "impureza": "s328",
+    "fatiga": "s329",
+    "frontera": "s330",
+    "inclusion": "s331",
+    "vidrio": "s332"
+   },
+   "regla": {
+    "vacancia": {
+     "__fnRef": "fcristal.defectos.regla.vacancia"
+    },
+    "dislocacion": {
+     "__fnRef": "fcristal.defectos.regla.dislocacion"
+    },
+    "macla": {
+     "__fnRef": "fcristal.defectos.regla.macla"
+    },
+    "impureza": {
+     "__fnRef": "fcristal.defectos.regla.impureza"
+    },
+    "fatiga": {
+     "__fnRef": "fcristal.defectos.regla.fatiga"
+    },
+    "frontera": {
+     "__fnRef": "fcristal.defectos.regla.frontera"
+    },
+    "inclusion": {
+     "__fnRef": "fcristal.defectos.regla.inclusion"
+    },
+    "vidrio": {
+     "__fnRef": "fcristal.defectos.regla.vidrio"
+    }
+   },
+   "recompensa": {
+    "vacancia": {
+     "__fnRef": "fcristal.defectos.recompensa.vacancia"
+    },
+    "dislocacion": {
+     "__fnRef": "fcristal.defectos.recompensa.dislocacion"
+    },
+    "macla": {
+     "__fnRef": "fcristal.defectos.recompensa.macla"
+    },
+    "impureza": {
+     "__fnRef": "fcristal.defectos.recompensa.impureza"
+    },
+    "fatiga": {
+     "__fnRef": "fcristal.defectos.recompensa.fatiga"
+    },
+    "frontera": {
+     "__fnRef": "fcristal.defectos.recompensa.frontera"
+    },
+    "inclusion": {
+     "__fnRef": "fcristal.defectos.recompensa.inclusion"
+    },
+    "vidrio": {
+     "__fnRef": "fcristal.defectos.recompensa.vidrio"
+    }
+   },
+   "rotulos": {
+    "regla": "s333",
+    "meta": "s334",
+    "requisito": "s335",
+    "recompensa": "s336",
+    "cambia": "s337"
+   },
+   "meta": {
+    "__fnRef": "fcristal.defectos.meta"
+   },
+   "requisito": {
+    "__fnRef": "fcristal.defectos.requisito"
+   },
+   "falta": {
+    "hecho": "s338",
+    "otro": "s339",
+    "anterior": {
+     "__fnRef": "fcristal.defectos.falta.anterior"
+    },
+    "red": {
+     "__fnRef": "fcristal.defectos.falta.red"
+    },
+    "estratos": {
+     "__fnRef": "fcristal.defectos.falta.estratos"
+    },
+    "cristales": {
+     "__fnRef": "fcristal.defectos.falta.cristales"
+    }
+   },
+   "entrar": "s340",
+   "entrarQue": "s341",
+   "abandonar": "s342",
+   "abandonarQue": "s343",
+   "superado": "s344",
+   "enCurso": "s345",
+   "cerrado": "s346",
+   "volver": {
+    "__fnRef": "fcristal.defectos.volver"
+   },
+   "enArena": {
+    "__fnRef": "fcristal.defectos.enArena"
+   },
+   "entrado": {
+    "__fnRef": "fcristal.defectos.entrado"
+   },
+   "abandonado": {
+    "__fnRef": "fcristal.defectos.abandonado"
+   },
+   "ganado": {
+    "__fnRef": "fcristal.defectos.ganado"
+   },
+   "mult": {
+    "violeta": "s347",
+    "cascada": "s348",
+    "presion": "s349",
+    "densidad": "s350",
+    "mutaciones": "s351",
+    "derrumbes": "s352",
+    "colores": "s353",
+    "fatiga": "s354",
+    "reloj": "s355",
+    "escarcha": "s356",
+    "eco": "s357",
+    "reliquias": "s358"
+   },
+   "fuera": {
+    "__fnRef": "fcristal.defectos.fuera"
+   },
+   "emblema": {
+    "__fnRef": "fcristal.defectos.emblema"
+   },
+   "lista": "s359",
+   "carga": {
+    "__fnRef": "fcristal.defectos.carga"
+   },
+   "cargas": {
+    "__fnRef": "fcristal.defectos.cargas"
+   },
+   "porCarga": {
+    "__fnRef": "fcristal.defectos.porCarga"
+   },
+   "combinada": {
+    "__fnRef": "fcristal.defectos.combinada"
+   },
+   "fundida": {
+    "sin_enfriar": "s360",
+    "siempre_frio": "s361",
+    "sin_calor_pila": "s362",
+    "horno_apagado": "s363"
+   },
+   "premioOptica": {
+    "__fnRef": "fcristal.defectos.premioOptica"
+   },
+   "premioCiclo": {
+    "temple_x": {
+     "__fnRef": "fcristal.defectos.premioCiclo.temple_x"
+    },
+    "teq_K": {
+     "__fnRef": "fcristal.defectos.premioCiclo.teq_K"
+    },
+    "refrig": {
+     "__fnRef": "fcristal.defectos.premioCiclo.refrig"
+    },
+    "calor_x": {
+     "__fnRef": "fcristal.defectos.premioCiclo.calor_x"
+    }
+   },
+   "cargaGanada": {
+    "__fnRef": "fcristal.defectos.cargaGanada"
+   },
+   "grupos": [
+    "s364",
+    "s365"
+   ]
+  },
+  "estratos": {
+   "cerrado": "s366",
+   "que": "s367",
+   "total": {
+    "__fnRef": "fcristal.estratos.total"
+   },
+   "velocidad": "s368",
+   "velocidadQue": "s369",
+   "aporteQue": "s370",
+   "aporteCuenta": {
+    "__fnRef": "fcristal.estratos.aporteCuenta"
+   },
+   "estrato": {
+    "__fnRef": "fcristal.estratos.estrato"
+   },
+   "granos": "s371",
+   "ritmo": {
+    "__fnRef": "fcristal.estratos.ritmo"
+   },
+   "tope": "s372",
+   "aporte": "s373",
+   "abrir": "s374",
+   "sinAbrir": "s375",
+   "bajar": "s376",
+   "escena": "s377",
+   "roca": {
+    "__fnRef": "fcristal.estratos.roca"
+   },
+   "permEfecto": {
+    "__fnRef": "fcristal.estratos.permEfecto"
+   },
+   "presEfecto": {
+    "__fnRef": "fcristal.estratos.presEfecto"
+   },
+   "arriba": "s378",
+   "abajo": "s379",
+   "perm": "s380",
+   "pres": "s381",
+   "nv": {
+    "__fnRef": "fcristal.estratos.nv"
+   },
+   "permQue": {
+    "__fnRef": "fcristal.estratos.permQue"
+   },
+   "presQue": {
+    "__fnRef": "fcristal.estratos.presQue"
+   }
+  },
+  "red": {
+   "que": "s382",
+   "nivel": {
+    "__fnRef": "fcristal.red.nivel"
+   },
+   "costo": {
+    "__fnRef": "fcristal.red.costo"
+   },
+   "sinComprar": "s383",
+   "completo": "s384",
+   "ahora": {
+    "__fnRef": "fcristal.red.ahora"
+   },
+   "comprar": {
+    "__fnRef": "fcristal.red.comprar"
+   },
+   "escena": "s385",
+   "bajoHielo": "s386",
+   "sorpresa": "s387",
+   "zoom": "s388",
+   "zoomPista": "s389",
+   "nv": {
+    "__fnRef": "fcristal.red.nv"
+   },
+   "ahoraRotulo": "s390",
+   "siguienteRotulo": "s391",
+   "nivel1": "s392",
+   "verNivel": {
+    "__fnRef": "fcristal.red.verNivel"
+   },
+   "enNivel": {
+    "__fnRef": "fcristal.red.enNivel"
+   },
+   "cerrado": "s393",
+   "hielo": "s394",
+   "requiere": "s395",
+   "nodos": {
+    "memoria": [
+     "s396",
+     "s397",
+     {
+      "__fnRef": "fcristal.red.nodos.memoria[2]"
+     }
+    ],
+    "eco": [
+     "s398",
+     "s399",
+     {
+      "__fnRef": "fcristal.red.nodos.eco[2]"
+     }
+    ],
+    "sedimentacion": [
+     "s400",
+     "s401",
+     {
+      "__fnRef": "fcristal.red.nodos.sedimentacion[2]"
+     }
+    ],
+    "estratos": [
+     "s402",
+     "s403",
+     {
+      "__fnRef": "fcristal.red.nodos.estratos[2]"
+     }
+    ],
+    "defectos": [
+     "s404",
+     "s405",
+     {
+      "__fnRef": "fcristal.red.nodos.defectos[2]"
+     }
+    ],
+    "ruptura": [
+     "s406",
+     "s407",
+     {
+      "__fnRef": "fcristal.red.nodos.ruptura[2]"
+     }
+    ],
+    "compactacion": [
+     "s408",
+     "s409",
+     {
+      "__fnRef": "fcristal.red.nodos.compactacion[2]"
+     }
+    ],
+    "presion": [
+     "s410",
+     "s411",
+     {
+      "__fnRef": "fcristal.red.nodos.presion[2]"
+     }
+    ],
+    "engarces": [
+     "s412",
+     "s413",
+     {
+      "__fnRef": "fcristal.red.nodos.engarces[2]"
+     }
+    ],
+    "cascada_plus": [
+     "s414",
+     "s415",
+     {
+      "__fnRef": "fcristal.red.nodos.cascada_plus[2]"
+     }
+    ],
+    "mutacion_plus": [
+     "s416",
+     "s417",
+     {
+      "__fnRef": "fcristal.red.nodos.mutacion_plus[2]"
+     }
+    ],
+    "inercia": [
+     "s418",
+     "s419",
+     {
+      "__fnRef": "fcristal.red.nodos.inercia[2]"
+     }
+    ],
+    "cristalografia": [
+     "s420",
+     "s421",
+     {
+      "__fnRef": "fcristal.red.nodos.cristalografia[2]"
+     }
+    ],
+    "eco2": [
+     "s422",
+     "s423",
+     {
+      "__fnRef": "fcristal.red.nodos.eco2[2]"
+     }
+    ],
+    "defectos2": [
+     "s424",
+     "s425",
+     {
+      "__fnRef": "fcristal.red.nodos.defectos2[2]"
+     }
+    ],
+    "germen": [
+     "s426",
+     "s427",
+     {
+      "__fnRef": "fcristal.red.nodos.germen[2]"
+     }
+    ],
+    "frio": [
+     "s428",
+     "s429",
+     {
+      "__fnRef": "fcristal.red.nodos.frio[2]"
+     }
+    ],
+    "compactacion2": [
+     "s430",
+     "s431",
+     {
+      "__fnRef": "fcristal.red.nodos.compactacion2[2]"
+     }
+    ],
+    "sedimento2": [
+     "s432",
+     "s433",
+     {
+      "__fnRef": "fcristal.red.nodos.sedimento2[2]"
+     }
+    ],
+    "capilaridad": [
+     "s434",
+     "s435",
+     {
+      "__fnRef": "fcristal.red.nodos.capilaridad[2]"
+     }
+    ],
+    "abismo": [
+     "s436",
+     "s437",
+     {
+      "__fnRef": "fcristal.red.nodos.abismo[2]"
+     }
+    ],
+    "engarces2": [
+     "s438",
+     "s439",
+     {
+      "__fnRef": "fcristal.red.nodos.engarces2[2]"
+     }
+    ],
+    "cristalografia2": [
+     "s440",
+     "s441",
+     {
+      "__fnRef": "fcristal.red.nodos.cristalografia2[2]"
+     }
+    ],
+    "deshielo": [
+     "s442",
+     "s443",
+     {
+      "__fnRef": "fcristal.red.nodos.deshielo[2]"
+     }
+    ],
+    "ruptura2": [
+     "s444",
+     "s445",
+     {
+      "__fnRef": "fcristal.red.nodos.ruptura2[2]"
+     }
+    ]
+   }
+  }
+ },
+ "resumen": {
+  "subtitulo": "s446",
+  "tiempo": "s447",
+  "infinitos": "s448",
+  "defectos": "s449",
+  "avalancha": "s450",
+  "reliquia": "s451",
+  "descargar": "s452",
+  "archivo": "s453",
+  "alt": "s454",
+  "capa2": {
+   "subtitulo": "s455",
+   "fundiciones": "s456",
+   "temperatura": "s457",
+   "vidrio": "s458",
+   "archivo": "s459",
+   "alt": "s460"
+  }
+ },
+ "comunidad": {
+  "discord": "s461",
+  "itch": "s462",
+  "titulo": "s463",
+  "texto": "s464",
+  "cerrar": "s465"
+ },
+ "ausencia": {
+  "calculando": "s466",
+  "titulo": "s467",
+  "fuera": {
+   "__fnRef": "fausencia.fuera"
+  },
+  "tiempo": {
+   "__fnRef": "fausencia.tiempo"
+  },
+  "regla": {
+   "__fnRef": "fausencia.regla"
+  },
+  "defecto": "s468",
+  "energia": "s469",
+  "compresiones": {
+   "__fnRef": "fausencia.compresiones"
+  },
+  "seguir": "s470",
+  "sinInfinito": "s471",
+  "estratos": "s472",
+  "estrato": {
+   "__fnRef": "fausencia.estrato"
+  },
+  "crecio": {
+   "__fnRef": "fausencia.crecio"
+  },
+  "escarcha": {
+   "__fnRef": "fausencia.escarcha"
+  }
+ },
+ "zoom": {
+  "nombre": "s473",
+  "pista": "s474"
+ },
+ "sinWebGL": "s475",
+ "secreto": "s476",
+ "sinGuardar": "s477",
+ "otraPestana": {
+  "titulo": "s478",
+  "texto": "s479",
+  "jugarAca": "s480"
+ },
+ "guardadoRoto": {
+  "titulo": "s481",
+  "texto": "s482",
+  "empezar": "s483",
+  "copiar": "s484",
+  "copiado": "s485",
+  "copiaAMano": "s486"
+ },
+ "menu": {
+  "abrir": "s487",
+  "estadisticas": "s488",
+  "cerrar": "s489",
+  "pestanas": {
+   "estadisticas": "s490",
+   "logros": "s491",
+   "ajustes": "s492"
+  },
+  "logros": "s493",
+  "guardarImagen": "s494",
+  "ayuda": "s495"
+ },
+ "foto": {
+  "guardada": "s496",
+  "mandala": "s497",
+  "pie": {
+   "__fnRef": "ffoto.pie"
+  }
+ },
+ "estadisticas": {
+  "titulo": "s498",
+  "pestanas": {
+   "produccion": "s499",
+   "valor": "s500",
+   "corridas": "s501",
+   "avalanchas": "s502",
+   "general": "s503"
+  },
+  "valorV": {
+   "titulo": "s504",
+   "ayuda": "s505",
+   "fuentes": {
+    "colores": "s506",
+    "anillos": "s507",
+    "cascada": "s508",
+    "mutaciones": "s509",
+    "presion": "s510",
+    "eco": "s511",
+    "escarcha": "s512",
+    "reliquias": "s513",
+    "defectos": "s514"
+   },
+   "reliquias": {
+    "cauce": "s515",
+    "cascada": "s516",
+    "mutaciones": "s517"
+   }
+  },
+  "energiaPorSegundo": "s518",
+  "ayudaBarra": "s519",
+  "factores": {
+   "caudal": "s520",
+   "derrumbes": "s521",
+   "ambar": "s522",
+   "coral": "s523",
+   "jade": "s524",
+   "violeta": "s525",
+   "anillos": "s526",
+   "cascada": "s527",
+   "mutaciones": "s528",
+   "presion": "s529",
+   "densidad": "s530",
+   "escarcha": "s531"
+  },
+  "partes": {
+   "base": {
+    "__fnRef": "festadisticas.partes.base"
+   },
+   "niveles": {
+    "__fnRef": "festadisticas.partes.niveles"
+   },
+   "hitos": {
+    "__fnRef": "festadisticas.partes.hitos"
+   },
+   "k": {
+    "__fnRef": "festadisticas.partes.k"
+   },
+   "granos": {
+    "__fnRef": "festadisticas.partes.granos"
+   },
+   "cantidad": {
+    "__fnRef": "festadisticas.partes.cantidad"
+   },
+   "expansion": {
+    "__fnRef": "festadisticas.partes.expansion"
+   },
+   "c": {
+    "__fnRef": "festadisticas.partes.c"
+   },
+   "mutCaudal": {
+    "__fnRef": "festadisticas.partes.mutCaudal"
+   },
+   "mutColores": {
+    "__fnRef": "festadisticas.partes.mutColores"
+   },
+   "escarchaAporte": {
+    "__fnRef": "festadisticas.partes.escarchaAporte"
+   },
+   "exponente": {
+    "__fnRef": "festadisticas.partes.exponente"
+   }
+  },
+  "expandir": {
+   "__fnRef": "festadisticas.expandir"
+  },
+  "numero": "s532",
+  "duracion": "s533",
+  "energia": "s534",
+  "densidad": "s535",
+  "porMinuto": "s536",
+  "masRapida": "s537",
+  "sinCorridas": "s538",
+  "ultimas": {
+   "__fnRef": "festadisticas.ultimas"
+  },
+  "leyPotencias": "s539",
+  "ejeTamano": "s540",
+  "ejeCantidad": "s541",
+  "pendiente": {
+   "__fnRef": "festadisticas.pendiente"
+  },
+  "sinAvalanchas": "s542",
+  "record": "s543",
+  "mayorCorrida": "s544",
+  "contadas": "s545",
+  "derrumbesPila": "s546",
+  "tiempoTotal": "s547",
+  "tiempoCorrida": "s548",
+  "partida": "s549",
+  "mejorCorrida": "s550",
+  "granosTotales": "s551",
+  "derrumbesTotales": "s552",
+  "compresiones": "s553",
+  "graficoEnergia": "s554",
+  "ninguna": "s555",
+  "derrumbes": "s556"
+ },
+ "logros": {
+  "deTotal": {
+   "__fnRef": "flogros.deTotal"
+  },
+  "titulo": "s557",
+  "capas": {
+   "pila": "s558",
+   "cristalizacion": "s559",
+   "fuego": "s560",
+   "secretos": "s561"
+  },
+  "bloqueada": {
+   "cristalizacion": "s562",
+   "fuego": "s563"
+  },
+  "porCapa": "s564",
+  "cuenta": {
+   "__fnRef": "flogros.cuenta"
+  },
+  "volver": "s565",
+  "conseguido": "s566",
+  "pendiente": "s567",
+  "nuevo": "s568",
+  "recompensa": {
+   "paleta": "s569",
+   "efecto": "s570",
+   "marco": "s571",
+   "fondo": "s572",
+   "red": "s573",
+   "especial": "s574"
+  },
+  "lista": {
+   "derrumbe": [
+    "s575",
+    {
+     "__fnRef": "flogros.lista.derrumbe[1]"
+    }
+   ],
+   "granos": [
+    {
+     "__fnRef": "flogros.lista.granos[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.granos[1]"
+    }
+   ],
+   "avalancha": [
+    {
+     "__fnRef": "flogros.lista.avalancha[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.avalancha[1]"
+    }
+   ],
+   "colores": [
+    "s576",
+    {
+     "__fnRef": "flogros.lista.colores[1]"
+    }
+   ],
+   "hito": [
+    "s577",
+    {
+     "__fnRef": "flogros.lista.hito[1]"
+    }
+   ],
+   "anillo": [
+    {
+     "__fnRef": "flogros.lista.anillo[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anillo[1]"
+    }
+   ],
+   "compresion": [
+    "s578",
+    {
+     "__fnRef": "flogros.lista.compresion[1]"
+    }
+   ],
+   "sinAmbar": [
+    "s579",
+    {
+     "__fnRef": "flogros.lista.sinAmbar[1]"
+    }
+   ],
+   "cascada": [
+    "s580",
+    {
+     "__fnRef": "flogros.lista.cascada[1]"
+    }
+   ],
+   "mutacion": [
+    "s581",
+    {
+     "__fnRef": "flogros.lista.mutacion[1]"
+    }
+   ],
+   "mutaciones": [
+    "s582",
+    {
+     "__fnRef": "flogros.lista.mutaciones[1]"
+    }
+   ],
+   "densidad": [
+    {
+     "__fnRef": "flogros.lista.densidad[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.densidad[1]"
+    }
+   ],
+   "anilloGrande": [
+    {
+     "__fnRef": "flogros.lista.anilloGrande[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anilloGrande[1]"
+    }
+   ],
+   "record": [
+    {
+     "__fnRef": "flogros.lista.record[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.record[1]"
+    }
+   ],
+   "infinito": [
+    "s583",
+    {
+     "__fnRef": "flogros.lista.infinito[1]"
+    }
+   ],
+   "llena": [
+    "s584",
+    {
+     "__fnRef": "flogros.lista.llena[1]"
+    }
+   ],
+   "alud": [
+    "s585",
+    {
+     "__fnRef": "flogros.lista.alud[1]"
+    }
+   ],
+   "anilloMedio": [
+    {
+     "__fnRef": "flogros.lista.anilloMedio[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.anilloMedio[1]"
+    }
+   ],
+   "mandala": [
+    "s586",
+    {
+     "__fnRef": "flogros.lista.mandala[1]"
+    }
+   ],
+   "diez": [
+    {
+     "__fnRef": "flogros.lista.diez[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.diez[1]"
+    }
+   ],
+   "relampago": [
+    "s587",
+    {
+     "__fnRef": "flogros.lista.relampago[1]"
+    }
+   ],
+   "piloto": [
+    "s588",
+    {
+     "__fnRef": "flogros.lista.piloto[1]"
+    }
+   ],
+   "densidadAlta": [
+    {
+     "__fnRef": "flogros.lista.densidadAlta[0]"
+    },
+    {
+     "__fnRef": "flogros.lista.densidadAlta[1]"
+    }
+   ],
+   "cristal": [
+    "s589",
+    {
+     "__fnRef": "flogros.lista.cristal[1]"
+    }
+   ],
+   "escarcha": [
+    "s590",
+    {
+     "__fnRef": "flogros.lista.escarcha[1]"
+    }
+   ],
+   "romper": [
+    "s591",
+    {
+     "__fnRef": "flogros.lista.romper[1]"
+    }
+   ],
+   "anillo3": [
+    "s592",
+    {
+     "__fnRef": "flogros.lista.anillo3[1]"
+    }
+   ],
+   "fatiga": [
+    "s593",
+    {
+     "__fnRef": "flogros.lista.fatiga[1]"
+    }
+   ],
+   "frontera": [
+    "s594",
+    {
+     "__fnRef": "flogros.lista.frontera[1]"
+    }
+   ],
+   "inclusion": [
+    "s595",
+    {
+     "__fnRef": "flogros.lista.inclusion[1]"
+    }
+   ],
+   "vidrio": [
+    "s596",
+    {
+     "__fnRef": "flogros.lista.vidrio[1]"
+    }
+   ],
+   "finCapa": [
+    "s597",
+    {
+     "__fnRef": "flogros.lista.finCapa[1]"
+    }
+   ],
+   "chispa": [
+    "s598",
+    {
+     "__fnRef": "flogros.lista.chispa[1]"
+    }
+   ],
+   "puntoFusion": [
+    "s599",
+    {
+     "__fnRef": "flogros.lista.puntoFusion[1]"
+    }
+   ],
+   "fragua": [
+    "s600",
+    {
+     "__fnRef": "flogros.lista.fragua[1]"
+    }
+   ],
+   "rojoVivo": [
+    "s601",
+    {
+     "__fnRef": "flogros.lista.rojoVivo[1]"
+    }
+   ],
+   "rojoBlanco": [
+    "s602",
+    {
+     "__fnRef": "flogros.lista.rojoBlanco[1]"
+    }
+   ],
+   "brasero": [
+    "s603",
+    {
+     "__fnRef": "flogros.lista.brasero[1]"
+    }
+   ],
+   "primerVidrio": [
+    "s604",
+    {
+     "__fnRef": "flogros.lista.primerVidrio[1]"
+    }
+   ],
+   "soplador": [
+    "s605",
+    {
+     "__fnRef": "flogros.lista.soplador[1]"
+    }
+   ],
+   "lava": [
+    "s606",
+    {
+     "__fnRef": "flogros.lista.lava[1]"
+    }
+   ],
+   "redArdiente": [
+    "s607",
+    {
+     "__fnRef": "flogros.lista.redArdiente[1]"
+    }
+   ],
+   "sinLimites": [
+    "s608",
+    {
+     "__fnRef": "flogros.lista.sinLimites[1]"
+    }
+   ],
+   "inviernoEterno": [
+    "s609",
+    {
+     "__fnRef": "flogros.lista.inviernoEterno[1]"
+    }
+   ],
+   "manosLibres": [
+    "s610",
+    {
+     "__fnRef": "flogros.lista.manosLibres[1]"
+    }
+   ],
+   "aFondo": [
+    "s611",
+    {
+     "__fnRef": "flogros.lista.aFondo[1]"
+    }
+   ],
+   "todoFalla": [
+    "s612",
+    {
+     "__fnRef": "flogros.lista.todoFalla[1]"
+    }
+   ],
+   "masAlla": [
+    "s613",
+    {
+     "__fnRef": "flogros.lista.masAlla[1]"
+    }
+   ],
+   "e1000": [
+    "s614",
+    {
+     "__fnRef": "flogros.lista.e1000[1]"
+    }
+   ],
+   "relampagoFuego": [
+    "s615",
+    {
+     "__fnRef": "flogros.lista.relampagoFuego[1]"
+    }
+   ],
+   "ignicion": [
+    "s616",
+    {
+     "__fnRef": "flogros.lista.ignicion[1]"
+    }
+   ]
+  },
+  "secretos": "s617",
+  "secretosLista": {
+   "aFuegoLento": [
+    "s618",
+    "s619",
+    "s620"
+   ],
+   "jugarConFuego": [
+    "s621",
+    "s622",
+    "s623"
+   ],
+   "lenaAlFuego": [
+    "s624",
+    "s625",
+    "s626"
+   ],
+   "fenix": [
+    "s627",
+    "s628",
+    "s629"
+   ],
+   "hieloYFuego": [
+    "s630",
+    "s631",
+    "s632"
+   ],
+   "infinitoRapido": [
+    "s633",
+    "s634",
+    "s635"
+   ],
+   "galleta": [
+    "s636",
+    "s637",
+    "s638"
+   ],
+   "paciencia": [
+    "s639",
+    "s640",
+    "s641"
+   ],
+   "anio1987": [
+    "s642",
+    "s643",
+    "s644"
+   ],
+   "tormenta": [
+    "s645",
+    "s646",
+    "s647"
+   ],
+   "conmutativo": [
+    "s648",
+    "s649",
+    "s650"
+   ],
+   "minimalista": [
+    "s651",
+    "s652",
+    "s653"
+   ],
+   "monocromo": [
+    "s654",
+    "s655",
+    "s656"
+   ],
+   "microscopio": [
+    "s657",
+    "s658",
+    "s659"
+   ],
+   "fotografo": [
+    "s660",
+    "s661",
+    "s662"
+   ],
+   "insomnio": [
+    "s663",
+    "s664",
+    "s665"
+   ],
+   "capicua": [
+    "s666",
+    "s667",
+    "s668"
+   ],
+   "volviste": [
+    "s669",
+    "s670",
+    "s671"
+   ],
+   "borde": [
+    "s672",
+    "s673",
+    "s674"
+   ],
+   "konami": [
+    "s675",
+    "s676",
+    "s677"
+   ],
+   "arena": [
+    "s678",
+    "s679",
+    "s680"
+   ],
+   "firma": [
+    "s681",
+    "s682",
+    "s683"
+   ],
+   "tempano": [
+    "s684",
+    "s685",
+    "s686"
+   ],
+   "terco": [
+    "s687",
+    "s688",
+    "s689"
+   ]
+  },
+  "secretoOculto": "s690"
+ },
+ "cosmeticos": {
+  "paleta": {
+   "arena": "s691",
+   "brasa": "s692",
+   "aurora": "s693",
+   "glaciar": "s694",
+   "ceniza": "s695",
+   "musgo": "s696",
+   "tinta": "s697",
+   "negativo": "s698",
+   "oroViejo": "s699",
+   "papelViejo": "s700",
+   "todoAmbar": "s701",
+   "simetria": "s702",
+   "escarcha": "s703",
+   "vidrio": "s704",
+   "plasma": "s705"
+  },
+  "efecto": {
+   "normal": "s706",
+   "blanco": "s707",
+   "estela": "s708",
+   "chispas": "s709",
+   "cascada": "s710",
+   "relampago": "s711",
+   "mutante": "s712",
+   "arcoiris": "s713",
+   "oro": "s714",
+   "rayo": "s715",
+   "lupa": "s716",
+   "arcoirisVivo": "s717",
+   "espejo": "s718",
+   "horizonte": "s719",
+   "hexagonos": "s720",
+   "latido": "s721",
+   "burbujas": "s722"
+  },
+  "marco": {
+   "ninguno": "s723",
+   "fino": "s724",
+   "doble": "s725",
+   "anillos": "s726",
+   "orbitas": "s727",
+   "muescas": "s728",
+   "denso": "s729",
+   "rosa": "s730",
+   "infinito": "s731",
+   "galleta": "s732",
+   "polaroid": "s733",
+   "arenaDorada": "s734",
+   "exponent": "s735",
+   "anilloHelado": "s736",
+   "bordesGrano": "s737",
+   "terco": "s738"
+  },
+  "fondo": {
+   "noche": "s739",
+   "arenaSeca": "s740",
+   "milimetrado": "s741",
+   "desierto": "s742",
+   "fractal": "s743",
+   "hielo": "s744",
+   "aurora": "s745",
+   "vacio": "s746",
+   "grietas": "s747",
+   "tempano": "s748",
+   "brasas": "s749"
+  },
+  "cursor": {
+   "sistema": "s750",
+   "arena": "s751",
+   "cristal": "s752",
+   "brasa": "s753"
+  },
+  "red": {
+   "hielo": "s754",
+   "lava": "s755"
+  },
+  "especial": {
+   "lluvia": "s756"
+  }
+ },
+ "version": {
+  "hay": "s757",
+  "actualizar": "s758",
+  "rotulo": "s759"
+ },
+ "opciones": {
+  "creditos": [
+   [
+    "s760",
+    "s761"
+   ],
+   [
+    "s762",
+    "s763"
+   ],
+   [
+    "s764",
+    "s765"
+   ]
+  ],
+  "pestanas": {
+   "aspecto": "s766",
+   "juego": "s767",
+   "partida": "s768",
+   "teclado": "s769",
+   "creditos": "s770"
+  },
+  "cuantos": {
+   "__fnRef": "fopciones.cuantos"
+  },
+  "bloqueadoPor": {
+   "__fnRef": "fopciones.bloqueadoPor"
+  },
+  "enUso": "s771",
+  "paletaDesc": "s772",
+  "efectoDesc": "s773",
+  "marcoDesc": "s774",
+  "fondo": "s775",
+  "fondoDesc": "s776",
+  "cursor": "s777",
+  "cursorDesc": "s778",
+  "cursorPide": {
+   "arena": "s779",
+   "cristal": "s780",
+   "brasa": "s781"
+  },
+  "red": "s782",
+  "redDesc": "s783",
+  "estudio": "s784",
+  "logoEstudio": "s785",
+  "fotoDesc": "s786",
+  "notacionDesc": "s787",
+  "reducirDesc": "s788",
+  "movimiento": "s789",
+  "calmaDesc": "s790",
+  "avisos": "s791",
+  "avisosDesc": "s792",
+  "tiposAviso": {
+   "revelado": [
+    "s793",
+    "s794"
+   ],
+   "infinito": [
+    "s795",
+    "s796"
+   ],
+   "auto": [
+    "s797",
+    "s798"
+   ],
+   "reliquia": [
+    "s799",
+    "s800"
+   ],
+   "defectos": [
+    "s801",
+    "s802"
+   ],
+   "logros": [
+    "s803",
+    "s804"
+   ]
+  },
+  "ahorro": "s805",
+  "ahorroDesc": "s806",
+  "fps": "s807",
+  "fpsDesc": "s808",
+  "daltonismoDesc": "s809",
+  "tuPartida": "s810",
+  "guardadoAuto": "s811",
+  "exportarDesc": "s812",
+  "importarDesc": "s813",
+  "zonaPeligro": "s814",
+  "borrarDesc": "s815",
+  "aspecto": "s816",
+  "paleta": "s817",
+  "efecto": "s818",
+  "marco": "s819",
+  "foto": "s820",
+  "archivoFoto": "s821",
+  "masConLogros": "s822",
+  "daltonismoManda": "s823",
+  "notacion": "s824",
+  "idioma": "s825",
+  "idiomaDesc": "s826",
+  "idiomas": {
+   "es": "s827",
+   "en": "s828"
+  },
+  "volumen": "s829",
+  "volumenDesc": "s830",
+  "volumenes": {
+   "volEfectos": [
+    "s831",
+    "s832"
+   ],
+   "volMusica": [
+    "s833",
+    "s834"
+   ]
+  },
+  "daltonismo": "s835",
+  "partida": "s836",
+  "guardarAhora": "s837",
+  "guardado": "s838",
+  "exportar": "s839",
+  "exportado": "s840",
+  "reportar": "s841",
+  "reportarDesc": "s842",
+  "reportado": "s843",
+  "reportadoSinCopiar": "s844",
+  "reporteEncabezado": {
+   "__fnRef": "fopciones.reporteEncabezado"
+  },
+  "reporteErrores": "s845",
+  "reportePartida": "s846",
+  "copias": "s847",
+  "copiasDesc": "s848",
+  "copiaDe": {
+   "__fnRef": "fopciones.copiaDe"
+  },
+  "recuperar": "s849",
+  "recuperarConfirma": "s850",
+  "estadisticas": "s851",
+  "estadisticasDesc": "s852",
+  "estadisticasDnt": "s853",
+  "privacidad": "s854",
+  "privacidadLink": "s855",
+  "exportadoSinCopiar": "s856",
+  "importar": "s857",
+  "pegar": "s858",
+  "importarMal": "s859",
+  "noSeEscribio": "s860",
+  "importarConfirma": {
+   "__fnRef": "fopciones.importarConfirma"
+  },
+  "descPartida": {
+   "__fnRef": "fopciones.descPartida"
+  },
+  "reemplazar": "s861",
+  "cancelar": "s862",
+  "borrar": "s863",
+  "borrarConfirma": "s864",
+  "borrarSi": "s865",
+  "borrarConfirma2": "s866",
+  "borrarDefinitivo": "s867",
+  "teclado": "s868",
+  "teclas": [
+   [
+    "s869",
+    "s870"
+   ],
+   [
+    "s871",
+    "s872"
+   ],
+   [
+    "s873",
+    "s874"
+   ],
+   [
+    "s875",
+    "s876"
+   ],
+   [
+    "s877",
+    "s878"
+   ],
+   [
+    "s879",
+    "s880"
+   ],
+   [
+    "s881",
+    "s882"
+   ],
+   [
+    "s883",
+    "s884"
+   ],
+   [
+    "s885",
+    "s886"
+   ],
+   [
+    "s887",
+    "s888"
+   ]
+  ]
+ },
+ "revelado": {
+  "derrumbes": "s889",
+  "tienda": "s890",
+  "color0": "s891",
+  "color1": "s892",
+  "color2": "s893",
+  "color3": "s894",
+  "anillos": "s895",
+  "compresion": "s896",
+  "cascada": "s897",
+  "mutaciones": "s898",
+  "cristales_s": "s899",
+  "auto_compresion_auto": "s900"
+ },
+ "autocompradores": {
+  "__fnRef": "fautocompradores"
+ },
+ "ayuda": {
+  "titulo": "s901",
+  "que": "s902",
+  "desbloqueo": "s903",
+  "siempre": "s904",
+  "como": "s905",
+  "numeros": "s906",
+  "consejo": "s907",
+  "bloqueada": "s908",
+  "volver": "s909",
+  "descubiertas": {
+   "__fnRef": "fayuda.descubiertas"
+  },
+  "m": {
+   "pila": {
+    "titulo": "s910",
+    "req": {
+     "__fnRef": "fayuda.m.pila.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.pila.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.pila.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.pila.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.pila.consejo"
+    }
+   },
+   "caudal": {
+    "titulo": "s911",
+    "req": {
+     "__fnRef": "fayuda.m.caudal.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.caudal.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.caudal.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.caudal.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.caudal.consejo"
+    }
+   },
+   "colores": {
+    "titulo": "s912",
+    "req": {
+     "__fnRef": "fayuda.m.colores.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.colores.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.colores.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.colores.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.colores.consejo"
+    }
+   },
+   "anillos": {
+    "titulo": "s913",
+    "req": {
+     "__fnRef": "fayuda.m.anillos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.anillos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.anillos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.anillos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.anillos.consejo"
+    }
+   },
+   "compresion": {
+    "titulo": "s914",
+    "req": {
+     "__fnRef": "fayuda.m.compresion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.compresion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.compresion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.compresion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.compresion.consejo"
+    }
+   },
+   "cascada": {
+    "titulo": "s915",
+    "req": {
+     "__fnRef": "fayuda.m.cascada.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cascada.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cascada.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cascada.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cascada.consejo"
+    }
+   },
+   "mutaciones": {
+    "titulo": "s916",
+    "req": {
+     "__fnRef": "fayuda.m.mutaciones.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.mutaciones.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.mutaciones.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.mutaciones.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.mutaciones.consejo"
+    }
+   },
+   "auto": {
+    "titulo": "s917",
+    "req": {
+     "__fnRef": "fayuda.m.auto.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.auto.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.auto.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.auto.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.auto.consejo"
+    }
+   },
+   "infinito": {
+    "titulo": "s918",
+    "req": {
+     "__fnRef": "fayuda.m.infinito.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.infinito.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.infinito.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.infinito.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.infinito.consejo"
+    }
+   },
+   "offline": {
+    "titulo": "s919",
+    "req": {
+     "__fnRef": "fayuda.m.offline.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.offline.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.offline.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.offline.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.offline.consejo"
+    }
+   },
+   "cristales": {
+    "titulo": "s920",
+    "req": {
+     "__fnRef": "fayuda.m.cristales.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cristales.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cristales.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cristales.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cristales.consejo"
+    }
+   },
+   "red": {
+    "titulo": "s921",
+    "req": {
+     "__fnRef": "fayuda.m.red.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.red.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.red.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.red.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.red.consejo"
+    }
+   },
+   "relicario": {
+    "titulo": "s922",
+    "req": {
+     "__fnRef": "fayuda.m.relicario.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.relicario.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.relicario.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.relicario.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.relicario.consejo"
+    }
+   },
+   "automat": {
+    "titulo": "s923",
+    "req": {
+     "__fnRef": "fayuda.m.automat.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.automat.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.automat.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.automat.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.automat.consejo"
+    }
+   },
+   "estratos": {
+    "titulo": "s924",
+    "req": {
+     "__fnRef": "fayuda.m.estratos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.estratos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.estratos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.estratos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.estratos.consejo"
+    }
+   },
+   "romper": {
+    "titulo": "s925",
+    "req": {
+     "__fnRef": "fayuda.m.romper.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.romper.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.romper.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.romper.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.romper.consejo"
+    }
+   },
+   "defectos": {
+    "titulo": "s926",
+    "req": {
+     "__fnRef": "fayuda.m.defectos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.defectos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.defectos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.defectos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.defectos.consejo"
+    }
+   },
+   "escarcha": {
+    "titulo": "s927",
+    "req": {
+     "__fnRef": "fayuda.m.escarcha.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.escarcha.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.escarcha.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.escarcha.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.escarcha.consejo"
+    }
+   },
+   "pulido": {
+    "titulo": "s928",
+    "req": {
+     "__fnRef": "fayuda.m.pulido.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.pulido.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.pulido.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.pulido.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.pulido.consejo"
+    }
+   },
+   "fundicion": {
+    "titulo": "s929",
+    "req": {
+     "__fnRef": "fayuda.m.fundicion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fundicion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fundicion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fundicion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fundicion.consejo"
+    }
+   },
+   "temperatura": {
+    "titulo": "s930",
+    "req": {
+     "__fnRef": "fayuda.m.temperatura.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.temperatura.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.temperatura.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.temperatura.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.temperatura.consejo"
+    }
+   },
+   "temple": {
+    "titulo": "s931",
+    "req": {
+     "__fnRef": "fayuda.m.temple.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.temple.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.temple.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.temple.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.temple.consejo"
+    }
+   },
+   "motor": {
+    "titulo": "s932",
+    "req": {
+     "__fnRef": "fayuda.m.motor.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.motor.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.motor.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.motor.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.motor.consejo"
+    }
+   },
+   "red_fuego": {
+    "titulo": "s933",
+    "req": {
+     "__fnRef": "fayuda.m.red_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.red_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.red_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.red_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.red_fuego.consejo"
+    }
+   },
+   "esquirlas_fuego": {
+    "titulo": "s934",
+    "req": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.esquirlas_fuego.consejo"
+    }
+   },
+   "horno": {
+    "titulo": "s935",
+    "req": {
+     "__fnRef": "fayuda.m.horno.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.horno.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.horno.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.horno.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.horno.consejo"
+    }
+   },
+   "lecho": {
+    "titulo": "s936",
+    "req": {
+     "__fnRef": "fayuda.m.lecho.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.lecho.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.lecho.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.lecho.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.lecho.consejo"
+    }
+   },
+   "desborde": {
+    "titulo": "s937",
+    "req": {
+     "__fnRef": "fayuda.m.desborde.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.desborde.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.desborde.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.desborde.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.desborde.consejo"
+    }
+   },
+   "escarcha_eterna": {
+    "titulo": "s938",
+    "req": {
+     "__fnRef": "fayuda.m.escarcha_eterna.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.escarcha_eterna.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.escarcha_eterna.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.escarcha_eterna.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.escarcha_eterna.consejo"
+    }
+   },
+   "relicario_fuego": {
+    "titulo": "s939",
+    "req": {
+     "__fnRef": "fayuda.m.relicario_fuego.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.relicario_fuego.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.relicario_fuego.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.relicario_fuego.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.relicario_fuego.consejo"
+    }
+   },
+   "cargas": {
+    "titulo": "s940",
+    "req": {
+     "__fnRef": "fayuda.m.cargas.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cargas.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cargas.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cargas.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cargas.consejo"
+    }
+   },
+   "fusion": {
+    "titulo": "s941",
+    "req": {
+     "__fnRef": "fayuda.m.fusion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fusion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fusion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fusion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fusion.consejo"
+    }
+   },
+   "fundicion_auto": {
+    "titulo": "s942",
+    "req": {
+     "__fnRef": "fayuda.m.fundicion_auto.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.fundicion_auto.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.fundicion_auto.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.fundicion_auto.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.fundicion_auto.consejo"
+    }
+   },
+   "cristales_s": {
+    "titulo": "s943",
+    "req": {
+     "__fnRef": "fayuda.m.cristales_s.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.cristales_s.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.cristales_s.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.cristales_s.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.cristales_s.consejo"
+    }
+   },
+   "flujo": {
+    "titulo": "s944",
+    "req": {
+     "__fnRef": "fayuda.m.flujo.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.flujo.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.flujo.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.flujo.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.flujo.consejo"
+    }
+   },
+   "hitos": {
+    "titulo": "s945",
+    "req": {
+     "__fnRef": "fayuda.m.hitos.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.hitos.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.hitos.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.hitos.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.hitos.consejo"
+    }
+   },
+   "bifurcaciones": {
+    "titulo": "s946",
+    "req": {
+     "__fnRef": "fayuda.m.bifurcaciones.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.bifurcaciones.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.bifurcaciones.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.bifurcaciones.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.bifurcaciones.consejo"
+    }
+   },
+   "optica": {
+    "titulo": "s947",
+    "req": {
+     "__fnRef": "fayuda.m.optica.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.optica.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.optica.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.optica.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.optica.consejo"
+    }
+   },
+   "ignicion": {
+    "titulo": "s948",
+    "req": {
+     "__fnRef": "fayuda.m.ignicion.req"
+    },
+    "que": {
+     "__fnRef": "fayuda.m.ignicion.que"
+    },
+    "como": {
+     "__fnRef": "fayuda.m.ignicion.como"
+    },
+    "numeros": {
+     "__fnRef": "fayuda.m.ignicion.numeros"
+    },
+    "consejo": {
+     "__fnRef": "fayuda.m.ignicion.consejo"
+    }
+   }
+  }
+ },
+ "guia": {
+  "indicador": {
+   "tienda": "s949",
+   "color0": "s950",
+   "color1": "s951",
+   "color2": "s952",
+   "color3": "s953",
+   "anillos": "s954",
+   "compresion": "s955",
+   "cascada": "s956",
+   "mutaciones": "s957",
+   "auto_compresion_auto": "s958",
+   "c1_cristales": "s959",
+   "c1_relicario": "s960",
+   "c1_red": "s961",
+   "c1_romper": "s962",
+   "c1_estratos": "s963",
+   "c1_automat": "s964",
+   "c1_defectos": "s965",
+   "c1_escarcha": "s966",
+   "c1_anillo3": "s967",
+   "c1_pulido": "s968",
+   "c1_defectos2": "s969",
+   "c2_fundicion": "s970",
+   "c2_calor_pila": "s971",
+   "c2_liberaciones": "s972",
+   "c2_motor": "s973",
+   "c2_reparto": "s974",
+   "c2_temple": "s975",
+   "c2_flujo": "s976",
+   "c2_hitos": "s977",
+   "c2_bif": "s978",
+   "c2_camino": "s979",
+   "c2_brasas": "s980",
+   "c2_conexiones": "s981",
+   "c2_relicario": "s982",
+   "c2_horno": "s983",
+   "c2_optica": "s984",
+   "c2_escarcha": "s985",
+   "c2_giro": "s986"
+  },
+  "auto": "s987",
+  "cerrar": "s988",
+  "verAyuda": "s989",
+  "ahora": {
+   "__fnRef": "fguia.ahora"
+  },
+  "proximo": {
+   "__fnRef": "fguia.proximo"
+  },
+  "conCompresion": {
+   "__fnRef": "fguia.conCompresion"
+  },
+  "proximoAnillo": {
+   "__fnRef": "fguia.proximoAnillo"
+  },
+  "produccion": "s990",
+  "queColor": {
+   "__fnRef": "fguia.queColor"
+  },
+  "que": {
+   "caudal": "s991",
+   "cascada": "s992",
+   "mut_caudal": "s993",
+   "mut_colores": "s994",
+   "mut_expansion": "s995",
+   "mut_cascada": "s996",
+   "energia": "s997",
+   "produccion": "s998",
+   "produccionSinDensidad": "s999",
+   "densidad": "s1000",
+   "anillos": "s1001",
+   "escala": "s1002",
+   "comprimir": "s1003",
+   "auto": "s1004",
+   "sismografo": "s1005"
+  },
+  "factor": {
+   "caudal": "s1006",
+   "derrumbes": "s1007",
+   "color": "s1008",
+   "anillos": "s1009",
+   "cascada": "s1010",
+   "mutaciones": "s1011",
+   "presion": "s1012",
+   "densidad": "s1013"
+  },
+  "aporta": {
+   "__fnRef": "fguia.aporta"
+  },
+  "cifra": {
+   "record": "s1014",
+   "mayorCorrida": "s1015",
+   "contadas": "s1016",
+   "derrumbesPila": "s1017",
+   "tiempoTotal": "s1018",
+   "tiempoCorrida": "s1019",
+   "partida": "s1020",
+   "mejorCorrida": "s1021",
+   "compresiones": "s1022",
+   "granosTotales": "s1023",
+   "derrumbesTotales": "s1024"
+  },
+  "titulo": "s1025",
+  "curiosos": "s1026",
+  "v": {
+   "nivel": "s1027",
+   "mut": "s1028",
+   "anillos": "s1029",
+   "comp": "s1030",
+   "expansion": "s1031"
+  },
+  "c1": {
+   "abre": "s1032",
+   "multRed": "s1033",
+   "costoRed": "s1034",
+   "cauce": {
+    "__fnRef": "fguia.c1.cauce"
+   },
+   "presion": {
+    "__fnRef": "fguia.c1.presion"
+   },
+   "gamma": {
+    "__fnRef": "fguia.c1.gamma"
+   },
+   "anillo": {
+    "__fnRef": "fguia.c1.anillo"
+   },
+   "completos": {
+    "__fnRef": "fguia.c1.completos"
+   },
+   "fusion": "s1035",
+   "engarces": {
+    "__fnRef": "fguia.c1.engarces"
+   },
+   "porMinuto": {
+    "__fnRef": "fguia.c1.porMinuto"
+   },
+   "proximo": {
+    "__fnRef": "fguia.c1.proximo"
+   },
+   "todos": "s1036",
+   "intervalo": {
+    "__fnRef": "fguia.c1.intervalo"
+   },
+   "espera": "s1037",
+   "gEsc": {
+    "__fnRef": "fguia.c1.gEsc"
+   },
+   "aporteEsc": "s1038",
+   "frenoEsc": {
+    "__fnRef": "fguia.c1.frenoEsc"
+   },
+   "romperEsc": {
+    "__fnRef": "fguia.c1.romperEsc"
+   }
+  },
+  "rotulo": {
+   "roto": "s1039",
+   "blando": "s1040",
+   "softcap": "s1041",
+   "caudal": "s1042",
+   "costo": "s1043",
+   "produccion": "s1044",
+   "mult": "s1045",
+   "anillos": "s1046",
+   "multAnillos": "s1047",
+   "proximoAnillo": "s1048",
+   "densidad": "s1049",
+   "meta": "s1050",
+   "c": "s1051",
+   "derrumbes": "s1052",
+   "total": "s1053",
+   "cristales": "s1054",
+   "multRed": "s1055",
+   "totales": "s1056",
+   "anillo": "s1057",
+   "costoRed": "s1058",
+   "abre": "s1059",
+   "completos": "s1060",
+   "efectoRel": "s1061",
+   "fusion": "s1062",
+   "engarces": "s1063",
+   "pulido": "s1064",
+   "presion": "s1065",
+   "velocidad": "s1066",
+   "abrir": "s1067",
+   "proximo": "s1068",
+   "intervalo": "s1069",
+   "memoria": "s1070",
+   "infinitoAuto": "s1071",
+   "gEsc": "s1072",
+   "aporteEsc": "s1073",
+   "frenoEsc": "s1074",
+   "romperEsc": "s1075"
+  },
+  "granosUnidad": {
+   "__fnRef": "fguia.granosUnidad"
+  },
+  "derrumbesUnidad": {
+   "__fnRef": "fguia.derrumbesUnidad"
+  },
+  "sinMetas": "s1076",
+  "autoEn": {
+   "__fnRef": "fguia.autoEn"
+  },
+  "compresionAuto": "s1077",
+  "derrumbesTitulo": {
+   "__fnRef": "fguia.derrumbesTitulo"
+  },
+  "derrumbesTexto": "s1078",
+  "potenciasTitulo": "s1079",
+  "potenciasTexto": "s1080",
+  "potenciasFormula": "s1081",
+  "ordenTitulo": "s1082",
+  "ordenTexto": "s1083",
+  "mini": {
+   "titulo": "s1084",
+   "ayuda": "s1085",
+   "pila": "s1086",
+   "derrumbes": {
+    "__fnRef": "fguia.mini.derrumbes"
+   },
+   "caidos": {
+    "__fnRef": "fguia.mini.caidos"
+   },
+   "reiniciar": "s1087"
+  }
+ },
+ "debug": {
+  "titulo": "s1088",
+  "velocidad": "s1089",
+  "darEnergia": "s1090",
+  "casiInfinito": "s1091",
+  "darCristales": "s1092",
+  "listaDefectos": "s1093",
+  "listaDefectos2": "s1094",
+  "finCapa": "s1095",
+  "infinitoYa": "s1096",
+  "saltar": "s1097",
+  "ir": "s1098",
+  "exportar": "s1099",
+  "caudalMas": "s1100",
+  "pilaA": {
+   "__fnRef": "fdebug.pilaA"
+  },
+  "pilaLlena": "s1101",
+  "avalancha": "s1102",
+  "borrar": "s1103",
+  "nivelColores": "s1104",
+  "fps": "s1105",
+  "peorCuadro": "s1106",
+  "granosSeg": "s1107",
+  "derrumbesSeg": "s1108",
+  "workerMs": "s1109",
+  "cuadroMs": "s1110",
+  "grabar": "s1111",
+  "grabarTodo": "s1112",
+  "grabando": {
+   "__fnRef": "fdebug.grabando"
+  },
+  "convirtiendo": "s1113",
+  "grabado": {
+   "__fnRef": "fdebug.grabado"
+  },
+  "falloClip": {
+   "__fnRef": "fdebug.falloClip"
+  }
+ },
+ "clips": {
+  "lema": "s1114",
+  "regla": [
+   "s1115",
+   "s1116"
+  ],
+  "avalancha": [
+   "s1117",
+   "s1118",
+   "s1119"
+  ],
+  "compresion": [
+   "s1120",
+   "s1121",
+   "s1122"
+  ],
+  "infinito": {
+   "compresion": {
+    "__fnRef": "fclips.infinito.compresion"
+   },
+   "fin": "s1123"
+  },
+  "unica": [
+   "s1124",
+   "s1125"
+  ]
+ },
+ "instalar": {
+  "titulo": "s1126",
+  "texto": "s1127",
+  "instalar": "s1128",
+  "ahoraNo": "s1129",
+  "cerrar": "s1130",
+  "iosPaso1": [
+   "s1131",
+   "s1132",
+   "s1133"
+  ],
+  "iosPaso2": [
+   "s1134",
+   "s1135",
+   "s1136"
+  ],
+  "otro": "s1137",
+  "itch": "s1138",
+  "itchBoton": "s1139",
+  "itchPreparando": "s1140",
+  "manualTitulo": "s1141",
+  "manual": [
+   "s1142",
+   "s1143",
+   "s1144"
+  ],
+  "copiar": "s1145",
+  "copiado": "s1146",
+  "abrir": "s1147",
+  "bloqueado": "s1148",
+  "iosCopiar": [
+   "s1149",
+   "s1150",
+   "s1151"
+  ],
+  "copiarPartida": "s1152",
+  "copiada": "s1153",
+  "ajustes": "s1154",
+  "ajustesDesc": "s1155"
+ },
+ "pase": {
+  "preguntaSafari": "s1156",
+  "textoSafari": "s1157",
+  "deSafari": "s1158",
+  "cargarSafari": "s1159",
+  "traerTitulo": "s1160",
+  "traerTexto": "s1161",
+  "traerPegar": "s1162",
+  "traerCargar": "s1163",
+  "traerNueva": "s1164",
+  "traerMal": "s1165",
+  "pregunta": "s1166",
+  "texto": "s1167",
+  "esta": "s1168",
+  "itch": "s1169",
+  "sinPartida": "s1170",
+  "tiempo": "s1171",
+  "energia": "s1172",
+  "cristales": "s1173",
+  "cargar": "s1174",
+  "quedarme": "s1175",
+  "respaldo": "s1176",
+  "fallo": "s1177",
+  "motivos": {
+   "formato": "s1178",
+   "corrupto": "s1179",
+   "nueva": "s1180",
+   "invalida": "s1181",
+   "escribir": "s1182"
+  },
+  "nadaPerdido": "s1183",
+  "entendido": "s1184",
+  "respaldoTitulo": "s1185",
+  "respaldoDesc": {
+   "__fnRef": "fpase.respaldoDesc"
+  },
+  "volver": "s1186",
+  "volverConfirma": "s1187"
+ },
+ "beta": {
+  "jugar": "s1188",
+  "cerrada": "s1189",
+  "titulo": "s1190",
+  "codigo": "s1191",
+  "entrar": "s1192",
+  "codigoMal": "s1193",
+  "sinCodigo": "s1194",
+  "comoPedir": "s1195",
+  "porMail": "s1196",
+  "asunto": "s1197",
+  "cuerpo": "s1198",
+  "mailA": {
+   "__fnRef": "fbeta.mailA"
+  },
+  "privacidad": "s1199",
+  "avisoTitulo": "s1200",
+  "aviso": "s1201",
+  "confirmar": "s1202",
+  "cancelar": "s1203",
+  "cerrar": "s1204",
+  "noSeEscribio": "s1205",
+  "volverTitulo": "s1206",
+  "volverDesc": {
+   "__fnRef": "fbeta.volverDesc"
+  },
+  "volver": "s1207",
+  "volverConfirma": "s1208"
+ },
+ "fuego": {
+  "brasas": "s1209",
+  "kelvin": {
+   "__fnRef": "ffuego.kelvin"
+  },
+  "actualMax": {
+   "__fnRef": "ffuego.actualMax"
+  },
+  "conexiones": {
+   "titulo": "s1210",
+   "entra": "s1211",
+   "sale": "s1212",
+   "ir": {
+    "__fnRef": "ffuego.conexiones.ir"
+   },
+   "lugares": {
+    "arena": "s1213",
+    "motor": "s1214",
+    "horno": "s1215",
+    "relicario": "s1216",
+    "red": "s1217",
+    "estratos": "s1218",
+    "escarcha": "s1219",
+    "defectos": "s1220"
+   },
+   "nombres": {
+    "infinito": "s1221",
+    "fundicion": "s1222",
+    "calor": "s1223",
+    "motor": "s1224",
+    "recocido": "s1225",
+    "temple": "s1226",
+    "arena": "s1227",
+    "presion": "s1228",
+    "horno": "s1229",
+    "vidrio": "s1230",
+    "lupa": "s1231",
+    "espejo": "s1232",
+    "enfriar": "s1233",
+    "refrigerante": "s1234",
+    "lente": "s1235",
+    "produccion": "s1236",
+    "energia": "s1237",
+    "brasas": "s1238",
+    "optica": "s1239",
+    "ciclo": "s1240",
+    "cristales": "s1241"
+   },
+   "que": {
+    "infinito": "s1242",
+    "recocido": "s1243",
+    "temple": "s1244",
+    "motor": "s1245",
+    "arena": "s1246",
+    "presion": "s1247",
+    "horno": "s1248",
+    "vidrio": "s1249",
+    "calor": "s1250",
+    "calorPila": "s1251",
+    "lupa": "s1252",
+    "espejo": "s1253",
+    "enfriar": "s1254",
+    "refrigerante": "s1255",
+    "lente": "s1256",
+    "produccion": "s1257",
+    "cristales": "s1258",
+    "fundicion": "s1259",
+    "energia": "s1260",
+    "brasas": "s1261",
+    "optica": "s1262",
+    "ciclo": "s1263"
+   },
+   "ahora": {
+    "__fnRef": "ffuego.conexiones.ahora"
+   },
+   "cristalesInf": {
+    "__fnRef": "ffuego.conexiones.cristalesInf"
+   },
+   "brasasFund": {
+    "__fnRef": "ffuego.conexiones.brasasFund"
+   },
+   "energiaHay": {
+    "__fnRef": "ffuego.conexiones.energiaHay"
+   },
+   "reliquias": {
+    "__fnRef": "ffuego.conexiones.reliquias"
+   },
+   "porSeg": {
+    "__fnRef": "ffuego.conexiones.porSeg"
+   },
+   "cargas": {
+    "__fnRef": "ffuego.conexiones.cargas"
+   },
+   "niveles": {
+    "__fnRef": "ffuego.conexiones.niveles"
+   },
+   "avalanchas": {
+    "__fnRef": "ffuego.conexiones.avalanchas"
+   }
+  },
+  "que": "s1264",
+  "fundir": "s1265",
+  "daria": {
+   "__fnRef": "ffuego.daria"
+  },
+  "requisito": "s1266",
+  "hechas": {
+   "__fnRef": "ffuego.hechas"
+  },
+  "confirmaTitulo": "s1267",
+  "confirmaOtra": "s1268",
+  "requisitoCorto": "s1269",
+  "confirmaDa": {
+   "__fnRef": "ffuego.confirmaDa"
+  },
+  "tabla": [
+   [
+    "s1270",
+    "s1271"
+   ],
+   [
+    "s1272",
+    "s1273"
+   ],
+   [
+    "s1274",
+    "s1275"
+   ]
+  ],
+  "confirmar": "s1276",
+  "cancelar": "s1277",
+  "llama": "s1278",
+  "conFuego": "s1279",
+  "encendido": "s1280",
+  "encender": "s1281",
+  "precio": {
+   "__fnRef": "ffuego.precio"
+  },
+  "pideNv4": "s1282",
+  "nombres": {
+   "memoria": "s1283",
+   "sedimentacion": "s1284",
+   "cascada_plus": "s1285",
+   "estratos": "s1286",
+   "mutacion_plus": "s1287",
+   "eco": "s1288",
+   "compactacion": "s1289",
+   "defectos": "s1290",
+   "frio": "s1291",
+   "inercia": "s1292",
+   "presion": "s1293",
+   "cristalografia": "s1294",
+   "ruptura": "s1295",
+   "germen": "s1296",
+   "engarces": "s1297",
+   "capilaridad": "s1298",
+   "sedimento2": "s1299",
+   "defectos2": "s1300",
+   "compactacion2": "s1301",
+   "eco2": "s1302",
+   "deshielo": "s1303",
+   "cristalografia2": "s1304",
+   "engarces2": "s1305",
+   "abismo": "s1306",
+   "ruptura2": "s1307"
+  },
+  "fundidaSola": {
+   "__fnRef": "ffuego.fundidaSola"
+  },
+  "efectos": {
+   "memoria": {
+    "__fnRef": "ffuego.efectos.memoria"
+   },
+   "sedimentacion": {
+    "__fnRef": "ffuego.efectos.sedimentacion"
+   },
+   "eco": {
+    "__fnRef": "ffuego.efectos.eco"
+   },
+   "estratos": {
+    "__fnRef": "ffuego.efectos.estratos"
+   },
+   "cristalografia": {
+    "__fnRef": "ffuego.efectos.cristalografia"
+   },
+   "cascada_plus": {
+    "__fnRef": "ffuego.efectos.cascada_plus"
+   },
+   "mutacion_plus": {
+    "__fnRef": "ffuego.efectos.mutacion_plus"
+   },
+   "compactacion": {
+    "__fnRef": "ffuego.efectos.compactacion"
+   },
+   "inercia": {
+    "__fnRef": "ffuego.efectos.inercia"
+   },
+   "presion": {
+    "__fnRef": "ffuego.efectos.presion"
+   },
+   "frio": {
+    "__fnRef": "ffuego.efectos.frio"
+   },
+   "germen": {
+    "__fnRef": "ffuego.efectos.germen"
+   },
+   "engarces": {
+    "__fnRef": "ffuego.efectos.engarces"
+   },
+   "deshielo": {
+    "__fnRef": "ffuego.efectos.deshielo"
+   },
+   "engarces2": {
+    "__fnRef": "ffuego.efectos.engarces2"
+   },
+   "ruptura": {
+    "__fnRef": "ffuego.efectos.ruptura"
+   },
+   "capilaridad": {
+    "__fnRef": "ffuego.efectos.capilaridad"
+   },
+   "sedimento2": {
+    "__fnRef": "ffuego.efectos.sedimento2"
+   },
+   "compactacion2": {
+    "__fnRef": "ffuego.efectos.compactacion2"
+   },
+   "eco2": {
+    "__fnRef": "ffuego.efectos.eco2"
+   },
+   "abismo": {
+    "__fnRef": "ffuego.efectos.abismo"
+   },
+   "ruptura2": {
+    "__fnRef": "ffuego.efectos.ruptura2"
+   },
+   "cristalografia2": {
+    "__fnRef": "ffuego.efectos.cristalografia2"
+   }
+  },
+  "palabras": {
+   "sedimentacion": "s1308",
+   "cascada_plus": "s1309",
+   "mutacion_plus": "s1310",
+   "inercia": "s1311"
+  },
+  "descripciones": {
+   "cascada_plus": "s1312",
+   "estratos": "s1313",
+   "mutacion_plus": "s1314",
+   "compactacion": "s1315",
+   "defectos": "s1316",
+   "frio": "s1317",
+   "inercia": "s1318",
+   "presion": "s1319",
+   "cristalografia": "s1320",
+   "ruptura": "s1321",
+   "germen": "s1322",
+   "engarces": "s1323",
+   "capilaridad": "s1324",
+   "sedimento2": "s1325",
+   "defectos2": "s1326",
+   "compactacion2": "s1327",
+   "eco2": "s1328",
+   "deshielo": "s1329",
+   "cristalografia2": "s1330",
+   "engarces2": "s1331",
+   "abismo": "s1332",
+   "ruptura2": "s1333"
+  },
+  "cortos": {
+   "memoria": "s1334",
+   "sedimentacion": "s1335",
+   "cascada_plus": "s1336",
+   "estratos": "s1337",
+   "mutacion_plus": "s1338",
+   "eco": "s1339",
+   "compactacion": "s1340",
+   "defectos": "s1341",
+   "frio": "s1342",
+   "inercia": "s1343",
+   "presion": "s1344",
+   "cristalografia": "s1345",
+   "ruptura": "s1346",
+   "germen": "s1347",
+   "engarces": "s1348",
+   "capilaridad": "s1349",
+   "sedimento2": "s1350",
+   "defectos2": "s1351",
+   "compactacion2": "s1352",
+   "eco2": "s1353",
+   "deshielo": "s1354",
+   "cristalografia2": "s1355",
+   "engarces2": "s1356",
+   "abismo": "s1357",
+   "ruptura2": "s1358"
+  },
+  "ahora": "s1359",
+  "bif": {
+   "titulo": "s1360",
+   "fuego": "s1361",
+   "hielo": "s1362",
+   "llama": {
+    "__fnRef": "ffuego.bif.llama"
+   },
+   "cristal": {
+    "__fnRef": "ffuego.bif.cristal"
+   },
+   "conHielo": "s1363",
+   "abre": {
+    "__fnRef": "ffuego.bif.abre"
+   },
+   "pasar": {
+    "__fnRef": "ffuego.bif.pasar"
+   },
+   "gratis": "s1364",
+   "cuesta": {
+    "__fnRef": "ffuego.bif.cuesta"
+   },
+   "gratisAhora": "s1365",
+   "solas": "s1366",
+   "nombres": {
+    "compactacion": "s1367",
+    "presion": "s1368",
+    "eco": "s1369",
+    "cristalografia": "s1370",
+    "abismo": "s1371"
+   },
+   "efectos": {
+    "compactacion": {
+     "__fnRef": "ffuego.bif.efectos.compactacion"
+    },
+    "presion": {
+     "__fnRef": "ffuego.bif.efectos.presion"
+    },
+    "eco": {
+     "__fnRef": "ffuego.bif.efectos.eco"
+    },
+    "cristalografia": {
+     "__fnRef": "ffuego.bif.efectos.cristalografia"
+    },
+    "abismo": {
+     "__fnRef": "ffuego.bif.efectos.abismo"
+    }
+   }
+  },
+  "hitos": {
+   "titulo": "s1372",
+   "vista": "s1373",
+   "progreso": {
+    "__fnRef": "ffuego.hitos.progreso"
+   },
+   "todos": "s1374",
+   "proximo": "s1375",
+   "proximamente": "s1376",
+   "nombres": {
+    "red_auto": "s1377",
+    "estratos_auto": "s1378",
+    "escarcha_auto": "s1379",
+    "fundicion_auto": "s1380",
+    "compresiones": "s1381",
+    "cristales_1e50": "s1382",
+    "termostato": "s1383",
+    "lupa_auto": "s1384",
+    "bifurcaciones_auto": "s1385"
+   }
+  },
+  "temple": {
+   "calentar": "s1386",
+   "enfriar": "s1387",
+   "modo": "s1388",
+   "calentando": "s1389",
+   "enfriando": "s1390",
+   "cambiarA": {
+    "__fnRef": "ffuego.temple.cambiarA"
+   },
+   "sinEscarcha": {
+    "__fnRef": "ffuego.temple.sinEscarcha"
+   },
+   "temple": "s1391",
+   "ciclos": {
+    "__fnRef": "ffuego.temple.ciclos"
+   },
+   "medidor": "s1392",
+   "pico": "s1393",
+   "valle": "s1394",
+   "abre": {
+    "__fnRef": "ffuego.temple.abre"
+   },
+   "cierra": {
+    "__fnRef": "ffuego.temple.cierra"
+   },
+   "eq": {
+    "__fnRef": "ffuego.temple.eq"
+   },
+   "proximo": {
+    "__fnRef": "ffuego.temple.proximo"
+   },
+   "umbrales": [
+    "s1395",
+    "s1396",
+    "s1397",
+    "s1398",
+    "s1399"
+   ],
+   "termostato": {
+    "__fnRef": "ffuego.temple.termostato"
+   },
+   "que": "s1400"
+  },
+  "motor": {
+   "titulo": "s1401",
+   "temperatura": "s1402",
+   "maxima": {
+    "__fnRef": "ffuego.motor.maxima"
+   },
+   "densidad": {
+    "__fnRef": "ffuego.motor.densidad"
+   },
+   "ignicion": {
+    "__fnRef": "ffuego.motor.ignicion"
+   },
+   "reparto": "s1403",
+   "guardado": {
+    "__fnRef": "ffuego.motor.guardado"
+   },
+   "sectores": {
+    "pila": "s1404",
+    "red": "s1405",
+    "estratos": "s1406",
+    "escarcha": "s1407",
+    "relicario": "s1408"
+   },
+   "efecto": {
+    "pila": {
+     "__fnRef": "ffuego.motor.efecto.pila"
+    },
+    "red": {
+     "__fnRef": "ffuego.motor.efecto.red"
+    },
+    "estratos": {
+     "__fnRef": "ffuego.motor.efecto.estratos"
+    },
+    "escarcha": {
+     "__fnRef": "ffuego.motor.efecto.escarcha"
+    },
+    "relicario": {
+     "__fnRef": "ffuego.motor.efecto.relicario"
+    }
+   },
+   "parte": {
+    "__fnRef": "ffuego.motor.parte"
+   },
+   "menos": {
+    "__fnRef": "ffuego.motor.menos"
+   },
+   "mas": {
+    "__fnRef": "ffuego.motor.mas"
+   },
+   "borde": {
+    "__fnRef": "ffuego.motor.borde"
+   },
+   "abreCon": {
+    "__fnRef": "ffuego.motor.abreCon"
+   },
+   "abierto": "s1409",
+   "cerrado": "s1410",
+   "seAbreCon": {
+    "__fnRef": "ffuego.motor.seAbreCon"
+   },
+   "progresoNivel": {
+    "__fnRef": "ffuego.motor.progresoNivel"
+   },
+   "progresoBrasas": {
+    "__fnRef": "ffuego.motor.progresoBrasas"
+   },
+   "verRequisito": {
+    "__fnRef": "ffuego.motor.verRequisito"
+   },
+   "que": {
+    "__fnRef": "ffuego.motor.que"
+   },
+   "brasa": "s1411",
+   "escena": "s1412",
+   "vidrio": "s1413"
+  },
+  "pagina": {
+   "secciones": {
+    "frenos": "s1414",
+    "reparto": "s1415",
+    "hitos": "s1416",
+    "bif": "s1417",
+    "temple": "s1418",
+    "flujo": "s1419",
+    "camino": "s1420"
+   },
+   "cortos": {
+    "frenos": "s1421",
+    "reparto": "s1422",
+    "hitos": "s1423",
+    "temple": "s1424",
+    "flujo": "s1425",
+    "camino": "s1426"
+   },
+   "tarjetas": "s1427",
+   "sinFrenos": "s1428",
+   "frenos": {
+    "fundir_da": {
+     "__fnRef": "ffuego.pagina.frenos.fundir_da"
+    },
+    "cerrar_ciclo": {
+     "__fnRef": "ffuego.pagina.frenos.cerrar_ciclo"
+    },
+    "recalentar": {
+     "__fnRef": "ffuego.pagina.frenos.recalentar"
+    },
+    "horno_frio": {
+     "__fnRef": "ffuego.pagina.frenos.horno_frio"
+    },
+    "escarcha_sin_calor": {
+     "__fnRef": "ffuego.pagina.frenos.escarcha_sin_calor"
+    },
+    "espejo_suelto": {
+     "__fnRef": "ffuego.pagina.frenos.espejo_suelto"
+    },
+    "lupa_sin_calor": {
+     "__fnRef": "ffuego.pagina.frenos.lupa_sin_calor"
+    },
+    "nodo_fuego": {
+     "__fnRef": "ffuego.pagina.frenos.nodo_fuego"
+    },
+    "optica": {
+     "__fnRef": "ffuego.pagina.frenos.optica"
+    },
+    "refrigerante": {
+     "__fnRef": "ffuego.pagina.frenos.refrigerante"
+    }
+   },
+   "flujo": {
+    "entra": "s1429",
+    "sale": "s1430",
+    "monedas": {
+     "calor": "s1431",
+     "vidrio": "s1432",
+     "esquirlas": "s1433",
+     "temple": "s1434",
+     "brasas": "s1435",
+     "cristales": "s1436"
+    },
+    "vias": {
+     "calor.pila": "s1437",
+     "calor.escarcha": "s1438",
+     "calor.horno": "s1439",
+     "calor.motor": "s1440",
+     "calor.lupa": "s1441",
+     "vidrio.horno": "s1442",
+     "vidrio.cristalografia": "s1443",
+     "vidrio.mejoras_horno": "s1444",
+     "vidrio.optica": "s1445",
+     "esquirlas.escarcha": "s1446",
+     "esquirlas.refrigerante": "s1447",
+     "esquirlas.mejoras_escarcha": "s1448",
+     "esquirlas.lente": "s1449",
+     "temple.ciclo": "s1450",
+     "temple.templado": "s1451",
+     "temple.brasas": "s1452",
+     "temple.reliquias": "s1453",
+     "brasas.fundicion": "s1454",
+     "brasas.nodos": "s1455",
+     "brasas.geoda": "s1456",
+     "brasas.espejo": "s1457",
+     "brasas.bifurcaciones": "s1458",
+     "cristales.infinito": "s1459",
+     "cristales.hito": "s1460",
+     "cristales.red": "s1461",
+     "cristales.estratos": "s1462"
+    },
+    "kps": {
+     "__fnRef": "ffuego.pagina.flujo.kps"
+    },
+    "ps": {
+     "__fnRef": "ffuego.pagina.flujo.ps"
+    },
+    "quieto": "s1463",
+    "equilibrio": {
+     "__fnRef": "ffuego.pagina.flujo.equilibrio"
+    },
+    "vez": {
+     "brasas": {
+      "__fnRef": "ffuego.pagina.flujo.vez.brasas"
+     },
+     "temple": {
+      "__fnRef": "ffuego.pagina.flujo.vez.temple"
+     },
+     "cristales": {
+      "__fnRef": "ffuego.pagina.flujo.vez.cristales"
+     },
+     "vidrio": {
+      "__fnRef": "ffuego.pagina.flujo.vez.vidrio"
+     }
+    }
+   },
+   "temple": {
+    "brasas": {
+     "__fnRef": "ffuego.pagina.temple.brasas"
+    },
+    "reliquias": {
+     "__fnRef": "ffuego.pagina.temple.reliquias"
+    },
+    "umbral": {
+     "__fnRef": "ffuego.pagina.temple.umbral"
+    },
+    "todos": "s1464",
+    "termostato": "s1465",
+    "termoNota": {
+     "__fnRef": "ffuego.pagina.temple.termoNota"
+    }
+   },
+   "camino": {
+    "marcas": {
+     "rojoVivo": "s1466",
+     "cristales": "s1467",
+     "rojoBlanco": "s1468",
+     "ignicion": "s1469"
+    },
+    "tope": {
+     "__fnRef": "ffuego.pagina.camino.tope"
+    },
+    "falta": {
+     "__fnRef": "ffuego.pagina.camino.falta"
+    },
+    "llegaste": "s1470",
+    "barra": {
+     "__fnRef": "ffuego.pagina.camino.barra"
+    }
+   }
+  },
+  "horno": {
+   "titulo": "s1471",
+   "vidrio": "s1472",
+   "porSegundo": "s1473",
+   "ritmo": {
+    "__fnRef": "ffuego.horno.ritmo"
+   },
+   "apagado": "s1474",
+   "que": "s1475",
+   "nombres": {
+    "temperatura": "s1476",
+    "tiro": "s1477",
+    "crisol": "s1478",
+    "calor_latente": "s1479",
+    "templado": "s1480"
+   },
+   "efectos": {
+    "temperatura": {
+     "__fnRef": "ffuego.horno.efectos.temperatura"
+    },
+    "tiro": {
+     "__fnRef": "ffuego.horno.efectos.tiro"
+    },
+    "crisol": {
+     "__fnRef": "ffuego.horno.efectos.crisol"
+    },
+    "calor_latente": {
+     "__fnRef": "ffuego.horno.efectos.calor_latente"
+    },
+    "templado": {
+     "__fnRef": "ffuego.horno.efectos.templado"
+    }
+   },
+   "mejorar": {
+    "__fnRef": "ffuego.horno.mejorar"
+   }
+  },
+  "optica": {
+   "titulo": "s1481",
+   "que": "s1482",
+   "nombres": {
+    "lupa": "s1483",
+    "prisma": "s1484",
+    "espejo": "s1485",
+    "lente": "s1486"
+   },
+   "efectos": {
+    "lupa": {
+     "__fnRef": "ffuego.optica.efectos.lupa"
+    },
+    "prisma": {
+     "__fnRef": "ffuego.optica.efectos.prisma"
+    },
+    "espejo": {
+     "__fnRef": "ffuego.optica.efectos.espejo"
+    },
+    "lente": {
+     "__fnRef": "ffuego.optica.efectos.lente"
+    }
+   },
+   "abre": {
+    "lupa": {
+     "__fnRef": "ffuego.optica.abre.lupa"
+    },
+    "espejo": {
+     "__fnRef": "ffuego.optica.abre.espejo"
+    },
+    "lente": {
+     "__fnRef": "ffuego.optica.abre.lente"
+    }
+   },
+   "lupaEn": {
+    "__fnRef": "ffuego.optica.lupaEn"
+   },
+   "lupaSola": {
+    "__fnRef": "ffuego.optica.lupaSola"
+   },
+   "espejoEn": {
+    "__fnRef": "ffuego.optica.espejoEn"
+   },
+   "espejoSuelto": "s1487",
+   "brasas": {
+    "__fnRef": "ffuego.optica.brasas"
+   },
+   "esquirlas": {
+    "__fnRef": "ffuego.optica.esquirlas"
+   },
+   "mejorar": {
+    "__fnRef": "ffuego.optica.mejorar"
+   },
+   "lupa": {
+    "__fnRef": "ffuego.optica.lupa"
+   },
+   "lupaQuieta": {
+    "__fnRef": "ffuego.optica.lupaQuieta"
+   },
+   "apuntar": "s1488",
+   "apuntado": {
+    "__fnRef": "ffuego.optica.apuntado"
+   }
+  }
+ }
+}

@@ -1,0 +1,7913 @@
+{
+ "fpotencia": {
+  "skel": "(e,t)=>`${e}\u0001 times ten to the \u0001${t}`",
+  "parts": [
+   [
+    "p0",
+    " times ten to the "
+   ]
+  ]
+ },
+ "fescala": {
+  "skel": "e=>`\u00011 grain = 10\u0001${[...String(e)].map(e=>`⁰¹²³⁴⁵⁶⁷⁸⁹`[+e]).join(``)}\u0001 grains\u0001`",
+  "parts": [
+   [
+    "p1",
+    "1 grain = 10"
+   ],
+   [
+    "p2",
+    " grains"
+   ]
+  ]
+ },
+ "favalancha": {
+  "skel": "e=>`\u0001Avalanche ×\u0001${km(e)}`",
+  "parts": [
+   [
+    "p3",
+    "Avalanche ×"
+   ]
+  ]
+ },
+ "fanillo": {
+  "skel": "(e,t)=>`\u0001Ring \u0001${e}\u0001 · ×\u0001${Om(t)}`",
+  "parts": [
+   [
+    "p4",
+    "Ring "
+   ],
+   [
+    "p5",
+    " · ×"
+   ]
+  ]
+ },
+ "fanillos": {
+  "skel": "e=>`${km(e)}\u0001 \u0001${Am(e,`ring`,`rings`)}`",
+  "parts": [
+   [
+    "p6",
+    " "
+   ]
+  ]
+ },
+ "fnivel": {
+  "skel": "e=>`\u0001Lv \u0001${km(e)}`",
+  "parts": [
+   [
+    "p7",
+    "Lv "
+   ]
+  ]
+ },
+ "fcomprarCuantos": {
+  "skel": "e=>`\u0001+\u0001${km(e)}`",
+  "parts": [
+   [
+    "p8",
+    "+"
+   ]
+  ]
+ },
+ "fefectoCaudal": {
+  "skel": "e=>`${e}\u0001 \u0001${Am(e,`grain`,`grains`)}\u0001/s\u0001`",
+  "parts": [
+   [
+    "p9",
+    " "
+   ],
+   [
+    "p10",
+    "/s"
+   ]
+  ]
+ },
+ "fmult": {
+  "skel": "e=>`\u0001×\u0001${e}`",
+  "parts": [
+   [
+    "p11",
+    "×"
+   ]
+  ]
+ },
+ "fcompresionesHechas": {
+  "skel": "(e,t)=>t?`${e}\u0001/\u0001${t}\u0001 compressions\u0001`:`${e}\u0001 compressions\u0001`",
+  "parts": [
+   [
+    "p12",
+    "/"
+   ],
+   [
+    "p13",
+    " compressions"
+   ],
+   [
+    "p14",
+    " compressions"
+   ]
+  ]
+ },
+ "fcompresion": {
+  "skel": "e=>`\u0001Compression \u0001${km(e)}`",
+  "parts": [
+   [
+    "p15",
+    "Compression "
+   ]
+  ]
+ },
+ "fmeta": {
+  "skel": "e=>`\u00011e\u0001${Math.floor(e)}`",
+  "parts": [
+   [
+    "p16",
+    "1e"
+   ]
+  ]
+ },
+ "fformato.arena": {
+  "skel": "e=>`\u0001×\u0001${e}\u0001 Earths of sand\u0001`",
+  "parts": [
+   [
+    "p17",
+    "×"
+   ],
+   [
+    "p18",
+    " Earths of sand"
+   ]
+  ]
+ },
+ "fprogreso": {
+  "skel": "e=>`${Math.floor(e*100)}\u0001%\u0001`",
+  "parts": [
+   [
+    "p19",
+    "%"
+   ]
+  ]
+ },
+ "fduracion": {
+  "skel": "e=>e<60?`${Math.ceil(e)}\u0001s\u0001`:e<3600?`${Math.ceil(e/60)}\u0001m\u0001`:`${Math.floor(e/3600)}\u0001h \u0001${Math.floor(e%3600/60)}\u0001m\u0001`",
+  "parts": [
+   [
+    "p20",
+    "s"
+   ],
+   [
+    "p21",
+    "m"
+   ],
+   [
+    "p22",
+    "h "
+   ],
+   [
+    "p23",
+    "m"
+   ]
+  ]
+ },
+ "fdensidadNueva": {
+  "skel": "e=>`\u0001Density ^\u0001${e}`",
+  "parts": [
+   [
+    "p24",
+    "Density ^"
+   ]
+  ]
+ },
+ "fcompresionesSeguidas": {
+  "skel": "e=>`\u0001×\u0001${e}`",
+  "parts": [
+   [
+    "p25",
+    "×"
+   ]
+  ]
+ },
+ "fcaminoInfinito": {
+  "skel": "e=>`\u0001Road to Infinity: \u0001${e}`",
+  "parts": [
+   [
+    "p26",
+    "Road to Infinity: "
+   ]
+  ]
+ },
+ "fcarambano.valor": {
+  "skel": "e=>`\u0001Total Crystals \u0001${e}\u0001 / 1e308\u0001`",
+  "parts": [
+   [
+    "p27",
+    "Total Crystals "
+   ],
+   [
+    "p28",
+    " / 1e308"
+   ]
+  ]
+ },
+ "fautoDe": {
+  "skel": "e=>`${e}\u0001 autobuyer\u0001`",
+  "parts": [
+   [
+    "p29",
+    " autobuyer"
+   ]
+  ]
+ },
+ "frequisito.cascada": {
+  "skel": "(e,t)=>`\u0001Unlocks at \u0001${e}\u0001 compressions (you have \u0001${t}\u0001).\u0001`",
+  "parts": [
+   [
+    "p30",
+    "Unlocks at "
+   ],
+   [
+    "p31",
+    " compressions (you have "
+   ],
+   [
+    "p32",
+    ")."
+   ]
+  ]
+ },
+ "frequisito.mutaciones": {
+  "skel": "(e,t,n)=>`\u0001Unlock at \u0001${e}\u0001 compressions (you have \u0001${t}\u0001) and reaching \u0001${n}\u0001 Energy.\u0001`",
+  "parts": [
+   [
+    "p33",
+    "Unlock at "
+   ],
+   [
+    "p34",
+    " compressions (you have "
+   ],
+   [
+    "p35",
+    ") and reaching "
+   ],
+   [
+    "p36",
+    " Energy."
+   ]
+  ]
+ },
+ "fefectoMutacion.caudal": {
+  "skel": "e=>`\u0001Flow ×\u0001${e}`",
+  "parts": [
+   [
+    "p37",
+    "Flow ×"
+   ]
+  ]
+ },
+ "fefectoMutacion.colores": {
+  "skel": "e=>`\u0001everything ×\u0001${e}`",
+  "parts": [
+   [
+    "p38",
+    "everything ×"
+   ]
+  ]
+ },
+ "fefectoMutacion.expansion": {
+  "skel": "e=>`\u0001each ring ×\u0001${e}`",
+  "parts": [
+   [
+    "p39",
+    "each ring ×"
+   ]
+  ]
+ },
+ "fefectoMutacion.cascada": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 Cascade\u0001`",
+  "parts": [
+   [
+    "p40",
+    "+"
+   ],
+   [
+    "p41",
+    " Cascade"
+   ]
+  ]
+ },
+ "fcapas.finCapa2": {
+  "skel": "e=>`\u0001You reached \u0001${e}\u0001. The sand became plasma, and its edge, a circle.\u0001`",
+  "parts": [
+   [
+    "p42",
+    "You reached "
+   ],
+   [
+    "p43",
+    ". The sand became plasma, and its edge, a circle."
+   ]
+  ]
+ },
+ "fautomat.interruptor": {
+  "skel": "e=>`${e}\u0001 autobuyer\u0001`",
+  "parts": [
+   [
+    "p44",
+    " autobuyer"
+   ]
+  ]
+ },
+ "fautomat.entendido": {
+  "skel": "e=>`\u0001= \u0001${e}`",
+  "parts": [
+   [
+    "p45",
+    "= "
+   ]
+  ]
+ },
+ "fautomat.daria": {
+  "skel": "e=>`\u0001Infinity gives \u0001${e}\u0001 now\u0001`",
+  "parts": [
+   [
+    "p46",
+    "Infinity gives "
+   ],
+   [
+    "p47",
+    " now"
+   ]
+  ]
+ },
+ "fautomat.multiplicarNota": {
+  "skel": "e=>`\u0001Goes Infinity when it would give \u0001${e}\u0001 times your current Crystals.\u0001`",
+  "parts": [
+   [
+    "p48",
+    "Goes Infinity when it would give "
+   ],
+   [
+    "p49",
+    " times your current Crystals."
+   ]
+  ]
+ },
+ "fautomat.bloqueado": {
+  "skel": "e=>`\u0001With \u0001${e}\u0001 compressions or Memory lv1\u0001`",
+  "parts": [
+   [
+    "p50",
+    "With "
+   ],
+   [
+    "p51",
+    " compressions or Memory lv1"
+   ]
+  ]
+ },
+ "fautomat.memoria": {
+  "skel": "e=>`\u0001With Memory lv\u0001${e}`",
+  "parts": [
+   [
+    "p52",
+    "With Memory lv"
+   ]
+  ]
+ },
+ "fautomat.escarchaNota": {
+  "skel": "e=>`\u0001Breaks it as soon as it reaches the Breaking point. Today it would give \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p53",
+    "Breaks it as soon as it reaches the Breaking point. Today it would give "
+   ],
+   [
+    "p54",
+    "."
+   ]
+  ]
+ },
+ "fautomat.termostatoNota": {
+  "skel": "(e,t)=>`\u0001A cycle needs going above \u0001${e}\u0001 and below \u0001${t}\u0001: wider gives more Quench but takes longer.\u0001`",
+  "parts": [
+   [
+    "p55",
+    "A cycle needs going above "
+   ],
+   [
+    "p56",
+    " and below "
+   ],
+   [
+    "p57",
+    ": wider gives more Quench but takes longer."
+   ]
+  ]
+ },
+ "fautomat.fundicionDaria": {
+  "skel": "e=>`\u0001Smelting gives \u0001${e}\u0001 right now\u0001`",
+  "parts": [
+   [
+    "p58",
+    "Smelting gives "
+   ],
+   [
+    "p59",
+    " right now"
+   ]
+  ]
+ },
+ "fautomat.fundicionNota": {
+  "skel": "e=>`\u0001Smelts when your total Embers would become ×\u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p60",
+    "Smelts when your total Embers would become ×"
+   ],
+   [
+    "p61",
+    "."
+   ]
+  ]
+ },
+ "fautomat.fundiciones": {
+  "skel": "e=>e===1?`\u0001Smelt once\u0001`:`\u0001Smelt \u0001${e}\u0001 times\u0001`",
+  "parts": [
+   [
+    "p62",
+    "Smelt once"
+   ],
+   [
+    "p63",
+    "Smelt "
+   ],
+   [
+    "p64",
+    " times"
+   ]
+  ]
+ },
+ "fcristal.porSegundo": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 per second\u0001`",
+  "parts": [
+   [
+    "p65",
+    "+"
+   ],
+   [
+    "p66",
+    " per second"
+   ]
+  ]
+ },
+ "fcristal.cuantasEsquirlas": {
+  "skel": "e=>e===`\u00011\u0001`?`\u00011 Shard\u0001`:`${e}\u0001 Shards\u0001`",
+  "parts": [
+   [
+    "p67",
+    "1"
+   ],
+   [
+    "p68",
+    "1 Shard"
+   ],
+   [
+    "p69",
+    " Shards"
+   ]
+  ]
+ },
+ "fcristal.escarcha.total": {
+  "skel": "(e,t,n)=>`\u0001Thickness \u0001${e}\u0001 of \u0001${t}\u0001 → each topple is worth ×\u0001${n}`",
+  "parts": [
+   [
+    "p70",
+    "Thickness "
+   ],
+   [
+    "p71",
+    " of "
+   ],
+   [
+    "p72",
+    " → each topple is worth ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.porMinuto": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 per min\u0001`",
+  "parts": [
+   [
+    "p73",
+    "+"
+   ],
+   [
+    "p74",
+    " per min"
+   ]
+  ]
+ },
+ "fcristal.escarcha.aporteCuenta": {
+  "skel": "(e,t,n,r)=>`\u000110^(\u0001${e}\u0001 × \u0001${t}\u0001 × Density \u0001${n}\u0001) = ×\u0001${r}`",
+  "parts": [
+   [
+    "p75",
+    "10^("
+   ],
+   [
+    "p76",
+    " × "
+   ],
+   [
+    "p77",
+    " × Density "
+   ],
+   [
+    "p78",
+    ") = ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.rupturaCuenta": {
+  "skel": "(e,t)=>`\u0001P = \u0001${e}\u0001 · Threshold ×\u0001${t}`",
+  "parts": [
+   [
+    "p79",
+    "P = "
+   ],
+   [
+    "p80",
+    " · Threshold ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.rompeEn": {
+  "skel": "e=>`\u0001breaks in ~\u0001${e}`",
+  "parts": [
+   [
+    "p81",
+    "breaks in ~"
+   ]
+  ]
+ },
+ "fcristal.escarcha.romperDa": {
+  "skel": "e=>`\u0001Gives \u0001${e}\u0001 and starts over\u0001`",
+  "parts": [
+   [
+    "p82",
+    "Gives "
+   ],
+   [
+    "p83",
+    " and starts over"
+   ]
+  ]
+ },
+ "fcristal.escarcha.ahora": {
+  "skel": "e=>`\u0001Now: \u0001${e}`",
+  "parts": [
+   [
+    "p84",
+    "Now: "
+   ]
+  ]
+ },
+ "fcristal.escarcha.siguiente": {
+  "skel": "e=>`\u0001Next: \u0001${e}`",
+  "parts": [
+   [
+    "p85",
+    "Next: "
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.crecimiento[2]": {
+  "skel": "e=>`\u0001g ×\u0001${e}`",
+  "parts": [
+   [
+    "p86",
+    "g ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.crecimiento[3]": {
+  "skel": "e=>`\u0001g × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p87",
+    "g × "
+   ],
+   [
+    "p88",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.brillo[2]": {
+  "skel": "e=>`\u0001m = \u0001${e}`",
+  "parts": [
+   [
+    "p89",
+    "m = "
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.brillo[3]": {
+  "skel": "e=>`\u0001m × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p90",
+    "m × "
+   ],
+   [
+    "p91",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.umbral[2]": {
+  "skel": "e=>`\u0001P = \u0001${e}`",
+  "parts": [
+   [
+    "p92",
+    "P = "
+   ]
+  ]
+ },
+ "fcristal.escarcha.mejoras.umbral[3]": {
+  "skel": "e=>`\u0001P × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p93",
+    "P × "
+   ],
+   [
+    "p94",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.nv": {
+  "skel": "e=>`\u0001lv \u0001${e}`",
+  "parts": [
+   [
+    "p95",
+    "lv "
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.total": {
+  "skel": "(e,t)=>`\u0001Eternal Frost: thickness \u0001${e}\u0001, multiplies production ×\u0001${t}`",
+  "parts": [
+   [
+    "p96",
+    "Eternal Frost: thickness "
+   ],
+   [
+    "p97",
+    ", multiplies production ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.rupturaQue": {
+  "skel": "e=>`\u0001Past this thickness Eternal Frost keeps growing, but slower and slower: × (P / thickness)^\u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p98",
+    "Past this thickness Eternal Frost keeps growing, but slower and slower: × (P / thickness)^"
+   ],
+   [
+    "p99",
+    "."
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.esquirlasCuenta": {
+  "skel": "(e,t,n,r,i,a)=>`${e}\u0001 × (\u0001${t}\u0001 / \u0001${n}\u0001)^\u0001${r}\u0001 × Geode \u0001${i}\u0001 × Engine \u0001${a}`",
+  "parts": [
+   [
+    "p100",
+    " × ("
+   ],
+   [
+    "p101",
+    " / "
+   ],
+   [
+    "p102",
+    ")^"
+   ],
+   [
+    "p103",
+    " × Geode "
+   ],
+   [
+    "p104",
+    " × Engine "
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.porSegundo": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 per s\u0001`",
+  "parts": [
+   [
+    "p105",
+    "+"
+   ],
+   [
+    "p106",
+    " per s"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.frena": {
+  "skel": "e=>`\u0001Past Temper: grows ×\u0001${e}\u0001 slower\u0001`",
+  "parts": [
+   [
+    "p107",
+    "Past Temper: grows ×"
+   ],
+   [
+    "p108",
+    " slower"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.crecimiento[2]": {
+  "skel": "e=>`\u0001g ×\u0001${e}`",
+  "parts": [
+   [
+    "p109",
+    "g ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.crecimiento[3]": {
+  "skel": "e=>`\u0001g × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p110",
+    "g × "
+   ],
+   [
+    "p111",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.brillo[2]": {
+  "skel": "e=>`\u0001m = \u0001${e}`",
+  "parts": [
+   [
+    "p112",
+    "m = "
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.brillo[3]": {
+  "skel": "e=>`\u0001m × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p113",
+    "m × "
+   ],
+   [
+    "p114",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.umbral[2]": {
+  "skel": "e=>`\u0001P = \u0001${e}`",
+  "parts": [
+   [
+    "p115",
+    "P = "
+   ]
+  ]
+ },
+ "fcristal.escarcha.eterna.mejoras.umbral[3]": {
+  "skel": "e=>`\u0001P × \u0001${e}\u0001^level\u0001`",
+  "parts": [
+   [
+    "p116",
+    "P × "
+   ],
+   [
+    "p117",
+    "^level"
+   ]
+  ]
+ },
+ "fcristal.escarcha.fuego.geoda[1]": {
+  "skel": "e=>`\u0001Eternal Frost Shards per second ×\u0001${e}\u0001 per level. Paid with Embers, forever.\u0001`",
+  "parts": [
+   [
+    "p118",
+    "Eternal Frost Shards per second ×"
+   ],
+   [
+    "p119",
+    " per level. Paid with Embers, forever."
+   ]
+  ]
+ },
+ "fcristal.escarcha.fuego.geoda[2]": {
+  "skel": "e=>`\u0001Shards/s ×\u0001${e}`",
+  "parts": [
+   [
+    "p120",
+    "Shards/s ×"
+   ]
+  ]
+ },
+ "fcristal.escarcha.tenesBrasas": {
+  "skel": "e=>`\u0001You have \u0001${e}\u0001 Embers.\u0001`",
+  "parts": [
+   [
+    "p121",
+    "You have "
+   ],
+   [
+    "p122",
+    " Embers."
+   ]
+  ]
+ },
+ "fcristal.escarcha.refrigeranteQue": {
+  "skel": "(e,t)=>`\u0001Cooling lowers the Temperature faster: ×(1 + \u0001${e}\u0001 × level).\u0001${t}\u0001 Paid with Shards, permanent.\u0001`",
+  "parts": [
+   [
+    "p123",
+    "Cooling lowers the Temperature faster: ×(1 + "
+   ],
+   [
+    "p124",
+    " × level)."
+   ],
+   [
+    "p125",
+    " Paid with Shards, permanent."
+   ]
+  ]
+ },
+ "fcristal.escarcha.refrigeranteGratis": {
+  "skel": "e=>`\u0001 Fire Thaw adds \u0001${e}\u0001 free levels.\u0001`",
+  "parts": [
+   [
+    "p126",
+    " Fire Thaw adds "
+   ],
+   [
+    "p127",
+    " free levels."
+   ]
+  ]
+ },
+ "fcristal.escarcha.refrigeranteEfecto": {
+  "skel": "e=>`\u0001Cool ×\u0001${e}`",
+  "parts": [
+   [
+    "p128",
+    "Cool ×"
+   ]
+  ]
+ },
+ "fcristal.ganados": {
+  "skel": "e=>e===`\u00011\u0001`?`\u0001+1 Crystal\u0001`:`\u0001+\u0001${e}\u0001 Crystals\u0001`",
+  "parts": [
+   [
+    "p129",
+    "1"
+   ],
+   [
+    "p130",
+    "+1 Crystal"
+   ],
+   [
+    "p131",
+    "+"
+   ],
+   [
+    "p132",
+    " Crystals"
+   ]
+  ]
+ },
+ "fcristal.ganadosVarios": {
+  "skel": "(e,t)=>`\u0001+\u0001${e}\u0001 Crystals in \u0001${t}\u0001 Infinities\u0001`",
+  "parts": [
+   [
+    "p133",
+    "+"
+   ],
+   [
+    "p134",
+    " Crystals in "
+   ],
+   [
+    "p135",
+    " Infinities"
+   ]
+  ]
+ },
+ "fcristal.alInfinito": {
+  "skel": "(e,t)=>`\u0001Crystals from Infinity: \u0001${e}\u0001 (\u0001${t}\u0001/min)\u0001`",
+  "parts": [
+   [
+    "p136",
+    "Crystals from Infinity: "
+   ],
+   [
+    "p137",
+    " ("
+   ],
+   [
+    "p138",
+    "/min)"
+   ]
+  ]
+ },
+ "fcristal.relicario.tipos.cauce[1]": {
+  "skel": "e=>`\u0001Color value ^\u0001${Dm(1+e)}`",
+  "parts": [
+   [
+    "p139",
+    "Color value ^"
+   ]
+  ]
+ },
+ "fcristal.relicario.tipos.cascada[1]": {
+  "skel": "e=>`\u0001Cascade exponent c +\u0001${Dm(e)}`",
+  "parts": [
+   [
+    "p140",
+    "Cascade exponent c +"
+   ]
+  ]
+ },
+ "fcristal.relicario.tipos.mutaciones[1]": {
+  "skel": "e=>`\u0001Flow and Colors Mutations ^\u0001${Dm(1+e)}`",
+  "parts": [
+   [
+    "p141",
+    "Flow and Colors Mutations ^"
+   ]
+  ]
+ },
+ "fcristal.relicario.grado": {
+  "skel": "(e,t)=>t?`${e}\u0001 +\u0001${t}`:e",
+  "parts": [
+   [
+    "p142",
+    " +"
+   ]
+  ]
+ },
+ "fcristal.relicario.deDos": {
+  "skel": "e=>`\u0001Relic \u0001${e}\u0001 of 2\u0001`",
+  "parts": [
+   [
+    "p143",
+    "Relic "
+   ],
+   [
+    "p144",
+    " of 2"
+   ]
+  ]
+ },
+ "fcristal.relicario.ganadas": {
+  "skel": "e=>`\u0001Relics: \u0001${e}`",
+  "parts": [
+   [
+    "p145",
+    "Relics: "
+   ]
+  ]
+ },
+ "fcristal.relicario.faltan": {
+  "skel": "e=>e===1?`\u0001This one fuses three → Coral\u0001`:`${e}\u0001 more to the next fusion\u0001`",
+  "parts": [
+   [
+    "p146",
+    "This one fuses three → Coral"
+   ],
+   [
+    "p147",
+    " more to the next fusion"
+   ]
+  ]
+ },
+ "fcristal.relicario.esperando": {
+  "skel": "e=>`${e===1?`One relic is`:`${e} relics are`}\u0001 waiting for room: fuse to move \u0001${e===1?`it`:`them`}\u0001 into the inventory.\u0001`",
+  "parts": [
+   [
+    "p148",
+    " waiting for room: fuse to move "
+   ],
+   [
+    "p149",
+    " into the inventory."
+   ]
+  ]
+ },
+ "fcristal.relicario.notaAuto": {
+  "skel": "(e,t)=>`\u0001Auto Infinity picked a \u0001${e}\u0001 relic using the “\u0001${t}\u0001” rule.\u0001`",
+  "parts": [
+   [
+    "p150",
+    "Auto Infinity picked a "
+   ],
+   [
+    "p151",
+    " relic using the “"
+   ],
+   [
+    "p152",
+    "” rule."
+   ]
+  ]
+ },
+ "fcristal.relicario.ambar": {
+  "skel": "e=>`${e}\u0001 of 3 Amber to fuse\u0001`",
+  "parts": [
+   [
+    "p153",
+    " of 3 Amber to fuse"
+   ]
+  ]
+ },
+ "fcristal.relicario.ocupados": {
+  "skel": "(e,t)=>`${e}\u0001/\u0001${t}`",
+  "parts": [
+   [
+    "p154",
+    "/"
+   ]
+  ]
+ },
+ "fcristal.relicario.pulir": {
+  "skel": "e=>`\u0001Polish → \u0001${e}`",
+  "parts": [
+   [
+    "p155",
+    "Polish → "
+   ]
+  ]
+ },
+ "fcristal.relicario.llenoAuto": {
+  "skel": "e=>`\u0001Inventory full: the rule picked \u0001${e}\u0001 to fuse and make room\u0001`",
+  "parts": [
+   [
+    "p156",
+    "Inventory full: the rule picked "
+   ],
+   [
+    "p157",
+    " to fuse and make room"
+   ]
+  ]
+ },
+ "fcristal.relicario.fusion": {
+  "skel": "e=>`\u00013 of a kind → 1 \u0001${e}`",
+  "parts": [
+   [
+    "p158",
+    "3 of a kind → 1 "
+   ]
+  ]
+ },
+ "fcristal.relicario.deInfinito": {
+  "skel": "e=>e?`\u0001Pile of Infinity \u0001${e}`:`\u0001From before the inventory\u0001`",
+  "parts": [
+   [
+    "p159",
+    "Pile of Infinity "
+   ],
+   [
+    "p160",
+    "From before the inventory"
+   ]
+  ]
+ },
+ "fcristal.relicario.engarzar": {
+  "skel": "e=>`\u0001Socket \u0001${e}`",
+  "parts": [
+   [
+    "p161",
+    "Socket "
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.solas": {
+  "skel": "e=>`${e===1?`One relic kept`:`${e} relics kept`}\u0001: they fuse and the best ones socket themselves.\u0001`",
+  "parts": [
+   [
+    "p162",
+    ": they fuse and the best ones socket themselves."
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.esperan": {
+  "skel": "e=>`${e===1?`One waits`:`${e} wait`}\u0001 for room.\u0001`",
+  "parts": [
+   [
+    "p163",
+    " for room."
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.recocido": {
+  "skel": "e=>`\u0001Annealing lv \u0001${e}\u0001 · Kiln\u0001`",
+  "parts": [
+   [
+    "p164",
+    "Annealing lv "
+   ],
+   [
+    "p165",
+    " · Kiln"
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.temple": {
+  "skel": "e=>`\u0001Quench \u0001${e}\u0001 · Engine\u0001`",
+  "parts": [
+   [
+    "p166",
+    "Quench "
+   ],
+   [
+    "p167",
+    " · Engine"
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.inventarioQue": {
+  "skel": "(e,t)=>`${e}\u0001 of \u0001${t}\u0001: three alike fuse into one of the next color\u0001`",
+  "parts": [
+   [
+    "p168",
+    " of "
+   ],
+   [
+    "p169",
+    ": three alike fuse into one of the next color"
+   ]
+  ]
+ },
+ "fcristal.relicario.resumen.nivel": {
+  "skel": "e=>`\u0001level \u0001${e+1}`",
+  "parts": [
+   [
+    "p170",
+    "level "
+   ]
+  ]
+ },
+ "fcristal.relicario.quitar": {
+  "skel": "e=>`\u0001Remove \u0001${e}`",
+  "parts": [
+   [
+    "p171",
+    "Remove "
+   ]
+  ]
+ },
+ "fcristal.relicario.pieza": {
+  "skel": "(e,t)=>`${t}\u0001 \u0001${e}`",
+  "parts": [
+   [
+    "p172",
+    " "
+   ]
+  ]
+ },
+ "fcristal.relicario.regla.subir": {
+  "skel": "e=>`\u0001Move \u0001${e}\u0001 up\u0001`",
+  "parts": [
+   [
+    "p173",
+    "Move "
+   ],
+   [
+    "p174",
+    " up"
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.vacancia": {
+  "skel": "e=>e<=1?`\u0001Violet can be bought, but it doesn’t multiply.\u0001`:e>=4?`\u0001Colors can be bought, but none of them multiply.\u0001`:`\u0001The \u0001${e}\u0001 most expensive colors can be bought, but they don’t multiply.\u0001`",
+  "parts": [
+   [
+    "p175",
+    "Violet can be bought, but it doesn’t multiply."
+   ],
+   [
+    "p176",
+    "Colors can be bought, but none of them multiply."
+   ],
+   [
+    "p177",
+    "The "
+   ],
+   [
+    "p178",
+    " most expensive colors can be bought, but they don’t multiply."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.dislocacion": {
+  "skel": "e=>`\u0001The Cascade doesn’t work and Pressure is worth ×\u0001${Em(e)}\u0001.\u0001`",
+  "parts": [
+   [
+    "p179",
+    "The Cascade doesn’t work and Pressure is worth ×"
+   ],
+   [
+    "p180",
+    "."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.macla": {
+  "skel": "e=>`\u0001No Mutations, and Density is worth ×\u0001${Em(e)}\u0001.\u0001`",
+  "parts": [
+   [
+    "p181",
+    "No Mutations, and Density is worth ×"
+   ],
+   [
+    "p182",
+    "."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.impureza": {
+  "skel": "(e,t=.5)=>`\u0001Topples per grain are capped at 1e\u0001${e}\u0001 and colors are worth \u0001${t===.5?`half (^0.5)`:`^${Dm(t)}`}\u0001.\u0001`",
+  "parts": [
+   [
+    "p183",
+    "Topples per grain are capped at 1e"
+   ],
+   [
+    "p184",
+    " and colors are worth "
+   ],
+   [
+    "p185",
+    "."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.fatiga": {
+  "skel": "e=>`\u0001Production is divided by 10 every \u0001${Em(e/60)}\u0001 min of the run. Compressing resets the clock.\u0001`",
+  "parts": [
+   [
+    "p186",
+    "Production is divided by 10 every "
+   ],
+   [
+    "p187",
+    " min of the run. Compressing resets the clock."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.frontera": {
+  "skel": "e=>`\u0001Density is 1.\u0001`",
+  "parts": [
+   [
+    "p188",
+    "Density is 1."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.inclusion": {
+  "skel": "e=>`\u0001Strata Pressure doesn’t work. Frost and Echo carry you.\u0001`",
+  "parts": [
+   [
+    "p189",
+    "Strata Pressure doesn’t work. Frost and Echo carry you."
+   ]
+  ]
+ },
+ "fcristal.defectos.regla.vidrio": {
+  "skel": "e=>`\u0001No Reliquary, no Echo, no Frost, frozen strata and no Crystal bonuses. Only the Lattice is left.\u0001`",
+  "parts": [
+   [
+    "p190",
+    "No Reliquary, no Echo, no Frost, frozen strata and no Crystal bonuses. Only the Lattice is left."
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.vacancia": {
+  "skel": "(e,t)=>`\u0001Each color milestone ×\u0001${Em(e)}\u0001 → ×\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p191",
+    "Each color milestone ×"
+   ],
+   [
+    "p192",
+    " → ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.dislocacion": {
+  "skel": "(e,t)=>`\u0001Each ring ×\u0001${Em(e)}\u0001 → ×\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p193",
+    "Each ring ×"
+   ],
+   [
+    "p194",
+    " → ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.macla": {
+  "skel": "(e,t)=>`\u0001Cheaper colors: their quadratic term ×\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p195",
+    "Cheaper colors: their quadratic term ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.impureza": {
+  "skel": "(e,t)=>`\u0001Cascade: +\u0001${Em(t)}\u0001 to c\u0001`",
+  "parts": [
+   [
+    "p196",
+    "Cascade: +"
+   ],
+   [
+    "p197",
+    " to c"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.fatiga": {
+  "skel": "(e,t)=>`\u0001Frost grows ×\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p198",
+    "Frost grows ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.frontera": {
+  "skel": "(e,t)=>`\u0001Density +\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p199",
+    "Density +"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.inclusion": {
+  "skel": "(e,t)=>`\u0001Frost Breaking point ×\u0001${Em(t)}`",
+  "parts": [
+   [
+    "p200",
+    "Frost Breaking point ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.recompensa.vidrio": {
+  "skel": "(e,t)=>`\u0001Crystals ×\u0001${Em(10**t)}`",
+  "parts": [
+   [
+    "p201",
+    "Crystals ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.meta": {
+  "skel": "e=>`\u00011e\u0001${e}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p202",
+    "1e"
+   ],
+   [
+    "p203",
+    " Energy"
+   ]
+  ]
+ },
+ "fcristal.defectos.requisito": {
+  "skel": "(e,t,n,r)=>`${e?`Defects II`:`Defects`}\u0001 lv\u0001${t}\u0001 in the Lattice\u0001`+(n?`\u0001 and \u0001${n}\u0001 open strata\u0001`:``)+(r?`\u0001 and 1e\u0001${r}\u0001 total Crystals\u0001`:``)",
+  "parts": [
+   [
+    "p204",
+    " lv"
+   ],
+   [
+    "p205",
+    " in the Lattice"
+   ],
+   [
+    "p206",
+    " and "
+   ],
+   [
+    "p207",
+    " open strata"
+   ],
+   [
+    "p208",
+    " and 1e"
+   ],
+   [
+    "p209",
+    " total Crystals"
+   ]
+  ]
+ },
+ "fcristal.defectos.falta.anterior": {
+  "skel": "e=>`\u0001Clear \u0001${e}\u0001 first.\u0001`",
+  "parts": [
+   [
+    "p210",
+    "Clear "
+   ],
+   [
+    "p211",
+    " first."
+   ]
+  ]
+ },
+ "fcristal.defectos.falta.red": {
+  "skel": "(e,t)=>`\u0001Needs the \u0001${e?`Defects II`:`Defects`}\u0001 node at lv\u0001${t}\u0001.\u0001`",
+  "parts": [
+   [
+    "p212",
+    "Needs the "
+   ],
+   [
+    "p213",
+    " node at lv"
+   ],
+   [
+    "p214",
+    "."
+   ]
+  ]
+ },
+ "fcristal.defectos.falta.estratos": {
+  "skel": "(e,t)=>`\u0001Needs \u0001${e}\u0001 open strata (you have \u0001${t}\u0001).\u0001`",
+  "parts": [
+   [
+    "p215",
+    "Needs "
+   ],
+   [
+    "p216",
+    " open strata (you have "
+   ],
+   [
+    "p217",
+    ")."
+   ]
+  ]
+ },
+ "fcristal.defectos.falta.cristales": {
+  "skel": "(e,t)=>`\u0001Needs 1e\u0001${e}\u0001 total Crystals (you have \u0001${t}\u0001).\u0001`",
+  "parts": [
+   [
+    "p218",
+    "Needs 1e"
+   ],
+   [
+    "p219",
+    " total Crystals (you have "
+   ],
+   [
+    "p220",
+    ")."
+   ]
+  ]
+ },
+ "fcristal.defectos.volver": {
+  "skel": "(e,t)=>`\u0001Next time, come back with \u0001${e}\u0001 total Crystals (you have \u0001${t}\u0001).\u0001`",
+  "parts": [
+   [
+    "p221",
+    "Next time, come back with "
+   ],
+   [
+    "p222",
+    " total Crystals (you have "
+   ],
+   [
+    "p223",
+    ")."
+   ]
+  ]
+ },
+ "fcristal.defectos.enArena": {
+  "skel": "e=>`\u0001Defect · \u0001${e}`",
+  "parts": [
+   [
+    "p224",
+    "Defect · "
+   ]
+  ]
+ },
+ "fcristal.defectos.entrado": {
+  "skel": "e=>`\u0001You entered \u0001${e}`",
+  "parts": [
+   [
+    "p225",
+    "You entered "
+   ]
+  ]
+ },
+ "fcristal.defectos.abandonado": {
+  "skel": "e=>`\u0001You quit \u0001${e}`",
+  "parts": [
+   [
+    "p226",
+    "You quit "
+   ]
+  ]
+ },
+ "fcristal.defectos.ganado": {
+  "skel": "(e,t)=>`${e}\u0001 cleared · \u0001${t}`",
+  "parts": [
+   [
+    "p227",
+    " cleared · "
+   ]
+  ]
+ },
+ "fcristal.defectos.fuera": {
+  "skel": "e=>`\u0001outside \u0001${e}`",
+  "parts": [
+   [
+    "p228",
+    "outside "
+   ]
+  ]
+ },
+ "fcristal.defectos.emblema": {
+  "skel": "(e,t)=>`${e}\u0001: \u0001${t}`",
+  "parts": [
+   [
+    "p229",
+    ": "
+   ]
+  ]
+ },
+ "fcristal.defectos.carga": {
+  "skel": "(e,t)=>`\u0001Tier \u0001${e}\u0001 of \u0001${t}`",
+  "parts": [
+   [
+    "p230",
+    "Tier "
+   ],
+   [
+    "p231",
+    " of "
+   ]
+  ]
+ },
+ "fcristal.defectos.cargas": {
+  "skel": "(e,t)=>`${e}\u0001 of \u0001${t}\u0001 tiers cleared\u0001`",
+  "parts": [
+   [
+    "p232",
+    " of "
+   ],
+   [
+    "p233",
+    " tiers cleared"
+   ]
+  ]
+ },
+ "fcristal.defectos.porCarga": {
+  "skel": "(e,t)=>`\u0001Once: +\u0001${e}\u0001 Embers and M_B ×\u0001${Dm(t)}\u0001 forever\u0001`",
+  "parts": [
+   [
+    "p234",
+    "Once: +"
+   ],
+   [
+    "p235",
+    " Embers and M_B ×"
+   ],
+   [
+    "p236",
+    " forever"
+   ]
+  ]
+ },
+ "fcristal.defectos.combinada": {
+  "skel": "(e,t)=>`\u0001Combined with \u0001${e}\u0001: \u0001${t}`",
+  "parts": [
+   [
+    "p237",
+    "Combined with "
+   ],
+   [
+    "p238",
+    ": "
+   ]
+  ]
+ },
+ "fcristal.defectos.premioOptica": {
+  "skel": "e=>`\u0001Forever: \u0001${e}\u0001 +1 level\u0001`",
+  "parts": [
+   [
+    "p239",
+    "Forever: "
+   ],
+   [
+    "p240",
+    " +1 level"
+   ]
+  ]
+ },
+ "fcristal.defectos.premioCiclo.temple_x": {
+  "skel": "e=>`\u0001Forever: Temper per cycle ×\u0001${Em(e)}`",
+  "parts": [
+   [
+    "p241",
+    "Forever: Temper per cycle ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.premioCiclo.teq_K": {
+  "skel": "e=>`\u0001Forever: equilibrium Temperature +\u0001${Em(e)}\u0001 K\u0001`",
+  "parts": [
+   [
+    "p242",
+    "Forever: equilibrium Temperature +"
+   ],
+   [
+    "p243",
+    " K"
+   ]
+  ]
+ },
+ "fcristal.defectos.premioCiclo.refrig": {
+  "skel": "e=>`\u0001Forever: +\u0001${Em(e)}\u0001 Coolant levels\u0001`",
+  "parts": [
+   [
+    "p244",
+    "Forever: +"
+   ],
+   [
+    "p245",
+    " Coolant levels"
+   ]
+  ]
+ },
+ "fcristal.defectos.premioCiclo.calor_x": {
+  "skel": "e=>`\u0001Forever: pile heat ×\u0001${Em(e)}`",
+  "parts": [
+   [
+    "p246",
+    "Forever: pile heat ×"
+   ]
+  ]
+ },
+ "fcristal.defectos.cargaGanada": {
+  "skel": "(e,t,n)=>`${e}\u0001: tier \u0001${t}\u0001 cleared · +\u0001${n}\u0001 Embers\u0001`",
+  "parts": [
+   [
+    "p247",
+    ": tier "
+   ],
+   [
+    "p248",
+    " cleared · +"
+   ],
+   [
+    "p249",
+    " Embers"
+   ]
+  ]
+ },
+ "fcristal.estratos.total": {
+  "skel": "(e,t,n)=>`\u0001Pressure \u0001${e}\u0001 → each topple is worth ×10^(\u0001${e}\u0001 × Density \u0001${t}\u0001) = ×\u0001${n}`",
+  "parts": [
+   [
+    "p250",
+    "Pressure "
+   ],
+   [
+    "p251",
+    " → each topple is worth ×10^("
+   ],
+   [
+    "p252",
+    " × Density "
+   ],
+   [
+    "p253",
+    ") = ×"
+   ]
+  ]
+ },
+ "fcristal.estratos.aporteCuenta": {
+  "skel": "(e,t,n)=>`\u000110^(\u0001${e}\u0001 × Density \u0001${t}\u0001) = ×\u0001${n}`",
+  "parts": [
+   [
+    "p254",
+    "10^("
+   ],
+   [
+    "p255",
+    " × Density "
+   ],
+   [
+    "p256",
+    ") = ×"
+   ]
+  ]
+ },
+ "fcristal.estratos.estrato": {
+  "skel": "e=>`\u0001Stratum \u0001${e}`",
+  "parts": [
+   [
+    "p257",
+    "Stratum "
+   ]
+  ]
+ },
+ "fcristal.estratos.ritmo": {
+  "skel": "e=>`\u0001×\u0001${e}\u0001 per minute\u0001`",
+  "parts": [
+   [
+    "p258",
+    "×"
+   ],
+   [
+    "p259",
+    " per minute"
+   ]
+  ]
+ },
+ "fcristal.estratos.roca": {
+  "skel": "(e,t)=>`\u0001Stratum \u0001${e}\u0001 · \u0001${t}`",
+  "parts": [
+   [
+    "p260",
+    "Stratum "
+   ],
+   [
+    "p261",
+    " · "
+   ]
+  ]
+ },
+ "fcristal.estratos.permEfecto": {
+  "skel": "(e,t)=>`\u0001×\u0001${e}\u0001 → ×\u0001${t}\u0001 flow\u0001`",
+  "parts": [
+   [
+    "p262",
+    "×"
+   ],
+   [
+    "p263",
+    " → ×"
+   ],
+   [
+    "p264",
+    " flow"
+   ]
+  ]
+ },
+ "fcristal.estratos.presEfecto": {
+  "skel": "(e,t)=>`\u0001×\u0001${e}\u0001 → ×\u0001${t}\u0001 weight\u0001`",
+  "parts": [
+   [
+    "p265",
+    "×"
+   ],
+   [
+    "p266",
+    " → ×"
+   ],
+   [
+    "p267",
+    " weight"
+   ]
+  ]
+ },
+ "fcristal.estratos.nv": {
+  "skel": "e=>`\u0001lv \u0001${e}`",
+  "parts": [
+   [
+    "p268",
+    "lv "
+   ]
+  ]
+ },
+ "fcristal.estratos.permQue": {
+  "skel": "e=>`\u0001Flow in this stratum × (1 + \u0001${e}\u0001 × level).\u0001`",
+  "parts": [
+   [
+    "p269",
+    "Flow in this stratum × (1 + "
+   ],
+   [
+    "p270",
+    " × level)."
+   ]
+  ]
+ },
+ "fcristal.estratos.presQue": {
+  "skel": "e=>`\u0001Weight of this stratum in Pressure × (1 + \u0001${e}\u0001 × level).\u0001`",
+  "parts": [
+   [
+    "p271",
+    "Weight of this stratum in Pressure × (1 + "
+   ],
+   [
+    "p272",
+    " × level)."
+   ]
+  ]
+ },
+ "fcristal.red.nivel": {
+  "skel": "e=>`\u0001Level \u0001${e}\u0001 of 4\u0001`",
+  "parts": [
+   [
+    "p273",
+    "Level "
+   ],
+   [
+    "p274",
+    " of 4"
+   ]
+  ]
+ },
+ "fcristal.red.costo": {
+  "skel": "e=>e===`\u00011\u0001`?`\u0001Costs 1 Crystal\u0001`:`\u0001Costs \u0001${e}\u0001 Crystals\u0001`",
+  "parts": [
+   [
+    "p275",
+    "1"
+   ],
+   [
+    "p276",
+    "Costs 1 Crystal"
+   ],
+   [
+    "p277",
+    "Costs "
+   ],
+   [
+    "p278",
+    " Crystals"
+   ]
+  ]
+ },
+ "fcristal.red.ahora": {
+  "skel": "e=>`\u0001Now: \u0001${e}`",
+  "parts": [
+   [
+    "p279",
+    "Now: "
+   ]
+  ]
+ },
+ "fcristal.red.comprar": {
+  "skel": "e=>`\u0001Buy level \u0001${e}`",
+  "parts": [
+   [
+    "p280",
+    "Buy level "
+   ]
+  ]
+ },
+ "fcristal.red.nv": {
+  "skel": "(e,t)=>t?`\u0001Lv \u0001${e}\u0001 · \u0001${t}`:`\u0001Not bought\u0001`",
+  "parts": [
+   [
+    "p281",
+    "Lv "
+   ],
+   [
+    "p282",
+    " · "
+   ],
+   [
+    "p283",
+    "Not bought"
+   ]
+  ]
+ },
+ "fcristal.red.verNivel": {
+  "skel": "(e,t)=>`\u0001See what level \u0001${e}\u0001 gives (\u0001${t}\u0001)\u0001`",
+  "parts": [
+   [
+    "p284",
+    "See what level "
+   ],
+   [
+    "p285",
+    " gives ("
+   ],
+   [
+    "p286",
+    ")"
+   ]
+  ]
+ },
+ "fcristal.red.enNivel": {
+  "skel": "(e,t)=>`\u0001At level \u0001${e}\u0001 · \u0001${t}`",
+  "parts": [
+   [
+    "p287",
+    "At level "
+   ],
+   [
+    "p288",
+    " · "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.memoria[2]": {
+  "skel": "(e,t)=>`${[`Autobuyers and auto-Compression from the start`,`Auto-Cascade`,`Auto-Mutations`,`Auto-Infinity`].slice(0,t).join(` · `)}\u0001. Keeps \u0001${e.conservar_compresiones}\u0001 compressions.\u0001`",
+  "parts": [
+   [
+    "p289",
+    ". Keeps "
+   ],
+   [
+    "p290",
+    " compressions."
+   ]
+  ]
+ },
+ "fcristal.red.nodos.eco[2]": {
+  "skel": "e=>`\u0001Each order of magnitude of your total Crystals multiplies topple value by 10^\u0001${Em(e.p)}`",
+  "parts": [
+   [
+    "p291",
+    "Each order of magnitude of your total Crystals multiplies topple value by 10^"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.sedimentacion[2]": {
+  "skel": "(e,t)=>`\u0001Compression no longer resets \u0001${[`the Flow`,`the Flow or the colors`,`the Flow, the colors or the Cascade`][Math.min(t,3)-1]}${t>=4?`, and Infinity no longer resets the Mutations`:``}`",
+  "parts": [
+   [
+    "p292",
+    "Compression no longer resets "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.estratos[2]": {
+  "skel": "(e,t)=>t<=1?`\u0001Opens the Strata, which take you beyond Infinity: eight piles under the main one that fill by themselves and multiply everything\u0001`:`\u0001Strata fill \u0001${Em(e.flujo_x)}\u0001 times faster\u0001`",
+  "parts": [
+   [
+    "p293",
+    "Opens the Strata, which take you beyond Infinity: eight piles under the main one that fill by themselves and multiply everything"
+   ],
+   [
+    "p294",
+    "Strata fill "
+   ],
+   [
+    "p295",
+    " times faster"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.defectos[2]": {
+  "skel": "(e,t)=>`\u0001Opens \u0001${[`Vacancy`,`Dislocation`,`Twin`,`Impurity`].slice(0,t).join(`, `)}`",
+  "parts": [
+   [
+    "p296",
+    "Opens "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.ruptura[2]": {
+  "skel": "e=>`\u0001Energy goes past 1e308 and Crystals grow with how far you pass it\u0001${e.cristales_log10?`; each Infinity gives ${Em(10**e.cristales_log10)} times more`:`. Opens the Strata; past 1e308 Sand upgrades get pricier`}`",
+  "parts": [
+   [
+    "p297",
+    "Energy goes past 1e308 and Crystals grow with how far you pass it"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.compactacion[2]": {
+  "skel": "e=>`\u0001Every topple weighs more: Density goes up by \u0001${Em(e.densidad)}`",
+  "parts": [
+   [
+    "p298",
+    "Every topple weighs more: Density goes up by "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.presion[2]": {
+  "skel": "e=>`\u0001Strata Pressure is worth \u0001${Em(e.w_x)}\u0001 times more\u0001`",
+  "parts": [
+   [
+    "p299",
+    "Strata Pressure is worth "
+   ],
+   [
+    "p300",
+    " times more"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.engarces[2]": {
+  "skel": "e=>`\u0001You can socket \u0001${e.espacios}\u0001 relics at once\u0001${e.reliquias_por_infinito>=3?` and each Infinity gives you one relic of each type`:e.reliquias_por_infinito>1?` and you pick ${e.reliquias_por_infinito} relics per Infinity`:``}`",
+  "parts": [
+   [
+    "p301",
+    "You can socket "
+   ],
+   [
+    "p302",
+    " relics at once"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.cascada_plus[2]": {
+  "skel": "e=>`\u0001The Cascade can go \u0001${e.nivel_max_extra}\u0001 levels higher\u0001`",
+  "parts": [
+   [
+    "p303",
+    "The Cascade can go "
+   ],
+   [
+    "p304",
+    " levels higher"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.mutacion_plus[2]": {
+  "skel": "e=>`\u0001Each Mutation can go \u0001${e.nivel_max_extra}\u0001 levels higher\u0001`",
+  "parts": [
+   [
+    "p305",
+    "Each Mutation can go "
+   ],
+   [
+    "p306",
+    " levels higher"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.inercia[2]": {
+  "skel": "e=>`\u0001During each Infinity the strata speed up until they fill \u0001${Em(e.impulso_x)}\u0001 times faster at 10 minutes\u0001`",
+  "parts": [
+   [
+    "p307",
+    "During each Infinity the strata speed up until they fill "
+   ],
+   [
+    "p308",
+    " times faster at 10 minutes"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.cristalografia[2]": {
+  "skel": "e=>`\u0001Each Infinity gives \u0001${Em(10**e.cristales_log10)}\u0001 times more Crystals\u0001`",
+  "parts": [
+   [
+    "p309",
+    "Each Infinity gives "
+   ],
+   [
+    "p310",
+    " times more Crystals"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.eco2[2]": {
+  "skel": "e=>`\u0001The more Crystals you have gathered, the faster Frost grows: × (1 + \u0001${Dm(e.escarcha_eco)}\u0001 per order of your total Crystals)\u0001`",
+  "parts": [
+   [
+    "p311",
+    "The more Crystals you have gathered, the faster Frost grows: × (1 + "
+   ],
+   [
+    "p312",
+    " per order of your total Crystals)"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.defectos2[2]": {
+  "skel": "(e,t)=>`\u0001Opens \u0001${[`Fatigue`,`Boundary`,`Inclusion`,`Glass`].slice(0,t).join(`, `)}`",
+  "parts": [
+   [
+    "p313",
+    "Opens "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.germen[2]": {
+  "skel": "e=>`\u0001Frost grows \u0001${Em(e.escarcha_g_x)}\u0001 times faster\u0001`",
+  "parts": [
+   [
+    "p314",
+    "Frost grows "
+   ],
+   [
+    "p315",
+    " times faster"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.frio[2]": {
+  "skel": "e=>`\u0001Frost Breaking point goes up ×\u0001${Em(e.escarcha_P_x)}`",
+  "parts": [
+   [
+    "p316",
+    "Frost Breaking point goes up ×"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.compactacion2[2]": {
+  "skel": "e=>`\u0001Every 1,000 rings on the pile add \u0001${Em(e.densidad_por_anillo*1e3)}\u0001 Density for the run\u0001`",
+  "parts": [
+   [
+    "p317",
+    "Every 1,000 rings on the pile add "
+   ],
+   [
+    "p318",
+    " Density for the run"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.sedimento2[2]": {
+  "skel": "e=>`\u0001Deep strata weigh more: each one's weight grows as its depth to the power of \u0001${Em(e.exp_profundidad)}`",
+  "parts": [
+   [
+    "p319",
+    "Deep strata weigh more: each one's weight grows as its depth to the power of "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.capilaridad[2]": {
+  "skel": "e=>`\u0001Strata fill higher: each one can sit just ×10^\u0001${Em(e.separacion)}\u0001 below the one above\u0001`",
+  "parts": [
+   [
+    "p320",
+    "Strata fill higher: each one can sit just ×10^"
+   ],
+   [
+    "p321",
+    " below the one above"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.abismo[2]": {
+  "skel": "e=>`\u0001Each stratum filled to its cap weighs \u0001${Em(e.lleno_x)}\u0001 times more in the Pressure\u0001`",
+  "parts": [
+   [
+    "p322",
+    "Each stratum filled to its cap weighs "
+   ],
+   [
+    "p323",
+    " times more in the Pressure"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.engarces2[2]": {
+  "skel": "e=>`\u0001Matching relics fuse by themselves, you get \u0001${e.espacios}\u0001 slots and Polish is cheaper\u0001`",
+  "parts": [
+   [
+    "p324",
+    "Matching relics fuse by themselves, you get "
+   ],
+   [
+    "p325",
+    " slots and Polish is cheaper"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.cristalografia2[2]": {
+  "skel": "e=>`\u0001Each completed Defect multiplies the Crystals of every Infinity by \u0001${Em(10**e.cristales_log10_por_defecto)}`",
+  "parts": [
+   [
+    "p326",
+    "Each completed Defect multiplies the Crystals of every Infinity by "
+   ]
+  ]
+ },
+ "fcristal.red.nodos.deshielo[2]": {
+  "skel": "e=>`\u0001Frost breaks by itself at the Breaking point and gives \u0001${e.esquirlas_x}\u0001 times more Shards\u0001`",
+  "parts": [
+   [
+    "p327",
+    "Frost breaks by itself at the Breaking point and gives "
+   ],
+   [
+    "p328",
+    " times more Shards"
+   ]
+  ]
+ },
+ "fcristal.red.nodos.ruptura2[2]": {
+  "skel": "e=>`\u0001Going past Infinity pays more: each ×10 Crystals needs \u0001${e.Q_resta}\u0001 fewer orders of Energy\u0001`",
+  "parts": [
+   [
+    "p329",
+    "Going past Infinity pays more: each ×10 Crystals needs "
+   ],
+   [
+    "p330",
+    " fewer orders of Energy"
+   ]
+  ]
+ },
+ "fausencia.fuera": {
+  "skel": "e=>{let t=Math.floor(e/86400);return t>=1?`${km(t)}\u0001 \u0001${Am(t,`day`,`days`)}`:e<60?`${Math.ceil(e)}\u0001s\u0001`:e<3600?`${Math.floor(e/60)}\u0001m\u0001`:`${Math.floor(e/3600)}\u0001h \u0001${Math.floor(e%3600/60)}\u0001m\u0001`}",
+  "parts": [
+   [
+    "p331",
+    " "
+   ],
+   [
+    "p332",
+    "s"
+   ],
+   [
+    "p333",
+    "m"
+   ],
+   [
+    "p334",
+    "h "
+   ],
+   [
+    "p335",
+    "m"
+   ]
+  ]
+ },
+ "fausencia.tiempo": {
+  "skel": "(e,t)=>`\u0001You were away \u0001${e}\u0001 · it counts as \u0001${t}\u0001 of play\u0001`",
+  "parts": [
+   [
+    "p336",
+    "You were away "
+   ],
+   [
+    "p337",
+    " · it counts as "
+   ],
+   [
+    "p338",
+    " of play"
+   ]
+  ]
+ },
+ "fausencia.regla": {
+  "skel": "(e,t)=>`\u0001Offline counts up to \u0001${e}\u0001h, at ×\u0001${t}\u0001, with no Infinities\u0001`",
+  "parts": [
+   [
+    "p339",
+    "Offline counts up to "
+   ],
+   [
+    "p340",
+    "h, at ×"
+   ],
+   [
+    "p341",
+    ", with no Infinities"
+   ]
+  ]
+ },
+ "fausencia.compresiones": {
+  "skel": "e=>`${km(e)}\u0001 \u0001${Am(e,`compression`,`compressions`)}`",
+  "parts": [
+   [
+    "p342",
+    " "
+   ]
+  ]
+ },
+ "fausencia.estrato": {
+  "skel": "e=>`\u0001S\u0001${e}`",
+  "parts": [
+   [
+    "p343",
+    "S"
+   ]
+  ]
+ },
+ "fausencia.crecio": {
+  "skel": "e=>`\u0001×10^\u0001${e}`",
+  "parts": [
+   [
+    "p344",
+    "×10^"
+   ]
+  ]
+ },
+ "fausencia.escarcha": {
+  "skel": "e=>`\u0001Frost: thickness +\u0001${e}`",
+  "parts": [
+   [
+    "p345",
+    "Frost: thickness +"
+   ]
+  ]
+ },
+ "ffoto.pie": {
+  "skel": "(e,t,n)=>`\u0001Energy \u0001${e}\u0001  ·  Density ^\u0001${t}\u0001  ·  \u0001${n}`",
+  "parts": [
+   [
+    "p346",
+    "Energy "
+   ],
+   [
+    "p347",
+    "  ·  Density ^"
+   ],
+   [
+    "p348",
+    "  ·  "
+   ]
+  ]
+ },
+ "festadisticas.partes.base": {
+  "skel": "()=>`\u0001Base grains per second\u0001`",
+  "parts": [
+   [
+    "p349",
+    "Base grains per second"
+   ]
+  ]
+ },
+ "festadisticas.partes.niveles": {
+  "skel": "e=>`${e}\u0001 \u0001${Am(e,`level`,`levels`)}`",
+  "parts": [
+   [
+    "p350",
+    " "
+   ]
+  ]
+ },
+ "festadisticas.partes.hitos": {
+  "skel": "e=>`${e}\u0001 \u0001${Am(e,`milestone`,`milestones`)}\u0001 ×4\u0001`",
+  "parts": [
+   [
+    "p351",
+    " "
+   ],
+   [
+    "p352",
+    " ×4"
+   ]
+  ]
+ },
+ "festadisticas.partes.k": {
+  "skel": "()=>`\u0001Topples per grain in the pile (K)\u0001`",
+  "parts": [
+   [
+    "p353",
+    "Topples per grain in the pile (K)"
+   ]
+  ]
+ },
+ "festadisticas.partes.granos": {
+  "skel": "()=>`\u0001Grains in the pile (G)\u0001`",
+  "parts": [
+   [
+    "p354",
+    "Grains in the pile (G)"
+   ]
+  ]
+ },
+ "festadisticas.partes.cantidad": {
+  "skel": "e=>`${e}\u0001 \u0001${Am(e,`ring`,`rings`)}`",
+  "parts": [
+   [
+    "p355",
+    " "
+   ]
+  ]
+ },
+ "festadisticas.partes.expansion": {
+  "skel": "e=>`\u0001Expansion Mutation, level \u0001${e}`",
+  "parts": [
+   [
+    "p356",
+    "Expansion Mutation, level "
+   ]
+  ]
+ },
+ "festadisticas.partes.c": {
+  "skel": "e=>`\u0001Cascade strength: c = \u0001${e}`",
+  "parts": [
+   [
+    "p357",
+    "Cascade strength: c = "
+   ]
+  ]
+ },
+ "festadisticas.partes.mutCaudal": {
+  "skel": "e=>`\u0001Flow ×3, level \u0001${e}`",
+  "parts": [
+   [
+    "p358",
+    "Flow ×3, level "
+   ]
+  ]
+ },
+ "festadisticas.partes.mutColores": {
+  "skel": "e=>`\u0001Colors ×10, level \u0001${e}`",
+  "parts": [
+   [
+    "p359",
+    "Colors ×10, level "
+   ]
+  ]
+ },
+ "festadisticas.partes.escarchaAporte": {
+  "skel": "e=>`\u0001Thickness \u0001${e}\u0001 × m\u0001`",
+  "parts": [
+   [
+    "p360",
+    "Thickness "
+   ],
+   [
+    "p361",
+    " × m"
+   ]
+  ]
+ },
+ "festadisticas.partes.exponente": {
+  "skel": "e=>`\u0001The ^\u0001${e}\u0001 exponent on each topple's value\u0001`",
+  "parts": [
+   [
+    "p362",
+    "The ^"
+   ],
+   [
+    "p363",
+    " exponent on each topple's value"
+   ]
+  ]
+ },
+ "festadisticas.expandir": {
+  "skel": "e=>`\u0001Show the parts of \u0001${e}`",
+  "parts": [
+   [
+    "p364",
+    "Show the parts of "
+   ]
+  ]
+ },
+ "festadisticas.ultimas": {
+  "skel": "e=>e===1?`\u0001Last compression\u0001`:`\u0001Last \u0001${e}\u0001 compressions\u0001`",
+  "parts": [
+   [
+    "p365",
+    "Last compression"
+   ],
+   [
+    "p366",
+    "Last "
+   ],
+   [
+    "p367",
+    " compressions"
+   ]
+  ]
+ },
+ "festadisticas.pendiente": {
+  "skel": "e=>`\u0001slope \u0001${e}`",
+  "parts": [
+   [
+    "p368",
+    "slope "
+   ]
+  ]
+ },
+ "flogros.deTotal": {
+  "skel": "e=>`\u0001of \u0001${e}`",
+  "parts": [
+   [
+    "p369",
+    "of "
+   ]
+  ]
+ },
+ "flogros.cuenta": {
+  "skel": "(e,t)=>`${e}\u0001 / \u0001${t}`",
+  "parts": [
+   [
+    "p370",
+    " / "
+   ]
+  ]
+ },
+ "flogros.lista.derrumbe[1]": {
+  "skel": "()=>`\u0001A cell reaches 4 grains and topples.\u0001`",
+  "parts": [
+   [
+    "p371",
+    "A cell reaches 4 grains and topples."
+   ]
+  ]
+ },
+ "flogros.lista.granos[0]": {
+  "skel": "e=>`${e}\u0001 grains\u0001`",
+  "parts": [
+   [
+    "p372",
+    " grains"
+   ]
+  ]
+ },
+ "flogros.lista.granos[1]": {
+  "skel": "e=>`\u0001Have \u0001${e}\u0001 grains in the pile.\u0001`",
+  "parts": [
+   [
+    "p373",
+    "Have "
+   ],
+   [
+    "p374",
+    " grains in the pile."
+   ]
+  ]
+ },
+ "flogros.lista.avalancha[0]": {
+  "skel": "e=>`\u0001Avalanche of \u0001${e}`",
+  "parts": [
+   [
+    "p375",
+    "Avalanche of "
+   ]
+  ]
+ },
+ "flogros.lista.avalancha[1]": {
+  "skel": "e=>`\u0001An avalanche of \u0001${e}\u0001 topples.\u0001`",
+  "parts": [
+   [
+    "p376",
+    "An avalanche of "
+   ],
+   [
+    "p377",
+    " topples."
+   ]
+  ]
+ },
+ "flogros.lista.colores[1]": {
+  "skel": "()=>`\u0001Amber, Coral, Jade and Violet, all at level 1 or higher.\u0001`",
+  "parts": [
+   [
+    "p378",
+    "Amber, Coral, Jade and Violet, all at level 1 or higher."
+   ]
+  ]
+ },
+ "flogros.lista.hito[1]": {
+  "skel": "e=>`\u0001Get a color to level \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p379",
+    "Get a color to level "
+   ],
+   [
+    "p380",
+    "."
+   ]
+  ]
+ },
+ "flogros.lista.anillo[0]": {
+  "skel": "e=>`\u0001Ring \u0001${e}`",
+  "parts": [
+   [
+    "p381",
+    "Ring "
+   ]
+  ]
+ },
+ "flogros.lista.anillo[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 rings in one run.\u0001`",
+  "parts": [
+   [
+    "p382",
+    "Reach "
+   ],
+   [
+    "p383",
+    " rings in one run."
+   ]
+  ]
+ },
+ "flogros.lista.compresion[1]": {
+  "skel": "()=>`\u0001Compress the pile for the first time.\u0001`",
+  "parts": [
+   [
+    "p384",
+    "Compress the pile for the first time."
+   ]
+  ]
+ },
+ "flogros.lista.sinAmbar[1]": {
+  "skel": "()=>`\u0001Compress without buying Amber that run.\u0001`",
+  "parts": [
+   [
+    "p385",
+    "Compress without buying Amber that run."
+   ]
+  ]
+ },
+ "flogros.lista.cascada[1]": {
+  "skel": "()=>`\u0001Max out the Cascade.\u0001`",
+  "parts": [
+   [
+    "p386",
+    "Max out the Cascade."
+   ]
+  ]
+ },
+ "flogros.lista.mutacion[1]": {
+  "skel": "()=>`\u0001Buy a Mutation.\u0001`",
+  "parts": [
+   [
+    "p387",
+    "Buy a Mutation."
+   ]
+  ]
+ },
+ "flogros.lista.mutaciones[1]": {
+  "skel": "()=>`\u0001Max out every Mutation.\u0001`",
+  "parts": [
+   [
+    "p388",
+    "Max out every Mutation."
+   ]
+  ]
+ },
+ "flogros.lista.densidad[0]": {
+  "skel": "e=>`\u0001Density ^\u0001${e}`",
+  "parts": [
+   [
+    "p389",
+    "Density ^"
+   ]
+  ]
+ },
+ "flogros.lista.densidad[1]": {
+  "skel": "e=>`\u0001Reach Density ^\u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p390",
+    "Reach Density ^"
+   ],
+   [
+    "p391",
+    "."
+   ]
+  ]
+ },
+ "flogros.lista.anilloGrande[0]": {
+  "skel": "e=>`\u0001Ring \u0001${e}`",
+  "parts": [
+   [
+    "p392",
+    "Ring "
+   ]
+  ]
+ },
+ "flogros.lista.anilloGrande[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 rings in one run.\u0001`",
+  "parts": [
+   [
+    "p393",
+    "Reach "
+   ],
+   [
+    "p394",
+    " rings in one run."
+   ]
+  ]
+ },
+ "flogros.lista.record[0]": {
+  "skel": "e=>`\u0001Avalanche of \u0001${e}`",
+  "parts": [
+   [
+    "p395",
+    "Avalanche of "
+   ]
+  ]
+ },
+ "flogros.lista.record[1]": {
+  "skel": "e=>`\u0001An avalanche of \u0001${e}\u0001 topples in the pile.\u0001`",
+  "parts": [
+   [
+    "p396",
+    "An avalanche of "
+   ],
+   [
+    "p397",
+    " topples in the pile."
+   ]
+  ]
+ },
+ "flogros.lista.infinito[1]": {
+  "skel": "()=>`\u0001Reach Infinity.\u0001`",
+  "parts": [
+   [
+    "p398",
+    "Reach Infinity."
+   ]
+  ]
+ },
+ "flogros.lista.llena[1]": {
+  "skel": "()=>`\u0001Fill the pile until it touches the edge.\u0001`",
+  "parts": [
+   [
+    "p399",
+    "Fill the pile until it touches the edge."
+   ]
+  ]
+ },
+ "flogros.lista.alud[1]": {
+  "skel": "e=>`\u0001An avalanche of \u0001${e}\u0001 topples.\u0001`",
+  "parts": [
+   [
+    "p400",
+    "An avalanche of "
+   ],
+   [
+    "p401",
+    " topples."
+   ]
+  ]
+ },
+ "flogros.lista.anilloMedio[0]": {
+  "skel": "e=>`\u0001Ring \u0001${e}`",
+  "parts": [
+   [
+    "p402",
+    "Ring "
+   ]
+  ]
+ },
+ "flogros.lista.anilloMedio[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 rings in one run.\u0001`",
+  "parts": [
+   [
+    "p403",
+    "Reach "
+   ],
+   [
+    "p404",
+    " rings in one run."
+   ]
+  ]
+ },
+ "flogros.lista.mandala[1]": {
+  "skel": "e=>`\u0001All four colors at level \u0001${e}\u0001 at once.\u0001`",
+  "parts": [
+   [
+    "p405",
+    "All four colors at level "
+   ],
+   [
+    "p406",
+    " at once."
+   ]
+  ]
+ },
+ "flogros.lista.diez[0]": {
+  "skel": "e=>`${e}\u0001 Compressions\u0001`",
+  "parts": [
+   [
+    "p407",
+    " Compressions"
+   ]
+  ]
+ },
+ "flogros.lista.diez[1]": {
+  "skel": "e=>`\u0001Compress the pile \u0001${e}\u0001 times.\u0001`",
+  "parts": [
+   [
+    "p408",
+    "Compress the pile "
+   ],
+   [
+    "p409",
+    " times."
+   ]
+  ]
+ },
+ "flogros.lista.relampago[1]": {
+  "skel": "e=>`\u0001Compress in under \u0001${e}\u0001 minutes of a run.\u0001`",
+  "parts": [
+   [
+    "p410",
+    "Compress in under "
+   ],
+   [
+    "p411",
+    " minutes of a run."
+   ]
+  ]
+ },
+ "flogros.lista.piloto[1]": {
+  "skel": "()=>`\u0001Every autobuyer unlocked and on at once.\u0001`",
+  "parts": [
+   [
+    "p412",
+    "Every autobuyer unlocked and on at once."
+   ]
+  ]
+ },
+ "flogros.lista.densidadAlta[0]": {
+  "skel": "e=>`\u0001Density ^\u0001${e}`",
+  "parts": [
+   [
+    "p413",
+    "Density ^"
+   ]
+  ]
+ },
+ "flogros.lista.densidadAlta[1]": {
+  "skel": "e=>`\u0001Reach Density ^\u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p414",
+    "Reach Density ^"
+   ],
+   [
+    "p415",
+    "."
+   ]
+  ]
+ },
+ "flogros.lista.cristal[1]": {
+  "skel": "()=>`\u0001Get your first Crystal.\u0001`",
+  "parts": [
+   [
+    "p416",
+    "Get your first Crystal."
+   ]
+  ]
+ },
+ "flogros.lista.escarcha[1]": {
+  "skel": "()=>`\u0001Unlock the Frost.\u0001`",
+  "parts": [
+   [
+    "p417",
+    "Unlock the Frost."
+   ]
+  ]
+ },
+ "flogros.lista.romper[1]": {
+  "skel": "()=>`\u0001Break the Frost and collect your first Shard.\u0001`",
+  "parts": [
+   [
+    "p418",
+    "Break the Frost and collect your first Shard."
+   ]
+  ]
+ },
+ "flogros.lista.anillo3[1]": {
+  "skel": "()=>`\u0001All 12 nodes of ring 3 of the Lattice maxed out.\u0001`",
+  "parts": [
+   [
+    "p419",
+    "All 12 nodes of ring 3 of the Lattice maxed out."
+   ]
+  ]
+ },
+ "flogros.lista.fatiga[1]": {
+  "skel": "()=>`\u0001Clear the Fatigue Defect.\u0001`",
+  "parts": [
+   [
+    "p420",
+    "Clear the Fatigue Defect."
+   ]
+  ]
+ },
+ "flogros.lista.frontera[1]": {
+  "skel": "()=>`\u0001Clear the Boundary Defect.\u0001`",
+  "parts": [
+   [
+    "p421",
+    "Clear the Boundary Defect."
+   ]
+  ]
+ },
+ "flogros.lista.inclusion[1]": {
+  "skel": "()=>`\u0001Clear the Inclusion Defect.\u0001`",
+  "parts": [
+   [
+    "p422",
+    "Clear the Inclusion Defect."
+   ]
+  ]
+ },
+ "flogros.lista.vidrio[1]": {
+  "skel": "()=>`\u0001Clear the Glass Defect.\u0001`",
+  "parts": [
+   [
+    "p423",
+    "Clear the Glass Defect."
+   ]
+  ]
+ },
+ "flogros.lista.finCapa[1]": {
+  "skel": "()=>`\u0001Collect 1e308 total Crystals.\u0001`",
+  "parts": [
+   [
+    "p424",
+    "Collect 1e308 total Crystals."
+   ]
+  ]
+ },
+ "flogros.lista.chispa[1]": {
+  "skel": "()=>`\u0001Smelt for the first time.\u0001`",
+  "parts": [
+   [
+    "p425",
+    "Smelt for the first time."
+   ]
+  ]
+ },
+ "flogros.lista.puntoFusion[1]": {
+  "skel": "e=>`\u0001Smelt \u0001${e}\u0001 times.\u0001`",
+  "parts": [
+   [
+    "p426",
+    "Smelt "
+   ],
+   [
+    "p427",
+    " times."
+   ]
+  ]
+ },
+ "flogros.lista.fragua[1]": {
+  "skel": "e=>`\u0001Smelt \u0001${e}\u0001 times.\u0001`",
+  "parts": [
+   [
+    "p428",
+    "Smelt "
+   ],
+   [
+    "p429",
+    " times."
+   ]
+  ]
+ },
+ "flogros.lista.rojoVivo[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 K.\u0001`",
+  "parts": [
+   [
+    "p430",
+    "Reach "
+   ],
+   [
+    "p431",
+    " K."
+   ]
+  ]
+ },
+ "flogros.lista.rojoBlanco[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 K.\u0001`",
+  "parts": [
+   [
+    "p432",
+    "Reach "
+   ],
+   [
+    "p433",
+    " K."
+   ]
+  ]
+ },
+ "flogros.lista.brasero[1]": {
+  "skel": "e=>`\u0001Collect \u0001${e}\u0001 Embers in total.\u0001`",
+  "parts": [
+   [
+    "p434",
+    "Collect "
+   ],
+   [
+    "p435",
+    " Embers in total."
+   ]
+  ]
+ },
+ "flogros.lista.primerVidrio[1]": {
+  "skel": "()=>`\u0001Light the Furnace.\u0001`",
+  "parts": [
+   [
+    "p436",
+    "Light the Furnace."
+   ]
+  ]
+ },
+ "flogros.lista.soplador[1]": {
+  "skel": "e=>`\u0001Collect \u0001${e}\u0001 Glass.\u0001`",
+  "parts": [
+   [
+    "p437",
+    "Collect "
+   ],
+   [
+    "p438",
+    " Glass."
+   ]
+  ]
+ },
+ "flogros.lista.lava[1]": {
+  "skel": "()=>`\u0001Light your first fire node.\u0001`",
+  "parts": [
+   [
+    "p439",
+    "Light your first fire node."
+   ]
+  ]
+ },
+ "flogros.lista.redArdiente[1]": {
+  "skel": "e=>`\u0001Have \u0001${e}\u0001 fire nodes.\u0001`",
+  "parts": [
+   [
+    "p440",
+    "Have "
+   ],
+   [
+    "p441",
+    " fire nodes."
+   ]
+  ]
+ },
+ "flogros.lista.sinLimites[1]": {
+  "skel": "()=>`\u0001Endless bed, Overflow, Metamorphosis and Eternal inertia.\u0001`",
+  "parts": [
+   [
+    "p442",
+    "Endless bed, Overflow, Metamorphosis and Eternal inertia."
+   ]
+  ]
+ },
+ "flogros.lista.inviernoEterno[1]": {
+  "skel": "()=>`\u0001Light the Eternal frost.\u0001`",
+  "parts": [
+   [
+    "p443",
+    "Light the Eternal frost."
+   ]
+  ]
+ },
+ "flogros.lista.manosLibres[1]": {
+  "skel": "()=>`\u0001Light the Fire reliquary.\u0001`",
+  "parts": [
+   [
+    "p444",
+    "Light the Fire reliquary."
+   ]
+  ]
+ },
+ "flogros.lista.aFondo[1]": {
+  "skel": "e=>`\u0001Clear tier \u0001${e}\u0001 of a Defect.\u0001`",
+  "parts": [
+   [
+    "p445",
+    "Clear tier "
+   ],
+   [
+    "p446",
+    " of a Defect."
+   ]
+  ]
+ },
+ "flogros.lista.todoFalla[1]": {
+  "skel": "e=>`\u0001Clear all \u0001${e}\u0001 Defect tiers.\u0001`",
+  "parts": [
+   [
+    "p447",
+    "Clear all "
+   ],
+   [
+    "p448",
+    " Defect tiers."
+   ]
+  ]
+ },
+ "flogros.lista.masAlla[1]": {
+  "skel": "()=>`\u0001Go past 1e308 Crystals.\u0001`",
+  "parts": [
+   [
+    "p449",
+    "Go past 1e308 Crystals."
+   ]
+  ]
+ },
+ "flogros.lista.e1000[1]": {
+  "skel": "e=>`\u0001Reach 1e\u0001${e.replace(/\\D/g,``)}\u0001 Crystals.\u0001`",
+  "parts": [
+   [
+    "p450",
+    "Reach 1e"
+   ],
+   [
+    "p451",
+    " Crystals."
+   ]
+  ]
+ },
+ "flogros.lista.relampagoFuego[1]": {
+  "skel": "e=>`\u0001Smelt a run shorter than \u0001${e}\u0001 minutes.\u0001`",
+  "parts": [
+   [
+    "p452",
+    "Smelt a run shorter than "
+   ],
+   [
+    "p453",
+    " minutes."
+   ]
+  ]
+ },
+ "flogros.lista.ignicion[1]": {
+  "skel": "e=>`\u0001Reach \u0001${e}\u0001 K.\u0001`",
+  "parts": [
+   [
+    "p454",
+    "Reach "
+   ],
+   [
+    "p455",
+    " K."
+   ]
+  ]
+ },
+ "fopciones.cuantos": {
+  "skel": "(e,t)=>`${e}\u0001 / \u0001${t}`",
+  "parts": [
+   [
+    "p456",
+    " / "
+   ]
+  ]
+ },
+ "fopciones.bloqueadoPor": {
+  "skel": "e=>`\u0001Achievement: \u0001${e}`",
+  "parts": [
+   [
+    "p457",
+    "Achievement: "
+   ]
+  ]
+ },
+ "fopciones.reporteEncabezado": {
+  "skel": "e=>`\u0001Avalancha bug report · version \u0001${e}\u0001\nWhat happened: (tell us here)\u0001`",
+  "parts": [
+   [
+    "p458",
+    "Avalancha bug report · version "
+   ],
+   [
+    "p459",
+    "\nWhat happened: (tell us here)"
+   ]
+  ]
+ },
+ "fopciones.copiaDe": {
+  "skel": "(e,t)=>`${e}\u0001 · \u0001${t}`",
+  "parts": [
+   [
+    "p460",
+    " · "
+   ]
+  ]
+ },
+ "fopciones.importarConfirma": {
+  "skel": "e=>`\u0001This replaces your current game with the imported one (\u0001${e}\u0001).\u0001`",
+  "parts": [
+   [
+    "p461",
+    "This replaces your current game with the imported one ("
+   ],
+   [
+    "p462",
+    ")."
+   ]
+  ]
+ },
+ "fopciones.descPartida": {
+  "skel": "(e,t)=>`${km(e)}\u0001 \u0001${Am(e,`compression`,`compressions`)}\u0001, \u0001${t}\u0001 played\u0001`",
+  "parts": [
+   [
+    "p463",
+    " "
+   ],
+   [
+    "p464",
+    ", "
+   ],
+   [
+    "p465",
+    " played"
+   ]
+  ]
+ },
+ "fautocompradores": {
+  "skel": "e=>`${e.length>1?`${e.slice(0,-1).join(`, `)} and ${e.at(-1)}`:e[0]}\u0001 \u0001${Am(e.length,`autobuyer`,`autobuyers`)}\u0001: \u0001${Am(e.length,`buys`,`buy`)}\u0001 on \u0001${Am(e.length,`its`,`their`)}\u0001 own once per second.\u0001`",
+  "parts": [
+   [
+    "p466",
+    " "
+   ],
+   [
+    "p467",
+    ": "
+   ],
+   [
+    "p468",
+    " on "
+   ],
+   [
+    "p469",
+    " own once per second."
+   ]
+  ]
+ },
+ "fayuda.descubiertas": {
+  "skel": "(e,t)=>`${e}\u0001 of \u0001${t}`",
+  "parts": [
+   [
+    "p470",
+    " of "
+   ]
+  ]
+ },
+ "fayuda.m.pila.req": {
+  "skel": "()=>``",
+  "parts": []
+ },
+ "fayuda.m.pila.que": {
+  "skel": "()=>`\u0001A grid of cells that collect grains. When one reaches 4, it topples and gives a grain to each neighbor. Every topple gives Energy.\u0001`",
+  "parts": [
+   [
+    "p471",
+    "A grid of cells that collect grains. When one reaches 4, it topples and gives a grain to each neighbor. Every topple gives Energy."
+   ]
+  ]
+ },
+ "fayuda.m.pila.como": {
+  "skel": "e=>`\u0001Grains fall on the center. A topple can trigger others: that's an avalanche. Tap the pile to drop a handful of \u0001${e.punado}\u0001 grains.\u0001`",
+  "parts": [
+   [
+    "p472",
+    "Grains fall on the center. A topple can trigger others: that's an avalanche. Tap the pile to drop a handful of "
+   ],
+   [
+    "p473",
+    " grains."
+   ]
+  ]
+ },
+ "fayuda.m.pila.numeros": {
+  "skel": "e=>[`\u0001Each grain: ≈ \u0001${e.k}\u0001 × G topples (G, the grains in the pile)\u0001`,`\u0001Handfuls: \u0001${e.punado}\u0001 grains, up to \u0001${e.punadoS}\u0001 per second\u0001`]",
+  "parts": [
+   [
+    "p474",
+    "Each grain: ≈ "
+   ],
+   [
+    "p475",
+    " × G topples (G, the grains in the pile)"
+   ],
+   [
+    "p476",
+    "Handfuls: "
+   ],
+   [
+    "p477",
+    " grains, up to "
+   ],
+   [
+    "p478",
+    " per second"
+   ]
+  ]
+ },
+ "fayuda.m.pila.consejo": {
+  "skel": "()=>`\u0001Early on, tap the pile: handfuls make it grow, and each new grain is worth more than the last.\u0001`",
+  "parts": [
+   [
+    "p479",
+    "Early on, tap the pile: handfuls make it grow, and each new grain is worth more than the last."
+   ]
+  ]
+ },
+ "fayuda.m.caudal.req": {
+  "skel": "e=>`\u0001Collect \u0001${e.tienda}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p480",
+    "Collect "
+   ],
+   [
+    "p481",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.caudal.que": {
+  "skel": "()=>`\u0001How many grains fall per second on the center of the pile.\u0001`",
+  "parts": [
+   [
+    "p482",
+    "How many grains fall per second on the center of the pile."
+   ]
+  ]
+ },
+ "fayuda.m.caudal.como": {
+  "skel": "()=>`\u0001Each level multiplies grains per second. More grains mean more topples, and a bigger pile makes each grain trigger more.\u0001`",
+  "parts": [
+   [
+    "p483",
+    "Each level multiplies grains per second. More grains mean more topples, and a bigger pile makes each grain trigger more."
+   ]
+  ]
+ },
+ "fayuda.m.caudal.numeros": {
+  "skel": "e=>[`\u0001Each level: Flow ×\u0001${e.caudalX}`,`\u0001Starts at \u0001${e.caudalBase}\u0001 grain/s\u0001`]",
+  "parts": [
+   [
+    "p484",
+    "Each level: Flow ×"
+   ],
+   [
+    "p485",
+    "Starts at "
+   ],
+   [
+    "p486",
+    " grain/s"
+   ]
+  ]
+ },
+ "fayuda.m.caudal.consejo": {
+  "skel": "()=>`\u0001Everything else multiplies what Flow does: keep it up.\u0001`",
+  "parts": [
+   [
+    "p487",
+    "Everything else multiplies what Flow does: keep it up."
+   ]
+  ]
+ },
+ "fayuda.m.colores.req": {
+  "skel": "e=>`\u0001Collect \u0001${e.ambarE}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p488",
+    "Collect "
+   ],
+   [
+    "p489",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.colores.que": {
+  "skel": "()=>`\u0001Each color is a height in the pile and makes topples in cells of that height worth more.\u0001`",
+  "parts": [
+   [
+    "p490",
+    "Each color is a height in the pile and makes topples in cells of that height worth more."
+   ]
+  ]
+ },
+ "fayuda.m.colores.como": {
+  "skel": "()=>`\u0001Each level multiplies its height. New colors show up as Energy grows: in the pile, the rarest is the priciest and the strongest.\u0001`",
+  "parts": [
+   [
+    "p491",
+    "Each level multiplies its height. New colors show up as Energy grows: in the pile, the rarest is the priciest and the strongest."
+   ]
+  ]
+ },
+ "fayuda.m.colores.numeros": {
+  "skel": "e=>[`\u0001Per level: \u0001${e.colores}`,`\u0001Every \u0001${e.hitoCada}\u0001 levels: ×\u0001${e.hitoX}\u0001 extra\u0001`]",
+  "parts": [
+   [
+    "p492",
+    "Per level: "
+   ],
+   [
+    "p493",
+    "Every "
+   ],
+   [
+    "p494",
+    " levels: ×"
+   ],
+   [
+    "p495",
+    " extra"
+   ]
+  ]
+ },
+ "fayuda.m.colores.consejo": {
+  "skel": "e=>`\u0001Watch the milestones: level \u0001${e.hitoCada}\u0001 of a color gives ×\u0001${e.hitoX}\u0001 at once.\u0001`",
+  "parts": [
+   [
+    "p496",
+    "Watch the milestones: level "
+   ],
+   [
+    "p497",
+    " of a color gives ×"
+   ],
+   [
+    "p498",
+    " at once."
+   ]
+  ]
+ },
+ "fayuda.m.anillos.req": {
+  "skel": "e=>`\u0001Reach \u0001${e.anilloG}\u0001 grains in the pile\u0001`",
+  "parts": [
+   [
+    "p499",
+    "Reach "
+   ],
+   [
+    "p500",
+    " grains in the pile"
+   ]
+  ]
+ },
+ "fayuda.m.anillos.que": {
+  "skel": "()=>`\u0001Every time the pile doubles its grains, it gains a ring.\u0001`",
+  "parts": [
+   [
+    "p501",
+    "Every time the pile doubles its grains, it gains a ring."
+   ]
+  ]
+ },
+ "fayuda.m.anillos.como": {
+  "skel": "()=>`\u0001They aren't bought: they come on their own as the pile grows, and each one multiplies the value of every topple.\u0001`",
+  "parts": [
+   [
+    "p502",
+    "They aren't bought: they come on their own as the pile grows, and each one multiplies the value of every topple."
+   ]
+  ]
+ },
+ "fayuda.m.anillos.numeros": {
+  "skel": "e=>[`\u0001First ring: \u0001${e.anilloG}\u0001 grains; then, every time they double\u0001`,`\u0001Each ring: ×\u0001${e.anilloX}`]",
+  "parts": [
+   [
+    "p503",
+    "First ring: "
+   ],
+   [
+    "p504",
+    " grains; then, every time they double"
+   ],
+   [
+    "p505",
+    "Each ring: ×"
+   ]
+  ]
+ },
+ "fayuda.m.anillos.consejo": {
+  "skel": "()=>`\u0001Whatever grows the pile (Flow, handfuls) also brings rings.\u0001`",
+  "parts": [
+   [
+    "p506",
+    "Whatever grows the pile (Flow, handfuls) also brings rings."
+   ]
+  ]
+ },
+ "fayuda.m.compresion.req": {
+  "skel": "e=>`\u0001Collect \u0001${e.compE}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p507",
+    "Collect "
+   ],
+   [
+    "p508",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.compresion.que": {
+  "skel": "()=>`\u0001Resetting the pile in exchange for Density.\u0001`",
+  "parts": [
+   [
+    "p509",
+    "Resetting the pile in exchange for Density."
+   ]
+  ]
+ },
+ "fayuda.m.compresion.como": {
+  "skel": "()=>`\u0001At the goal you can compress. You lose Energy, grains, Flow, colors and Cascade. Density is an exponent on the value of every topple: everything you buy afterwards weighs more.\u0001`",
+  "parts": [
+   [
+    "p510",
+    "At the goal you can compress. You lose Energy, grains, Flow, colors and Cascade. Density is an exponent on the value of every topple: everything you buy afterwards weighs more."
+   ]
+  ]
+ },
+ "fayuda.m.compresion.numeros": {
+  "skel": "e=>[`\u0001Each Compression: Density +\u0001${e.densComp}`,`${e.metas}\u0001 goals, from \u0001${e.meta0}\u0001 to \u0001${e.metaN}\u0001 Energy\u0001`]",
+  "parts": [
+   [
+    "p511",
+    "Each Compression: Density +"
+   ],
+   [
+    "p512",
+    " goals, from "
+   ],
+   [
+    "p513",
+    " to "
+   ],
+   [
+    "p514",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.compresion.consejo": {
+  "skel": "()=>`\u0001Goals are fixed: compress as soon as you get there and the next run flies.\u0001`",
+  "parts": [
+   [
+    "p515",
+    "Goals are fixed: compress as soon as you get there and the next run flies."
+   ]
+  ]
+ },
+ "fayuda.m.cascada.req": {
+  "skel": "e=>`\u0001Do \u0001${e.cascComp}\u0001 Compressions\u0001`",
+  "parts": [
+   [
+    "p516",
+    "Do "
+   ],
+   [
+    "p517",
+    " Compressions"
+   ]
+  ]
+ },
+ "fayuda.m.cascada.que": {
+  "skel": "()=>`\u0001A multiplier that rewards big piles.\u0001`",
+  "parts": [
+   [
+    "p518",
+    "A multiplier that rewards big piles."
+   ]
+  ]
+ },
+ "fayuda.m.cascada.como": {
+  "skel": "()=>`\u0001It multiplies by the grains in the pile, more than proportionally. Each level raises its strength c.\u0001`",
+  "parts": [
+   [
+    "p519",
+    "It multiplies by the grains in the pile, more than proportionally. Each level raises its strength c."
+   ]
+  ]
+ },
+ "fayuda.m.cascada.numeros": {
+  "skel": "e=>[`\u0001Strength: c +\u0001${e.cascC}\u0001 per level\u0001`,`\u0001Up to \u0001${e.cascMax}\u0001 levels\u0001`,`\u0001×G^(\u0001${e.cascEG}\u0001·c) / 10^(\u0001${e.cascEP}\u0001·c)\u0001`]",
+  "parts": [
+   [
+    "p520",
+    "Strength: c +"
+   ],
+   [
+    "p521",
+    " per level"
+   ],
+   [
+    "p522",
+    "Up to "
+   ],
+   [
+    "p523",
+    " levels"
+   ],
+   [
+    "p524",
+    "×G^("
+   ],
+   [
+    "p525",
+    "·c) / 10^("
+   ],
+   [
+    "p526",
+    "·c)"
+   ]
+  ]
+ },
+ "fayuda.m.cascada.consejo": {
+  "skel": "()=>`\u0001The bigger the pile, the more it pays: it shines in long runs.\u0001`",
+  "parts": [
+   [
+    "p527",
+    "The bigger the pile, the more it pays: it shines in long runs."
+   ]
+  ]
+ },
+ "fayuda.m.mutaciones.req": {
+  "skel": "e=>`\u0001Do \u0001${e.mutComp}\u0001 Compressions and collect \u0001${e.mutE}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p528",
+    "Do "
+   ],
+   [
+    "p529",
+    " Compressions and collect "
+   ],
+   [
+    "p530",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.mutaciones.que": {
+  "skel": "()=>`\u0001Pricey upgrades that aren't lost when you compress.\u0001`",
+  "parts": [
+   [
+    "p531",
+    "Pricey upgrades that aren't lost when you compress."
+   ]
+  ]
+ },
+ "fayuda.m.mutaciones.como": {
+  "skel": "e=>`\u0001There are four: \u0001${e.mutNombres}\u0001. Each one boosts its system in every run until the next Infinity.\u0001`",
+  "parts": [
+   [
+    "p532",
+    "There are four: "
+   ],
+   [
+    "p533",
+    ". Each one boosts its system in every run until the next Infinity."
+   ]
+  ]
+ },
+ "fayuda.m.mutaciones.numeros": {
+  "skel": "e=>[`\u0001Flow ×\u0001${e.mutCaudal}\u0001 and Colors ×\u0001${e.mutColores}\u0001 per level\u0001`,`\u0001Expansion: rings +\u0001${e.mutExp}\u0001 · Cascade: c +\u0001${e.mutCasc}`,`\u0001Up to \u0001${e.mutMax}\u0001 levels each\u0001`]",
+  "parts": [
+   [
+    "p534",
+    "Flow ×"
+   ],
+   [
+    "p535",
+    " and Colors ×"
+   ],
+   [
+    "p536",
+    " per level"
+   ],
+   [
+    "p537",
+    "Expansion: rings +"
+   ],
+   [
+    "p538",
+    " · Cascade: c +"
+   ],
+   [
+    "p539",
+    "Up to "
+   ],
+   [
+    "p540",
+    " levels each"
+   ]
+  ]
+ },
+ "fayuda.m.mutaciones.consejo": {
+  "skel": "()=>`\u0001Pricey but they stay: get them as soon as you can afford them.\u0001`",
+  "parts": [
+   [
+    "p541",
+    "Pricey but they stay: get them as soon as you can afford them."
+   ]
+  ]
+ },
+ "fayuda.m.auto.req": {
+  "skel": "e=>`\u0001Do \u0001${e.autoPrimero}\u0001 Compressions\u0001`",
+  "parts": [
+   [
+    "p542",
+    "Do "
+   ],
+   [
+    "p543",
+    " Compressions"
+   ]
+  ]
+ },
+ "fayuda.m.auto.que": {
+  "skel": "()=>`\u0001They buy their thing on their own.\u0001`",
+  "parts": [
+   [
+    "p544",
+    "They buy their thing on their own."
+   ]
+  ]
+ },
+ "fayuda.m.auto.como": {
+  "skel": "()=>`\u0001They come with Compressions. Each one turns on and off with its switch and buys every level it can afford. Auto Compression compresses on its own at the goal.\u0001`",
+  "parts": [
+   [
+    "p545",
+    "They come with Compressions. Each one turns on and off with its switch and buys every level it can afford. Auto Compression compresses on its own at the goal."
+   ]
+  ]
+ },
+ "fayuda.m.auto.numeros": {
+  "skel": "e=>[`\u0001They buy every \u0001${e.autoS}\u0001 s\u0001`,`\u0001The first, at \u0001${e.autoPrimero}\u0001 Compressions; Auto Compression, at \u0001${e.autoComp}`]",
+  "parts": [
+   [
+    "p546",
+    "They buy every "
+   ],
+   [
+    "p547",
+    " s"
+   ],
+   [
+    "p548",
+    "The first, at "
+   ],
+   [
+    "p549",
+    " Compressions; Auto Compression, at "
+   ]
+  ]
+ },
+ "fayuda.m.auto.consejo": {
+  "skel": "()=>`\u0001Turn them on and focus on deciding: Cascade and Mutations are still by hand.\u0001`",
+  "parts": [
+   [
+    "p550",
+    "Turn them on and focus on deciding: Cascade and Mutations are still by hand."
+   ]
+  ]
+ },
+ "fayuda.m.infinito.req": {
+  "skel": "e=>`\u0001Collect \u0001${e.compE}\u0001 Energy\u0001`",
+  "parts": [
+   [
+    "p551",
+    "Collect "
+   ],
+   [
+    "p552",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.infinito.que": {
+  "skel": "e=>`\u0001The goal of the Sand: \u0001${e.inf}\u0001 Energy.\u0001`",
+  "parts": [
+   [
+    "p553",
+    "The goal of the Sand: "
+   ],
+   [
+    "p554",
+    " Energy."
+   ]
+  ]
+ },
+ "fayuda.m.infinito.como": {
+  "skel": "()=>`\u0001The bar on the left shows how far you are and where the Compression goals fall. When you get there, the pile crystallizes and something new begins.\u0001`",
+  "parts": [
+   [
+    "p555",
+    "The bar on the left shows how far you are and where the Compression goals fall. When you get there, the pile crystallizes and something new begins."
+   ]
+  ]
+ },
+ "fayuda.m.infinito.numeros": {
+  "skel": "e=>[`\u0001Goal: \u0001${e.inf}\u0001 Energy\u0001`]",
+  "parts": [
+   [
+    "p556",
+    "Goal: "
+   ],
+   [
+    "p557",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.infinito.consejo": {
+  "skel": "()=>`\u0001Every Compression brings you closer: Density pushes harder than Energy.\u0001`",
+  "parts": [
+   [
+    "p558",
+    "Every Compression brings you closer: Density pushes harder than Energy."
+   ]
+  ]
+ },
+ "fayuda.m.offline.req": {
+  "skel": "()=>``",
+  "parts": []
+ },
+ "fayuda.m.offline.que": {
+  "skel": "()=>`\u0001How far the game moves while it is closed.\u0001`",
+  "parts": [
+   [
+    "p559",
+    "How far the game moves while it is closed."
+   ]
+  ]
+ },
+ "fayuda.m.offline.como": {
+  "skel": "()=>`\u0001When you come back, the game simulates your time away at a slower pace: autobuyers and Auto Compression keep running.\u0001`",
+  "parts": [
+   [
+    "p560",
+    "When you come back, the game simulates your time away at a slower pace: autobuyers and Auto Compression keep running."
+   ]
+  ]
+ },
+ "fayuda.m.offline.numeros": {
+  "skel": "e=>[`\u0001Counts up to \u0001${e.offH}\u0001 h\u0001`,`\u0001Worth ×\u0001${e.offX}\u0001: \u0001${e.offH}\u0001 h away is \u0001${e.offMin}\u0001 min of play\u0001`]",
+  "parts": [
+   [
+    "p561",
+    "Counts up to "
+   ],
+   [
+    "p562",
+    " h"
+   ],
+   [
+    "p563",
+    "Worth ×"
+   ],
+   [
+    "p564",
+    ": "
+   ],
+   [
+    "p565",
+    " h away is "
+   ],
+   [
+    "p566",
+    " min of play"
+   ]
+  ]
+ },
+ "fayuda.m.offline.consejo": {
+  "skel": "()=>`\u0001It's a nudge: leave the autobuyers on before you close.\u0001`",
+  "parts": [
+   [
+    "p567",
+    "It's a nudge: leave the autobuyers on before you close."
+   ]
+  ]
+ },
+ "fayuda.m.cristales.req": {
+  "skel": "()=>`\u0001Reach Infinity\u0001`",
+  "parts": [
+   [
+    "p568",
+    "Reach Infinity"
+   ]
+  ]
+ },
+ "fayuda.m.cristales.que": {
+  "skel": "()=>`\u0001What every Infinity gives you. You spend them on the Lattice and the Strata.\u0001`",
+  "parts": [
+   [
+    "p569",
+    "What every Infinity gives you. You spend them on the Lattice and the Strata."
+   ]
+  ]
+ },
+ "fayuda.m.cristales.como": {
+  "skel": "()=>`\u0001At Infinity the Sand starts over from zero and gives you Crystals. Crystallization stays, so every run is faster. Total Crystals never go down.\u0001`",
+  "parts": [
+   [
+    "p570",
+    "At Infinity the Sand starts over from zero and gives you Crystals. Crystallization stays, so every run is faster. Total Crystals never go down."
+   ]
+  ]
+ },
+ "fayuda.m.cristales.numeros": {
+  "skel": "e=>[`\u0001First Infinity: \u0001${e.crisPrimero}\u0001 Crystal\u0001`,`\u0001Then: ⌊10^(mult + \u0001${e.crisBase}\u0001)⌋, with mult from the Lattice\u0001`,`\u0001Cap: \u0001${e.tope}\u0001 total Crystals\u0001`]",
+  "parts": [
+   [
+    "p571",
+    "First Infinity: "
+   ],
+   [
+    "p572",
+    " Crystal"
+   ],
+   [
+    "p573",
+    "Then: ⌊10^(mult + "
+   ],
+   [
+    "p574",
+    ")⌋, with mult from the Lattice"
+   ],
+   [
+    "p575",
+    "Cap: "
+   ],
+   [
+    "p576",
+    " total Crystals"
+   ]
+  ]
+ },
+ "fayuda.m.cristales.consejo": {
+  "skel": "()=>`\u0001Spend them as soon as you can: a Lattice level today speeds up every run after it.\u0001`",
+  "parts": [
+   [
+    "p577",
+    "Spend them as soon as you can: a Lattice level today speeds up every run after it."
+   ]
+  ]
+ },
+ "fayuda.m.red.req": {
+  "skel": "()=>`\u0001Reach Infinity\u0001`",
+  "parts": [
+   [
+    "p578",
+    "Reach Infinity"
+   ]
+  ]
+ },
+ "fayuda.m.red.que": {
+  "skel": "e=>`\u0001A diamond of \u0001${e.nodosRed}\u0001 nodes around \u0001${e.nodoMemoria}\u0001, bought with Crystals.\u0001`",
+  "parts": [
+   [
+    "p579",
+    "A diamond of "
+   ],
+   [
+    "p580",
+    " nodes around "
+   ],
+   [
+    "p581",
+    ", bought with Crystals."
+   ]
+  ]
+ },
+ "fayuda.m.red.como": {
+  "skel": "e=>`\u0001Each node has \u0001${e.nvRed}\u0001 levels, with the colors of the Sand. The first one topples it and wakes its neighbors: that's how nodes farther out open. No node repeats another.\u0001`",
+  "parts": [
+   [
+    "p582",
+    "Each node has "
+   ],
+   [
+    "p583",
+    " levels, with the colors of the Sand. The first one topples it and wakes its neighbors: that's how nodes farther out open. No node repeats another."
+   ]
+  ]
+ },
+ "fayuda.m.red.numeros": {
+  "skel": "e=>[`${e.nvRed}\u0001 levels per node\u0001`,`\u0001Each level costs ×\u0001${e.pasoRed}\u0001 or more than the last\u0001`,`\u0001The farther out the ring, the pricier\u0001`]",
+  "parts": [
+   [
+    "p584",
+    " levels per node"
+   ],
+   [
+    "p585",
+    "Each level costs ×"
+   ],
+   [
+    "p586",
+    " or more than the last"
+   ],
+   [
+    "p587",
+    "The farther out the ring, the pricier"
+   ]
+  ]
+ },
+ "fayuda.m.red.consejo": {
+  "skel": "()=>`\u0001Center nodes are cheap: max them early.\u0001`",
+  "parts": [
+   [
+    "p588",
+    "Center nodes are cheap: max them early."
+   ]
+  ]
+ },
+ "fayuda.m.relicario.req": {
+  "skel": "()=>`\u0001Reach Infinity\u0001`",
+  "parts": [
+   [
+    "p589",
+    "Reach Infinity"
+   ]
+  ]
+ },
+ "fayuda.m.relicario.que": {
+  "skel": "()=>`\u0001Every Infinity leaves you a relic with that run’s pile.\u0001`",
+  "parts": [
+   [
+    "p590",
+    "Every Infinity leaves you a relic with that run’s pile."
+   ]
+  ]
+ },
+ "fayuda.m.relicario.como": {
+  "skel": "e=>`\u0001You choose its type: \u0001${e.tipos}\u0001. It's born \u0001${e.color0}\u0001; three alike fuse into one of the next color. They go to the inventory, but only socketed ones have an effect.\u0001`",
+  "parts": [
+   [
+    "p591",
+    "You choose its type: "
+   ],
+   [
+    "p592",
+    ". It's born "
+   ],
+   [
+    "p593",
+    "; three alike fuse into one of the next color. They go to the inventory, but only socketed ones have an effect."
+   ]
+  ]
+ },
+ "fayuda.m.relicario.numeros": {
+  "skel": "e=>[`\u0001Inventory: \u0001${e.casilleros}\u0001 relics\u0001`,`\u0001Channel: colors ^(1 + \u0001${e.cauce}\u0001 × (n + 1))\u0001`,`\u0001Cascade: c + \u0001${e.cascRel}\u0001 × (n + 1)\u0001`,`\u0001Mutations: ^(1 + \u0001${e.mutRel}\u0001 × (n + 1))\u0001`]",
+  "parts": [
+   [
+    "p594",
+    "Inventory: "
+   ],
+   [
+    "p595",
+    " relics"
+   ],
+   [
+    "p596",
+    "Channel: colors ^(1 + "
+   ],
+   [
+    "p597",
+    " × (n + 1))"
+   ],
+   [
+    "p598",
+    "Cascade: c + "
+   ],
+   [
+    "p599",
+    " × (n + 1)"
+   ],
+   [
+    "p600",
+    "Mutations: ^(1 + "
+   ],
+   [
+    "p601",
+    " × (n + 1))"
+   ]
+  ]
+ },
+ "fayuda.m.relicario.consejo": {
+  "skel": "()=>`\u0001Socket the highest ones and group the rest in threes so they move up a color.\u0001`",
+  "parts": [
+   [
+    "p602",
+    "Socket the highest ones and group the rest in threes so they move up a color."
+   ]
+  ]
+ },
+ "fayuda.m.automat.req": {
+  "skel": "()=>`\u0001Reach Infinity\u0001`",
+  "parts": [
+   [
+    "p603",
+    "Reach Infinity"
+   ]
+  ]
+ },
+ "fayuda.m.automat.que": {
+  "skel": "()=>`\u0001One screen with everything that runs on its own.\u0001`",
+  "parts": [
+   [
+    "p604",
+    "One screen with everything that runs on its own."
+   ]
+  ]
+ },
+ "fayuda.m.automat.como": {
+  "skel": "e=>`\u0001You choose how often and how much each autobuyer buys, when to compress and when to go Infinite. \u0001${e.nodoMemoria}\u0001 keeps them running from the start of every Infinity. No Infinity happens offline.\u0001`",
+  "parts": [
+   [
+    "p605",
+    "You choose how often and how much each autobuyer buys, when to compress and when to go Infinite. "
+   ],
+   [
+    "p606",
+    " keeps them running from the start of every Infinity. No Infinity happens offline."
+   ]
+  ]
+ },
+ "fayuda.m.automat.numeros": {
+  "skel": "e=>[`\u0001Minimum interval: \u0001${e.autoS}\u0001 s\u0001`,`${e.nodoMemoria}\u0001 lv \u0001${e.memCasc}\u0001: Cascade · lv \u0001${e.memMut}\u0001: Mutations · lv \u0001${e.memInf}\u0001: Infinity\u0001`,`\u0001Auto Infinity: can wait for ×\u0001${e.infX}\u0001 Crystals\u0001`]",
+  "parts": [
+   [
+    "p607",
+    "Minimum interval: "
+   ],
+   [
+    "p608",
+    " s"
+   ],
+   [
+    "p609",
+    " lv "
+   ],
+   [
+    "p610",
+    ": Cascade · lv "
+   ],
+   [
+    "p611",
+    ": Mutations · lv "
+   ],
+   [
+    "p612",
+    ": Infinity"
+   ],
+   [
+    "p613",
+    "Auto Infinity: can wait for ×"
+   ],
+   [
+    "p614",
+    " Crystals"
+   ]
+  ]
+ },
+ "fayuda.m.automat.consejo": {
+  "skel": "e=>`\u0001Raise \u0001${e.nodoMemoria}\u0001 early: every Infinity starts with everything running.\u0001`",
+  "parts": [
+   [
+    "p615",
+    "Raise "
+   ],
+   [
+    "p616",
+    " early: every Infinity starts with everything running."
+   ]
+  ]
+ },
+ "fayuda.m.estratos.req": {
+  "skel": "e=>`\u0001Buy \u0001${e.nodoEstratos}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p617",
+    "Buy "
+   ],
+   [
+    "p618",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.estratos.que": {
+  "skel": "e=>`${e.estratosN}\u0001 layers under the pile that press it from below.\u0001`",
+  "parts": [
+   [
+    "p619",
+    " layers under the pile that press it from below."
+   ]
+  ]
+ },
+ "fayuda.m.estratos.como": {
+  "skel": "()=>`\u0001Sand that seeps down fills the first one, and each feeds the one below. The fuller and deeper, the more Pressure, and Pressure makes every topple worth more. They survive Infinity.\u0001`",
+  "parts": [
+   [
+    "p620",
+    "Sand that seeps down fills the first one, and each feeds the one below. The fuller and deeper, the more Pressure, and Pressure makes every topple worth more. They survive Infinity."
+   ]
+  ]
+ },
+ "fayuda.m.estratos.numeros": {
+  "skel": "e=>[`\u0001Pressure: every topple ×10^(P × Density)\u0001`,`\u0001Permeability: speed ×(1 + \u0001${e.sumaGamma}\u0001 × level)\u0001`,`\u0001Pressure: weight ×(1 + \u0001${e.sumaW}\u0001 × level)\u0001`]",
+  "parts": [
+   [
+    "p621",
+    "Pressure: every topple ×10^(P × Density)"
+   ],
+   [
+    "p622",
+    "Permeability: speed ×(1 + "
+   ],
+   [
+    "p623",
+    " × level)"
+   ],
+   [
+    "p624",
+    "Pressure: weight ×(1 + "
+   ],
+   [
+    "p625",
+    " × level)"
+   ]
+  ]
+ },
+ "fayuda.m.estratos.consejo": {
+  "skel": "()=>`\u0001When the Sand slows down, open the next stratum: it arrives full and pushes the ones above.\u0001`",
+  "parts": [
+   [
+    "p626",
+    "When the Sand slows down, open the next stratum: it arrives full and pushes the ones above."
+   ]
+  ]
+ },
+ "fayuda.m.romper.req": {
+  "skel": "e=>`\u0001Buy \u0001${e.nodoRuptura}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p627",
+    "Buy "
+   ],
+   [
+    "p628",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.romper.que": {
+  "skel": "e=>`\u0001Energy no longer stops at \u0001${e.tope}\u0001.\u0001`",
+  "parts": [
+   [
+    "p629",
+    "Energy no longer stops at "
+   ],
+   [
+    "p630",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.romper.como": {
+  "skel": "()=>`\u0001Every extra order of magnitude adds Crystals to the next Infinity. The Sand shows how many you would get and at what rate; the number glows when it pays to go Infinite. Past the cap, upgrades get pricier (∞).\u0001`",
+  "parts": [
+   [
+    "p631",
+    "Every extra order of magnitude adds Crystals to the next Infinity. The Sand shows how many you would get and at what rate; the number glows when it pays to go Infinite. Past the cap, upgrades get pricier (∞)."
+   ]
+  ]
+ },
+ "fayuda.m.romper.numeros": {
+  "skel": "e=>[`\u0001Crystals ×10 every \u0001${e.Q}\u0001 extra orders of Energy\u0001`,`\u0001Past \u0001${e.blando}\u0001 per Infinity, each order counts ×\u0001${e.blandoX}`]",
+  "parts": [
+   [
+    "p632",
+    "Crystals ×10 every "
+   ],
+   [
+    "p633",
+    " extra orders of Energy"
+   ],
+   [
+    "p634",
+    "Past "
+   ],
+   [
+    "p635",
+    " per Infinity, each order counts ×"
+   ]
+  ]
+ },
+ "fayuda.m.romper.consejo": {
+  "skel": "()=>`\u0001Go Infinite when the number glows: that is when Crystals per minute stop rising.\u0001`",
+  "parts": [
+   [
+    "p636",
+    "Go Infinite when the number glows: that is when Crystals per minute stop rising."
+   ]
+  ]
+ },
+ "fayuda.m.defectos.req": {
+  "skel": "e=>`\u0001Buy \u0001${e.nodoDefectos}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p637",
+    "Buy "
+   ],
+   [
+    "p638",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.defectos.que": {
+  "skel": "()=>`\u0001An Infinity with a broken rule.\u0001`",
+  "parts": [
+   [
+    "p639",
+    "An Infinity with a broken rule."
+   ]
+  ]
+ },
+ "fayuda.m.defectos.como": {
+  "skel": "()=>`\u0001Entering takes you out of the run with no Crystals. Reach the goal and it ends like an Infinity, with a reward that stays forever. Quitting has no penalty, and Auto Infinity does not pull you out.\u0001`",
+  "parts": [
+   [
+    "p640",
+    "Entering takes you out of the run with no Crystals. Reach the goal and it ends like an Infinity, with a reward that stays forever. Quitting has no penalty, and Auto Infinity does not pull you out."
+   ]
+  ]
+ },
+ "fayuda.m.defectos.numeros": {
+  "skel": "e=>[`${e.defectosN}\u0001 Defects, one at a time, in order\u0001`,`\u0001Goals: from \u0001${e.defMin}\u0001 to \u0001${e.defMax}\u0001 Energy\u0001`]",
+  "parts": [
+   [
+    "p641",
+    " Defects, one at a time, in order"
+   ],
+   [
+    "p642",
+    "Goals: from "
+   ],
+   [
+    "p643",
+    " to "
+   ],
+   [
+    "p644",
+    " Energy"
+   ]
+  ]
+ },
+ "fayuda.m.defectos.consejo": {
+  "skel": "()=>`\u0001If you can't make it, quit and come back with more Crystals: you lose nothing.\u0001`",
+  "parts": [
+   [
+    "p645",
+    "If you can't make it, quit and come back with more Crystals: you lose nothing."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha.req": {
+  "skel": "e=>`\u0001Open all \u0001${e.estratosN}\u0001 strata, bring the last one to \u0001${e.escMeta}\u0001 and complete the first \u0001${e.defectos11}\u0001 Defects\u0001`",
+  "parts": [
+   [
+    "p646",
+    "Open all "
+   ],
+   [
+    "p647",
+    " strata, bring the last one to "
+   ],
+   [
+    "p648",
+    " and complete the first "
+   ],
+   [
+    "p649",
+    " Defects"
+   ]
+  ]
+ },
+ "fayuda.m.escarcha.que": {
+  "skel": "()=>`\u0001A layer of ice that grows on its own and multiplies your production.\u0001`",
+  "parts": [
+   [
+    "p650",
+    "A layer of ice that grows on its own and multiplies your production."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha.como": {
+  "skel": "()=>`\u0001It grows up to its Breaking point. When it gets there, break it: it gives Shards and starts over; if not, it waits at the cap and loses nothing. Shards buy Growth, Shine and Threshold.\u0001`",
+  "parts": [
+   [
+    "p651",
+    "It grows up to its Breaking point. When it gets there, break it: it gives Shards and starts over; if not, it waits at the cap and loses nothing. Shards buy Growth, Shine and Threshold."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha.numeros": {
+  "skel": "e=>[`\u0001Breaking point: \u0001${e.P0}\u0001, ×\u0001${e.xP}\u0001 per Threshold level\u0001`,`\u0001Break: ⌊P / \u0001${e.div}\u0001⌋ Shards\u0001`,`\u0001Growth ×\u0001${e.xCrec}\u0001 · Shine ×\u0001${e.xBrillo}\u0001 per level\u0001`]",
+  "parts": [
+   [
+    "p652",
+    "Breaking point: "
+   ],
+   [
+    "p653",
+    ", ×"
+   ],
+   [
+    "p654",
+    " per Threshold level"
+   ],
+   [
+    "p655",
+    "Break: ⌊P / "
+   ],
+   [
+    "p656",
+    "⌋ Shards"
+   ],
+   [
+    "p657",
+    "Growth ×"
+   ],
+   [
+    "p658",
+    " · Shine ×"
+   ],
+   [
+    "p659",
+    " per level"
+   ]
+  ]
+ },
+ "fayuda.m.escarcha.consejo": {
+  "skel": "()=>`\u0001Sitting at the cap gives no Shards: break it as soon as it gets there.\u0001`",
+  "parts": [
+   [
+    "p660",
+    "Sitting at the cap gives no Shards: break it as soon as it gets there."
+   ]
+  ]
+ },
+ "fayuda.m.pulido.req": {
+  "skel": "()=>`\u0001Open the Frost\u0001`",
+  "parts": [
+   [
+    "p661",
+    "Open the Frost"
+   ]
+  ]
+ },
+ "fayuda.m.pulido.que": {
+  "skel": "()=>`\u0001Raising a relic one color without fusing, with Shards.\u0001`",
+  "parts": [
+   [
+    "p662",
+    "Raising a relic one color without fusing, with Shards."
+   ]
+  ]
+ },
+ "fayuda.m.pulido.como": {
+  "skel": "()=>`\u0001Tap a relic and polish it. If it is socketed, it stays in place.\u0001`",
+  "parts": [
+   [
+    "p663",
+    "Tap a relic and polish it. If it is socketed, it stays in place."
+   ]
+  ]
+ },
+ "fayuda.m.pulido.numeros": {
+  "skel": "e=>[`\u0001Level n → n + 1: 10^round(\u0001${e.pulC0}\u0001 + \u0001${e.pulPaso}\u0001 × n × polish_x) Shards\u0001`]",
+  "parts": [
+   [
+    "p664",
+    "Level n → n + 1: 10^round("
+   ],
+   [
+    "p665",
+    " + "
+   ],
+   [
+    "p666",
+    " × n × polish_x) Shards"
+   ]
+  ]
+ },
+ "fayuda.m.pulido.consejo": {
+  "skel": "()=>`\u0001Polish the socketed ones; fuse the rest.\u0001`",
+  "parts": [
+   [
+    "p667",
+    "Polish the socketed ones; fuse the rest."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion.req": {
+  "skel": "e=>`\u0001Collect \u0001${e.fundReq}\u0001 Crystals this cycle\u0001`",
+  "parts": [
+   [
+    "p668",
+    "Collect "
+   ],
+   [
+    "p669",
+    " Crystals this cycle"
+   ]
+  ]
+ },
+ "fayuda.m.fundicion.que": {
+  "skel": "()=>`\u0001Smelting the whole Sand and Crystallization in exchange for Embers.\u0001`",
+  "parts": [
+   [
+    "p670",
+    "Smelting the whole Sand and Crystallization in exchange for Embers."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion.como": {
+  "skel": "()=>`\u0001Everything resets except Automation. Embers, Temperature and everything fire stays forever.\u0001`",
+  "parts": [
+   [
+    "p671",
+    "Everything resets except Automation. Embers, Temperature and everything fire stays forever."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion.numeros": {
+  "skel": "e=>[`\u0001Needs \u0001${e.fundReq}\u0001 total Crystals this cycle\u0001`,`\u0001Embers: ⌊M_B × (log₁₀ C / \u0001${e.brD}\u0001)^\u0001${e.brQ}\u0001 × √(1 + Tempering) × V⌋ (the first Smelting, at least \u0001${e.primeraMin}\u0001)\u0001`,`\u0001V = 60 / minutes of the cycle, from ×1 to ×\u0001${e.vMax}\u0001 (×1 before Infinity Fusion)\u0001`,`\u0001With Crystals at the cap: M_B (\u0001${e.mb}\u0001 to start)\u0001`,`\u0001From Smelting \u0001${e.autosBetaF}\u0001, Smelting milestones (in the Engine) with autobuyers: \u0001${e.autosBeta}`]",
+  "parts": [
+   [
+    "p672",
+    "Needs "
+   ],
+   [
+    "p673",
+    " total Crystals this cycle"
+   ],
+   [
+    "p674",
+    "Embers: ⌊M_B × (log₁₀ C / "
+   ],
+   [
+    "p675",
+    ")^"
+   ],
+   [
+    "p676",
+    " × √(1 + Tempering) × V⌋ (the first Smelting, at least "
+   ],
+   [
+    "p677",
+    ")"
+   ],
+   [
+    "p678",
+    "V = 60 / minutes of the cycle, from ×1 to ×"
+   ],
+   [
+    "p679",
+    " (×1 before Infinity Fusion)"
+   ],
+   [
+    "p680",
+    "With Crystals at the cap: M_B ("
+   ],
+   [
+    "p681",
+    " to start)"
+   ],
+   [
+    "p682",
+    "From Smelting "
+   ],
+   [
+    "p683",
+    ", Smelting milestones (in the Engine) with autobuyers: "
+   ]
+  ]
+ },
+ "fayuda.m.fundicion.consejo": {
+  "skel": "()=>`\u0001Early on, smelt as soon as you can: every Ember raises Temperature for good.\u0001`",
+  "parts": [
+   [
+    "p684",
+    "Early on, smelt as soon as you can: every Ember raises Temperature for good."
+   ]
+  ]
+ },
+ "fayuda.m.temperatura.req": {
+  "skel": "()=>``",
+  "parts": []
+ },
+ "fayuda.m.temperatura.que": {
+  "skel": "()=>`\u0001The heat of the pile. The current one boosts everything; the maximum adds to Density.\u0001`",
+  "parts": [
+   [
+    "p685",
+    "The heat of the pile. The current one boosts everything; the maximum adds to Density."
+   ]
+  ]
+ },
+ "fayuda.m.temperatura.como": {
+  "skel": "e=>`\u0001Avalanches heat: the current Temperature rises toward the equilibrium one, which comes from total Embers. The maximum is the highest peak and never goes down. It starts at \u0001${e.t0}\u0001 K.\u0001`",
+  "parts": [
+   [
+    "p686",
+    "Avalanches heat: the current Temperature rises toward the equilibrium one, which comes from total Embers. The maximum is the highest peak and never goes down. It starts at "
+   ],
+   [
+    "p687",
+    " K."
+   ]
+  ]
+ },
+ "fayuda.m.temperatura.numeros": {
+  "skel": "e=>[`\u0001Equilibrium = \u0001${e.t0}\u0001 + \u0001${e.porBrasa}\u0001 × total Embers^\u0001${e.expBrasas}`,`\u0001Heat/s = \u0001${e.calorPila}\u0001 × (log₁₀ of the avalanche size)²\u0001`,`\u0001Production ×10^(\u0001${e.prodExp}\u0001 × (current − \u0001${e.t0}\u0001) / 1000); Furnace ×10^(\u0001${e.hornoKK}\u0001 × (current − \u0001${e.t0}\u0001) / 1000)\u0001`,`\u0001Density +\u0001${e.densK}\u0001 per K of the maximum above \u0001${e.t0}`,`\u0001A giant avalanche of the pile gives \u0001${e.golpe}\u0001 s of heat at once\u0001`]",
+  "parts": [
+   [
+    "p688",
+    "Equilibrium = "
+   ],
+   [
+    "p689",
+    " + "
+   ],
+   [
+    "p690",
+    " × total Embers^"
+   ],
+   [
+    "p691",
+    "Heat/s = "
+   ],
+   [
+    "p692",
+    " × (log₁₀ of the avalanche size)²"
+   ],
+   [
+    "p693",
+    "Production ×10^("
+   ],
+   [
+    "p694",
+    " × (current − "
+   ],
+   [
+    "p695",
+    ") / 1000); Furnace ×10^("
+   ],
+   [
+    "p696",
+    " × (current − "
+   ],
+   [
+    "p697",
+    ") / 1000)"
+   ],
+   [
+    "p698",
+    "Density +"
+   ],
+   [
+    "p699",
+    " per K of the maximum above "
+   ],
+   [
+    "p700",
+    "A giant avalanche of the pile gives "
+   ],
+   [
+    "p701",
+    " s of heat at once"
+   ]
+  ]
+ },
+ "fayuda.m.temperatura.consejo": {
+  "skel": "()=>`\u0001Bigger avalanches heat faster: Cascade and Mutations matter in the fire too.\u0001`",
+  "parts": [
+   [
+    "p702",
+    "Bigger avalanches heat faster: Cascade and Mutations matter in the fire too."
+   ]
+  ]
+ },
+ "fayuda.m.temple.req": {
+  "skel": "e=>`\u0001Unlocks with \u0001${e.nodoFrio}\u0001.\u0001`",
+  "parts": [
+   [
+    "p703",
+    "Unlocks with "
+   ],
+   [
+    "p704",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.temple.que": {
+  "skel": "()=>`\u0001Heat and cool on purpose: every wide cycle gives Quench.\u0001`",
+  "parts": [
+   [
+    "p705",
+    "Heat and cool on purpose: every wide cycle gives Quench."
+   ]
+  ]
+ },
+ "fayuda.m.temple.como": {
+  "skel": "e=>`\u0001With the Engine button (or the small one next to the pile) you pick Heat or Cool. While cooling, the heat flows into the Eternal Frost, which grows faster. A cycle is going above \u0001${e.alto}\u0001 of the equilibrium Temperature and below \u0001${e.bajo}\u0001. From Smelting \u0001${e.termostatoF}\u0001, the Thermostat switches on its own with the thresholds you choose.\u0001`",
+  "parts": [
+   [
+    "p706",
+    "With the Engine button (or the small one next to the pile) you pick Heat or Cool. While cooling, the heat flows into the Eternal Frost, which grows faster. A cycle is going above "
+   ],
+   [
+    "p707",
+    " of the equilibrium Temperature and below "
+   ],
+   [
+    "p708",
+    ". From Smelting "
+   ],
+   [
+    "p709",
+    ", the Thermostat switches on its own with the thresholds you choose."
+   ]
+  ]
+ },
+ "fayuda.m.temple.numeros": {
+  "skel": "e=>[`\u0001Quench when a cycle closes = \u0001${e.templeM}\u0001 × ((peak − low) / 1000)^\u0001${e.templeExp}`,`\u0001Cool: the Temperature falls toward \u0001${e.t0}\u0001 K at \u0001${e.enfK}\u0001/s × (1 + \u0001${e.refSuma}\u0001 × Coolant levels)\u0001`,`\u0001Heat × (1 + \u0001${e.tiroCalor}\u0001 × Draft level)\u0001`,`\u0001While cooling, the Eternal Frost grows × (1 + \u0001${e.escEnf}\u0001 × (current − \u0001${e.t0}\u0001) / 1000)\u0001`,`\u0001Embers × √(1 + Quench); set relics × (1 + \u0001${e.reliq}\u0001 × log₁₀(1 + Quench) + Annealing)\u0001`,`\u0001Quench \u0001${e.umbrales}\u0001: the Loupe (in the Kiln) and the ice sides of the forks\u0001`]",
+  "parts": [
+   [
+    "p710",
+    "Quench when a cycle closes = "
+   ],
+   [
+    "p711",
+    " × ((peak − low) / 1000)^"
+   ],
+   [
+    "p712",
+    "Cool: the Temperature falls toward "
+   ],
+   [
+    "p713",
+    " K at "
+   ],
+   [
+    "p714",
+    "/s × (1 + "
+   ],
+   [
+    "p715",
+    " × Coolant levels)"
+   ],
+   [
+    "p716",
+    "Heat × (1 + "
+   ],
+   [
+    "p717",
+    " × Draft level)"
+   ],
+   [
+    "p718",
+    "While cooling, the Eternal Frost grows × (1 + "
+   ],
+   [
+    "p719",
+    " × (current − "
+   ],
+   [
+    "p720",
+    ") / 1000)"
+   ],
+   [
+    "p721",
+    "Embers × √(1 + Quench); set relics × (1 + "
+   ],
+   [
+    "p722",
+    " × log₁₀(1 + Quench) + Annealing)"
+   ],
+   [
+    "p723",
+    "Quench "
+   ],
+   [
+    "p724",
+    ": the Loupe (in the Kiln) and the ice sides of the forks"
+   ]
+  ]
+ },
+ "fayuda.m.temple.consejo": {
+  "skel": "()=>`\u0001Hot pays more now; cold gives Shards and Quench. Short cycles give little each; wide ones give a lot but take longer.\u0001`",
+  "parts": [
+   [
+    "p725",
+    "Hot pays more now; cold gives Shards and Quench. Short cycles give little each; wide ones give a lot but take longer."
+   ]
+  ]
+ },
+ "fayuda.m.motor.req": {
+  "skel": "()=>`\u0001Do your first Smelting\u0001`",
+  "parts": [
+   [
+    "p726",
+    "Do your first Smelting"
+   ]
+  ]
+ },
+ "fayuda.m.motor.que": {
+  "skel": "()=>`\u0001It splits the heat among sectors; each one multiplies its system.\u0001`",
+  "parts": [
+   [
+    "p727",
+    "It splits the heat among sectors; each one multiplies its system."
+   ]
+  ]
+ },
+ "fayuda.m.motor.como": {
+  "skel": "e=>`\u0001Heat is (T − \u0001${e.t0}\u0001) / 1000. You split it by dragging the ring or with numbers, and keep up to \u0001${e.repartos}\u0001 splits. The first sectors open with Smelting; the rest, with their fire node.\u0001`",
+  "parts": [
+   [
+    "p728",
+    "Heat is (T − "
+   ],
+   [
+    "p729",
+    ") / 1000. You split it by dragging the ring or with numbers, and keep up to "
+   ],
+   [
+    "p730",
+    " splits. The first sectors open with Smelting; the rest, with their fire node."
+   ]
+  ]
+ },
+ "fayuda.m.motor.numeros": {
+  "skel": "e=>[`\u0001Each sector: ×(1 + effect × heat)\u0001`,`\u0001Effect: \u0001${e.efMotor}`]",
+  "parts": [
+   [
+    "p731",
+    "Each sector: ×(1 + effect × heat)"
+   ],
+   [
+    "p732",
+    "Effect: "
+   ]
+  ]
+ },
+ "fayuda.m.motor.consejo": {
+  "skel": "()=>`\u0001There is no perfect split: send the heat to whatever is holding you back.\u0001`",
+  "parts": [
+   [
+    "p733",
+    "There is no perfect split: send the heat to whatever is holding you back."
+   ]
+  ]
+ },
+ "fayuda.m.red_fuego.req": {
+  "skel": "()=>`\u0001Do your first Smelting\u0001`",
+  "parts": [
+   [
+    "p734",
+    "Do your first Smelting"
+   ]
+  ]
+ },
+ "fayuda.m.red_fuego.que": {
+  "skel": "()=>`\u0001The fifth level of every Lattice node: its flame.\u0001`",
+  "parts": [
+   [
+    "p735",
+    "The fifth level of every Lattice node: its flame."
+   ]
+  ]
+ },
+ "fayuda.m.red_fuego.como": {
+  "skel": "e=>`\u0001It is lit with Embers, with the node at level \u0001${e.nvRed}\u0001 this cycle. It stays forever: the node starts every cycle at level \u0001${e.nvRed}\u0001 with its fire.\u0001`",
+  "parts": [
+   [
+    "p736",
+    "It is lit with Embers, with the node at level "
+   ],
+   [
+    "p737",
+    " this cycle. It stays forever: the node starts every cycle at level "
+   ],
+   [
+    "p738",
+    " with its fire."
+   ]
+  ]
+ },
+ "fayuda.m.red_fuego.numeros": {
+  "skel": "e=>[`${e.nodosFuego}\u0001 nodes with fire\u0001`,`\u0001Prices: from \u0001${e.precioMin}\u0001 to \u0001${e.precioMax}\u0001 Embers\u0001`]",
+  "parts": [
+   [
+    "p739",
+    " nodes with fire"
+   ],
+   [
+    "p740",
+    "Prices: from "
+   ],
+   [
+    "p741",
+    " to "
+   ],
+   [
+    "p742",
+    " Embers"
+   ]
+  ]
+ },
+ "fayuda.m.red_fuego.consejo": {
+  "skel": "()=>`\u0001Light the cheap ones first: they change how every cycle plays.\u0001`",
+  "parts": [
+   [
+    "p743",
+    "Light the cheap ones first: they change how every cycle plays."
+   ]
+  ]
+ },
+ "fayuda.m.esquirlas_fuego.req": {
+  "skel": "()=>`\u0001Do your first Smelting\u0001`",
+  "parts": [
+   [
+    "p744",
+    "Do your first Smelting"
+   ]
+  ]
+ },
+ "fayuda.m.esquirlas_fuego.que": {
+  "skel": "e=>`${e.refNombre}\u0001 and \u0001${e.geoNombre}\u0001: two uncapped purchases, on the Frost screen. Ice pays for fire and fire pays for ice.\u0001`",
+  "parts": [
+   [
+    "p745",
+    " and "
+   ],
+   [
+    "p746",
+    ": two uncapped purchases, on the Frost screen. Ice pays for fire and fire pays for ice."
+   ]
+  ]
+ },
+ "fayuda.m.esquirlas_fuego.como": {
+  "skel": "e=>`${e.refNombre}\u0001 is paid with Shards and makes Cool drop faster (shorter Quench cycles); \u0001${e.geoNombre}\u0001 is paid with Embers and multiplies the Shards per second of the Eternal Frost. They are forever.\u0001`",
+  "parts": [
+   [
+    "p747",
+    " is paid with Shards and makes Cool drop faster (shorter Quench cycles); "
+   ],
+   [
+    "p748",
+    " is paid with Embers and multiplies the Shards per second of the Eternal Frost. They are forever."
+   ]
+  ]
+ },
+ "fayuda.m.esquirlas_fuego.numeros": {
+  "skel": "e=>[`${e.refNombre}\u0001: Cool ×(1 + \u0001${e.refSuma}\u0001 × level)\u0001`,`${e.geoNombre}\u0001: ×\u0001${e.geoX}\u0001 per level; each level costs ×\u0001${e.geoCx}`]",
+  "parts": [
+   [
+    "p749",
+    ": Cool ×(1 + "
+   ],
+   [
+    "p750",
+    " × level)"
+   ],
+   [
+    "p751",
+    ": ×"
+   ],
+   [
+    "p752",
+    " per level; each level costs ×"
+   ]
+  ]
+ },
+ "fayuda.m.esquirlas_fuego.consejo": {
+  "skel": "e=>`${e.geoNombre}\u0001 brings Shards and Shards bring \u0001${e.refNombre}\u0001: more cycles, more Quench, more Embers.\u0001`",
+  "parts": [
+   [
+    "p753",
+    " brings Shards and Shards bring "
+   ],
+   [
+    "p754",
+    ": more cycles, more Quench, more Embers."
+   ]
+  ]
+ },
+ "fayuda.m.horno.req": {
+  "skel": "e=>`\u0001Light \u0001${e.hornoNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p755",
+    "Light "
+   ],
+   [
+    "p756",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.horno.que": {
+  "skel": "()=>`\u0001The bottom of the Strata melts the sand that comes down into Glass.\u0001`",
+  "parts": [
+   [
+    "p757",
+    "The bottom of the Strata melts the sand that comes down into Glass."
+   ]
+  ]
+ },
+ "fayuda.m.horno.como": {
+  "skel": "e=>`\u0001It melts with all \u0001${e.estratosN}\u0001 strata open, faster the fuller the last one is. Glass stays forever and pays for its upgrades: \u0001${e.hornoMejoras}\u0001.\u0001`",
+  "parts": [
+   [
+    "p758",
+    "It melts with all "
+   ],
+   [
+    "p759",
+    " strata open, faster the fuller the last one is. Glass stays forever and pays for its upgrades: "
+   ],
+   [
+    "p760",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.horno.numeros": {
+  "skel": "e=>[`\u0001Glass/s = \u0001${e.v0}\u0001 × 10^(\u0001${e.expS8}\u0001 × s₈)\u0001`,`\u0001Kiln Temperature: Glass/s ×\u0001${e.hornoTx}\u0001 per level\u0001`,`\u0001Latent heat: +\u0001${e.calorK}\u0001 K per level\u0001`]",
+  "parts": [
+   [
+    "p761",
+    "Glass/s = "
+   ],
+   [
+    "p762",
+    " × 10^("
+   ],
+   [
+    "p763",
+    " × s₈)"
+   ],
+   [
+    "p764",
+    "Kiln Temperature: Glass/s ×"
+   ],
+   [
+    "p765",
+    " per level"
+   ],
+   [
+    "p766",
+    "Latent heat: +"
+   ],
+   [
+    "p767",
+    " K per level"
+   ]
+  ]
+ },
+ "fayuda.m.horno.consejo": {
+  "skel": "()=>`\u0001Fill the last stratum: Glass comes from there.\u0001`",
+  "parts": [
+   [
+    "p768",
+    "Fill the last stratum: Glass comes from there."
+   ]
+  ]
+ },
+ "fayuda.m.lecho.req": {
+  "skel": "e=>`\u0001Light \u0001${e.lechoNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p769",
+    "Light "
+   ],
+   [
+    "p770",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.lecho.que": {
+  "skel": "e=>`\u0001Compressions go past \u0001${e.nLecho}\u0001.\u0001`",
+  "parts": [
+   [
+    "p771",
+    "Compressions go past "
+   ],
+   [
+    "p772",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.lecho.como": {
+  "skel": "()=>`\u0001Each extra Compression asks for more Energy and adds less Density, but there is no ceiling.\u0001`",
+  "parts": [
+   [
+    "p773",
+    "Each extra Compression asks for more Energy and adds less Density, but there is no ceiling."
+   ]
+  ]
+ },
+ "fayuda.m.lecho.numeros": {
+  "skel": "e=>[`\u0001Compression \u0001${e.nLecho}\u0001 + j: goal ×\u0001${e.lechoUx}\u0001^j (in orders of magnitude)\u0001`,`\u0001Each one: Density +\u0001${e.lechoD}`]",
+  "parts": [
+   [
+    "p774",
+    "Compression "
+   ],
+   [
+    "p775",
+    " + j: goal ×"
+   ],
+   [
+    "p776",
+    "^j (in orders of magnitude)"
+   ],
+   [
+    "p777",
+    "Each one: Density +"
+   ]
+  ]
+ },
+ "fayuda.m.lecho.consejo": {
+  "skel": "()=>`\u0001With Auto Compression on, the Bed adds up on its own.\u0001`",
+  "parts": [
+   [
+    "p778",
+    "With Auto Compression on, the Bed adds up on its own."
+   ]
+  ]
+ },
+ "fayuda.m.desborde.req": {
+  "skel": "e=>`\u0001Light \u0001${e.desbNombre}\u0001 or \u0001${e.metaNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p779",
+    "Light "
+   ],
+   [
+    "p780",
+    " or "
+   ],
+   [
+    "p781",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.desborde.que": {
+  "skel": "e=>`${e.desbNombre}\u0001: Cascade with no max. \u0001${e.metaNombre}\u0001: Mutations with no max.\u0001`",
+  "parts": [
+   [
+    "p782",
+    ": Cascade with no max. "
+   ],
+   [
+    "p783",
+    ": Mutations with no max."
+   ]
+  ]
+ },
+ "fayuda.m.desborde.como": {
+  "skel": "()=>`\u0001Past the cap, each level gives less and costs more and more. Autobuyers and Max buy them too.\u0001`",
+  "parts": [
+   [
+    "p784",
+    "Past the cap, each level gives less and costs more and more. Autobuyers and Max buy them too."
+   ]
+  ]
+ },
+ "fayuda.m.desborde.numeros": {
+  "skel": "e=>[`\u0001Past the cap, each level gives ^\u0001${e.rinde}`,`\u0001Cost: +\u0001${e.pasoExtra}\u0001 × j(j + 1) / 2 orders (j, extra levels)\u0001`]",
+  "parts": [
+   [
+    "p785",
+    "Past the cap, each level gives ^"
+   ],
+   [
+    "p786",
+    "Cost: +"
+   ],
+   [
+    "p787",
+    " × j(j + 1) / 2 orders (j, extra levels)"
+   ]
+  ]
+ },
+ "fayuda.m.desborde.consejo": {
+  "skel": "()=>`\u0001They give less, but they never run out: keep buying them.\u0001`",
+  "parts": [
+   [
+    "p788",
+    "They give less, but they never run out: keep buying them."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha_eterna.req": {
+  "skel": "e=>`\u0001Light \u0001${e.friaNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p789",
+    "Light "
+   ],
+   [
+    "p790",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.escarcha_eterna.que": {
+  "skel": "()=>`\u0001The Frost stops breaking and gives Shards per second.\u0001`",
+  "parts": [
+   [
+    "p791",
+    "The Frost stops breaking and gives Shards per second."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha_eterna.como": {
+  "skel": "e=>`\u0001It keeps growing, slower past Temper, also in the Sand and offline. Its upgrades become \u0001${e.escMejoras}\u0001, and they are forever.\u0001`",
+  "parts": [
+   [
+    "p792",
+    "It keeps growing, slower past Temper, also in the Sand and offline. Its upgrades become "
+   ],
+   [
+    "p793",
+    ", and they are forever."
+   ]
+  ]
+ },
+ "fayuda.m.escarcha_eterna.numeros": {
+  "skel": "e=>[`\u0001Shards/s = \u0001${e.escM}\u0001 × (logX / \u0001${e.escD}\u0001)^\u0001${e.escE}\u0001 × \u0001${e.geoNombre}`,`\u0001Each upgrade: price ×\u0001${e.escPaso}\u0001 per level\u0001`]",
+  "parts": [
+   [
+    "p794",
+    "Shards/s = "
+   ],
+   [
+    "p795",
+    " × (logX / "
+   ],
+   [
+    "p796",
+    ")^"
+   ],
+   [
+    "p797",
+    " × "
+   ],
+   [
+    "p798",
+    "Each upgrade: price ×"
+   ],
+   [
+    "p799",
+    " per level"
+   ]
+  ]
+ },
+ "fayuda.m.escarcha_eterna.consejo": {
+  "skel": "()=>`\u0001No need to break it anymore: let it grow and spend the Shards.\u0001`",
+  "parts": [
+   [
+    "p800",
+    "No need to break it anymore: let it grow and spend the Shards."
+   ]
+  ]
+ },
+ "fayuda.m.relicario_fuego.req": {
+  "skel": "e=>`\u0001Light \u0001${e.relNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p801",
+    "Light "
+   ],
+   [
+    "p802",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.relicario_fuego.que": {
+  "skel": "()=>`\u0001Relics arrive on their own and give more.\u0001`",
+  "parts": [
+   [
+    "p803",
+    "Relics arrive on their own and give more."
+   ]
+  ]
+ },
+ "fayuda.m.relicario_fuego.como": {
+  "skel": "e=>`\u0001Socketed relics give ×\u0001${e.relX}\u0001. Every \u0001${e.cadaS}\u0001 s one relic of each type arrives; they fuse in the inventory and the best of each type is socketed.\u0001`",
+  "parts": [
+   [
+    "p804",
+    "Socketed relics give ×"
+   ],
+   [
+    "p805",
+    ". Every "
+   ],
+   [
+    "p806",
+    " s one relic of each type arrives; they fuse in the inventory and the best of each type is socketed."
+   ]
+  ]
+ },
+ "fayuda.m.relicario_fuego.numeros": {
+  "skel": "e=>[`\u0001effect = level × \u0001${e.relX}`,`${e.tiposN}\u0001 relics every \u0001${e.cadaS}\u0001 s, one of each type\u0001`,`\u0001Inventory: \u0001${e.casillerosFuego}\u0001 relics\u0001`]",
+  "parts": [
+   [
+    "p807",
+    "effect = level × "
+   ],
+   [
+    "p808",
+    " relics every "
+   ],
+   [
+    "p809",
+    " s, one of each type"
+   ],
+   [
+    "p810",
+    "Inventory: "
+   ],
+   [
+    "p811",
+    " relics"
+   ]
+  ]
+ },
+ "fayuda.m.relicario_fuego.consejo": {
+  "skel": "()=>`\u0001Send heat to the Reliquary in the Engine: it multiplies the socketed ones.\u0001`",
+  "parts": [
+   [
+    "p812",
+    "Send heat to the Reliquary in the Engine: it multiplies the socketed ones."
+   ]
+  ]
+ },
+ "fayuda.m.cargas.req": {
+  "skel": "e=>`\u0001Light \u0001${e.fallas}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p813",
+    "Light "
+   ],
+   [
+    "p814",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.cargas.que": {
+  "skel": "e=>`\u0001Each Defect has \u0001${e.cargas}\u0001 tiers: the same rule, stronger each time.\u0001`",
+  "parts": [
+   [
+    "p815",
+    "Each Defect has "
+   ],
+   [
+    "p816",
+    " tiers: the same rule, stronger each time."
+   ]
+  ]
+ },
+ "fayuda.m.cargas.como": {
+  "skel": "e=>`${e.fallas}\u0001 opens the tiers of the first Defects; \u0001${e.fallas2}\u0001, those of the rest. Each tier asks for more Energy, gives Embers once and raises the reward.\u0001`",
+  "parts": [
+   [
+    "p817",
+    " opens the tiers of the first Defects; "
+   ],
+   [
+    "p818",
+    ", those of the rest. Each tier asks for more Energy, gives Embers once and raises the reward."
+   ]
+  ]
+ },
+ "fayuda.m.cargas.numeros": {
+  "skel": "e=>[`\u0001Goal of tier n: goal + k × (n − 1)\u0001`,`\u0001Reward ^(1 + \u0001${e.recCarga}\u0001 × (n − 1))\u0001`,`\u0001Embers from tiers 2 to \u0001${e.cargas}\u0001: \u0001${e.brasasCargas}`,`\u0001Each completed tier: Embers on Smelting ×\u0001${e.mbCarga}`,`\u0001Tier 4: its rule plus its partner’s tier 1 rule; gives one level of an Optics piece\u0001`,`\u0001Tier 5: its rule plus a heat rule; gives a Quench cycle upgrade\u0001`]",
+  "parts": [
+   [
+    "p819",
+    "Goal of tier n: goal + k × (n − 1)"
+   ],
+   [
+    "p820",
+    "Reward ^(1 + "
+   ],
+   [
+    "p821",
+    " × (n − 1))"
+   ],
+   [
+    "p822",
+    "Embers from tiers 2 to "
+   ],
+   [
+    "p823",
+    ": "
+   ],
+   [
+    "p824",
+    "Each completed tier: Embers on Smelting ×"
+   ],
+   [
+    "p825",
+    "Tier 4: its rule plus its partner’s tier 1 rule; gives one level of an Optics piece"
+   ],
+   [
+    "p826",
+    "Tier 5: its rule plus a heat rule; gives a Quench cycle upgrade"
+   ]
+  ]
+ },
+ "fayuda.m.cargas.consejo": {
+  "skel": "()=>`\u0001Do the low tiers of every Defect before the last tier of one.\u0001`",
+  "parts": [
+   [
+    "p827",
+    "Do the low tiers of every Defect before the last tier of one."
+   ]
+  ]
+ },
+ "fayuda.m.fusion.req": {
+  "skel": "e=>`\u0001Light \u0001${e.fusionNombre}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p828",
+    "Light "
+   ],
+   [
+    "p829",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.fusion.que": {
+  "skel": "e=>`\u0001Crystals go past \u0001${e.tope}\u0001 and Embers grow with them.\u0001`",
+  "parts": [
+   [
+    "p830",
+    "Crystals go past "
+   ],
+   [
+    "p831",
+    " and Embers grow with them."
+   ]
+  ]
+ },
+ "fayuda.m.fusion.como": {
+  "skel": "e=>`\u0001Past the cap, Crystals grow slower. Each Smelting gives more Embers the further you went. \u0001${e.fusion2Nombre}\u0001, farther out in the Lattice, makes them scale better.\u0001`",
+  "parts": [
+   [
+    "p832",
+    "Past the cap, Crystals grow slower. Each Smelting gives more Embers the further you went. "
+   ],
+   [
+    "p833",
+    ", farther out in the Lattice, makes them scale better."
+   ]
+  ]
+ },
+ "fayuda.m.fusion.numeros": {
+  "skel": "e=>[`\u0001Crystals past the cap: \u0001${e.topeL}\u0001 + (lc − \u0001${e.topeL}\u0001)^\u0001${e.softExp}`,`\u0001Embers: ⌊M_B × (log₁₀ C / \u0001${e.brD}\u0001)^\u0001${e.brQ}\u0001 × √(1 + Tempering) × V⌋ (the first Smelting, at least \u0001${e.primeraMin}\u0001)\u0001`,`\u0001V = 60 / minutes of the cycle, from ×1 to ×\u0001${e.vMax}\u0001 (×1 before Infinity Fusion)\u0001`,`${e.fusion2Nombre}\u0001: exponent ×\u0001${e.fusionX}`]",
+  "parts": [
+   [
+    "p834",
+    "Crystals past the cap: "
+   ],
+   [
+    "p835",
+    " + (lc − "
+   ],
+   [
+    "p836",
+    ")^"
+   ],
+   [
+    "p837",
+    "Embers: ⌊M_B × (log₁₀ C / "
+   ],
+   [
+    "p838",
+    ")^"
+   ],
+   [
+    "p839",
+    " × √(1 + Tempering) × V⌋ (the first Smelting, at least "
+   ],
+   [
+    "p840",
+    ")"
+   ],
+   [
+    "p841",
+    "V = 60 / minutes of the cycle, from ×1 to ×"
+   ],
+   [
+    "p842",
+    " (×1 before Infinity Fusion)"
+   ],
+   [
+    "p843",
+    ": exponent ×"
+   ]
+  ]
+ },
+ "fayuda.m.fusion.consejo": {
+  "skel": "()=>`\u0001Smelting right away no longer pays: wait until Smelting multiplies your Embers.\u0001`",
+  "parts": [
+   [
+    "p844",
+    "Smelting right away no longer pays: wait until Smelting multiplies your Embers."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion_auto.req": {
+  "skel": "e=>`\u0001Light \u0001${e.memEterna}\u0001 in the Lattice\u0001`",
+  "parts": [
+   [
+    "p845",
+    "Light "
+   ],
+   [
+    "p846",
+    " in the Lattice"
+   ]
+  ]
+ },
+ "fayuda.m.fundicion_auto.que": {
+  "skel": "()=>`\u0001Smelting happens on its own.\u0001`",
+  "parts": [
+   [
+    "p847",
+    "Smelting happens on its own."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion_auto.como": {
+  "skel": "e=>`\u0001It lives in Automation and starts off. It smelts as soon as you get there or, with \u0001${e.fusionNombre}\u0001, when it would multiply your total Embers. \u0001${e.memEterna}\u0001 also starts every cycle with \u0001${e.nodoMemoria}\u0001 maxed.\u0001`",
+  "parts": [
+   [
+    "p848",
+    "It lives in Automation and starts off. It smelts as soon as you get there or, with "
+   ],
+   [
+    "p849",
+    ", when it would multiply your total Embers. "
+   ],
+   [
+    "p850",
+    " also starts every cycle with "
+   ],
+   [
+    "p851",
+    " maxed."
+   ]
+  ]
+ },
+ "fayuda.m.fundicion_auto.numeros": {
+  "skel": "e=>[`\u0001Autobuyers: ×\u0001${e.autoX}\u0001 more often\u0001`,`\u0001Modes: as soon as you get there · multiply my Embers ×N\u0001`]",
+  "parts": [
+   [
+    "p852",
+    "Autobuyers: ×"
+   ],
+   [
+    "p853",
+    " more often"
+   ],
+   [
+    "p854",
+    "Modes: as soon as you get there · multiply my Embers ×N"
+   ]
+  ]
+ },
+ "fayuda.m.fundicion_auto.consejo": {
+  "skel": "()=>`\u0001Turn it on when the cycle no longer asks you for decisions.\u0001`",
+  "parts": [
+   [
+    "p855",
+    "Turn it on when the cycle no longer asks you for decisions."
+   ]
+  ]
+ },
+ "fayuda.m.cristales_s.req": {
+  "skel": "e=>`\u0001Reach \u0001${e.cpsT}\u0001 K\u0001`",
+  "parts": [
+   [
+    "p856",
+    "Reach "
+   ],
+   [
+    "p857",
+    " K"
+   ]
+  ]
+ },
+ "fayuda.m.cristales_s.que": {
+  "skel": "()=>`\u0001Crystals grow on their own.\u0001`",
+  "parts": [
+   [
+    "p858",
+    "Crystals grow on their own."
+   ]
+  ]
+ },
+ "fayuda.m.cristales_s.como": {
+  "skel": "e=>`\u0001From \u0001${e.cpsT}\u0001 K, outside Defects and with the game open, every second adds what your last Infinity gave.\u0001`",
+  "parts": [
+   [
+    "p859",
+    "From "
+   ],
+   [
+    "p860",
+    " K, outside Defects and with the game open, every second adds what your last Infinity gave."
+   ]
+  ]
+ },
+ "fayuda.m.cristales_s.numeros": {
+  "skel": "e=>[`\u0001From \u0001${e.cpsT}\u0001 K\u0001`,`\u0001Per second: ×\u0001${e.cpsX}\u0001 the Crystals of your last Infinity\u0001`]",
+  "parts": [
+   [
+    "p861",
+    "From "
+   ],
+   [
+    "p862",
+    " K"
+   ],
+   [
+    "p863",
+    "Per second: ×"
+   ],
+   [
+    "p864",
+    " the Crystals of your last Infinity"
+   ]
+  ]
+ },
+ "fayuda.m.cristales_s.consejo": {
+  "skel": "()=>`\u0001A big Infinity before you wait makes Crystals/s grow more.\u0001`",
+  "parts": [
+   [
+    "p865",
+    "A big Infinity before you wait makes Crystals/s grow more."
+   ]
+  ]
+ },
+ "fayuda.m.flujo.req": {
+  "skel": "()=>`\u0001Opens with the first Smelting.\u0001`",
+  "parts": [
+   [
+    "p866",
+    "Opens with the first Smelting."
+   ]
+  ]
+ },
+ "fayuda.m.flujo.que": {
+  "skel": "()=>`\u0001The map of fire currencies, with their current numbers.\u0001`",
+  "parts": [
+   [
+    "p867",
+    "The map of fire currencies, with their current numbers."
+   ]
+  ]
+ },
+ "fayuda.m.flujo.como": {
+  "skel": "e=>`\u0001In the Engine, each currency (heat, Embers, Glass, Shards, Quench, Crystals) is a pipe: what comes in on top, what goes out below, per second or per time. “What’s holding you back” watches your save and tells you, at most \u0001${e.frenosMax}\u0001 at a time, what to do now. On each screen, the “Fed by / Powers” bar sums up the same.\u0001`",
+  "parts": [
+   [
+    "p868",
+    "In the Engine, each currency (heat, Embers, Glass, Shards, Quench, Crystals) is a pipe: what comes in on top, what goes out below, per second or per time. “What’s holding you back” watches your save and tells you, at most "
+   ],
+   [
+    "p869",
+    " at a time, what to do now. On each screen, the “Fed by / Powers” bar sums up the same."
+   ]
+  ]
+ },
+ "fayuda.m.flujo.numeros": {
+  "skel": "e=>[`\u0001Pile heat: Heat/s × Draft × (T_eq − T) / (T_eq − \u0001${e.t0}\u0001) K/s\u0001`,`\u0001Close to equilibrium the pile only holds the Temperature: “at equilibrium”\u0001`,`\u0001Cooling: \u0001${e.enfK}\u0001 × Coolant × (T − \u0001${e.t0}\u0001) K/s go into the Eternal Frost\u0001`]",
+  "parts": [
+   [
+    "p870",
+    "Pile heat: Heat/s × Draft × (T_eq − T) / (T_eq − "
+   ],
+   [
+    "p871",
+    ") K/s"
+   ],
+   [
+    "p872",
+    "Close to equilibrium the pile only holds the Temperature: “at equilibrium”"
+   ],
+   [
+    "p873",
+    "Cooling: "
+   ],
+   [
+    "p874",
+    " × Coolant × (T − "
+   ],
+   [
+    "p875",
+    ") K/s go into the Eternal Frost"
+   ]
+  ]
+ },
+ "fayuda.m.flujo.consejo": {
+  "skel": "()=>`\u0001A dark pipe is something you are not using: check what holds you back.\u0001`",
+  "parts": [
+   [
+    "p876",
+    "A dark pipe is something you are not using: check what holds you back."
+   ]
+  ]
+ },
+ "fayuda.m.hitos.req": {
+  "skel": "()=>`\u0001Opens with the first Smelting.\u0001`",
+  "parts": [
+   [
+    "p877",
+    "Opens with the first Smelting."
+   ]
+  ]
+ },
+ "fayuda.m.hitos.que": {
+  "skel": "()=>`\u0001Permanent rewards that come with your number of Smeltings.\u0001`",
+  "parts": [
+   [
+    "p878",
+    "Permanent rewards that come with your number of Smeltings."
+   ]
+  ]
+ },
+ "fayuda.m.hitos.como": {
+  "skel": "()=>`\u0001The ladder is in the Engine, on the Milestones tab. Each step says at which Smelting it comes and the next one has its bar. Almost all are automations: what you did by hand starts doing itself.\u0001`",
+  "parts": [
+   [
+    "p879",
+    "The ladder is in the Engine, on the Milestones tab. Each step says at which Smelting it comes and the next one has its bar. Almost all are automations: what you did by hand starts doing itself."
+   ]
+  ]
+ },
+ "fayuda.m.hitos.numeros": {
+  "skel": "e=>[`\u0001Smeltings for each milestone: \u0001${e.hitosN}`,`${e.hitoFalta}\u0001 to go for the next one\u0001`]",
+  "parts": [
+   [
+    "p880",
+    "Smeltings for each milestone: "
+   ],
+   [
+    "p881",
+    " to go for the next one"
+   ]
+  ]
+ },
+ "fayuda.m.hitos.consejo": {
+  "skel": "()=>`\u0001Early on, smelt often: short runs bring the first milestones closer.\u0001`",
+  "parts": [
+   [
+    "p882",
+    "Early on, smelt often: short runs bring the first milestones closer."
+   ]
+  ]
+ },
+ "fayuda.m.bifurcaciones.req": {
+  "skel": "e=>`\u0001Light the fire of \u0001${e.bifNodos}\u0001.\u0001`",
+  "parts": [
+   [
+    "p883",
+    "Light the fire of "
+   ],
+   [
+    "p884",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.bifurcaciones.que": {
+  "skel": "()=>`\u0001Five fire nodes have two sides: the fire one and an ice one.\u0001`",
+  "parts": [
+   [
+    "p885",
+    "Five fire nodes have two sides: the fire one and an ice one."
+   ]
+  ]
+ },
+ "fayuda.m.bifurcaciones.como": {
+  "skel": "e=>`\u0001Once lit, the node has its fire side. Each one’s ice side opens with Quench. On the node card, the fifth square splits into flame and crystal. Switching sides is free for the first \u0001${e.cambioS}\u0001 s of the run; after that it costs Embers.\u0001`",
+  "parts": [
+   [
+    "p886",
+    "Once lit, the node has its fire side. Each one’s ice side opens with Quench. On the node card, the fifth square splits into flame and crystal. Switching sides is free for the first "
+   ],
+   [
+    "p887",
+    " s of the run; after that it costs Embers."
+   ]
+  ]
+ },
+ "fayuda.m.bifurcaciones.numeros": {
+  "skel": "e=>[`\u0001Nodes: \u0001${e.bifNodos}`,`\u0001Quench for the ice side, in that order: \u0001${e.bifUmbrales}`,`\u0001Switching mid-run: \u0001${e.cambioFrac}\u0001 × total Embers\u0001`,`\u0001Frozen Density: +\u0001${e.densHel}\u0001 × Frost thickness\u0001`]",
+  "parts": [
+   [
+    "p888",
+    "Nodes: "
+   ],
+   [
+    "p889",
+    "Quench for the ice side, in that order: "
+   ],
+   [
+    "p890",
+    "Switching mid-run: "
+   ],
+   [
+    "p891",
+    " × total Embers"
+   ],
+   [
+    "p892",
+    "Frozen Density: +"
+   ],
+   [
+    "p893",
+    " × Frost thickness"
+   ]
+  ]
+ },
+ "fayuda.m.bifurcaciones.consejo": {
+  "skel": "()=>`\u0001Fire pays off while heating and ice while cooling. From their milestone on, they switch by themselves with the mode.\u0001`",
+  "parts": [
+   [
+    "p894",
+    "Fire pays off while heating and ice while cooling. From their milestone on, they switch by themselves with the mode."
+   ]
+  ]
+ },
+ "fayuda.m.optica.req": {
+  "skel": "e=>`\u0001Opens with \u0001${e.hornoNombre}\u0001.\u0001`",
+  "parts": [
+   [
+    "p895",
+    "Opens with "
+   ],
+   [
+    "p896",
+    "."
+   ]
+  ]
+ },
+ "fayuda.m.optica.que": {
+  "skel": "()=>`\u0001Glass pieces with levels: Glass’s second sink, and each one touches another system.\u0001`",
+  "parts": [
+   [
+    "p897",
+    "Glass pieces with levels: Glass’s second sink, and each one touches another system."
+   ]
+  ]
+ },
+ "fayuda.m.optica.como": {
+  "skel": "e=>`\u0001Bought with Glass on the Kiln card. The Loupe opens with Quench \u0001${e.lupaT}\u0001; the Mirror with Infinity Fusion (it also takes Embers); the Lens with the Eternal Frost (it also takes Shards). Each tier 4 of the Defects raises one piece a level.\u0001`",
+  "parts": [
+   [
+    "p898",
+    "Bought with Glass on the Kiln card. The Loupe opens with Quench "
+   ],
+   [
+    "p899",
+    "; the Mirror with Infinity Fusion (it also takes Embers); the Lens with the Eternal Frost (it also takes Shards). Each tier 4 of the Defects raises one piece a level."
+   ]
+  ]
+ },
+ "fayuda.m.optica.numeros": {
+  "skel": "e=>[`\u0001Loupe: the chosen sector ×(1 + \u0001${e.lupaX}\u0001 × √level); the others ×\u0001${e.lupaOtros}`,`\u0001Prism: colors ×(1 + \u0001${e.prismaX}\u0001 × level × (1 + (current T − \u0001${e.t0}\u0001) / 1000))\u0001`,`\u0001Mirror: copies a node’s fire at strength \u0001${e.espejoBase}\u0001 + \u0001${e.espejoPaso}\u0001 × level\u0001`,`\u0001Ice Lens: while cooling, production uses current T + (1 − \u0001${e.lenteQ}\u0001^level) × the drop from the peak\u0001`]",
+  "parts": [
+   [
+    "p900",
+    "Loupe: the chosen sector ×(1 + "
+   ],
+   [
+    "p901",
+    " × √level); the others ×"
+   ],
+   [
+    "p902",
+    "Prism: colors ×(1 + "
+   ],
+   [
+    "p903",
+    " × level × (1 + (current T − "
+   ],
+   [
+    "p904",
+    ") / 1000))"
+   ],
+   [
+    "p905",
+    "Mirror: copies a node’s fire at strength "
+   ],
+   [
+    "p906",
+    " + "
+   ],
+   [
+    "p907",
+    " × level"
+   ],
+   [
+    "p908",
+    "Ice Lens: while cooling, production uses current T + (1 − "
+   ],
+   [
+    "p909",
+    "^level) × the drop from the peak"
+   ]
+  ]
+ },
+ "fayuda.m.optica.consejo": {
+  "skel": "()=>`\u0001Put the Loupe where your bottleneck is; the Prism pays more with a hot Engine.\u0001`",
+  "parts": [
+   [
+    "p910",
+    "Put the Loupe where your bottleneck is; the Prism pays more with a hot Engine."
+   ]
+  ]
+ },
+ "fayuda.m.ignicion.req": {
+  "skel": "e=>`\u0001Reach \u0001${e.ign}\u0001 K\u0001`",
+  "parts": [
+   [
+    "p911",
+    "Reach "
+   ],
+   [
+    "p912",
+    " K"
+   ]
+  ]
+ },
+ "fayuda.m.ignicion.que": {
+  "skel": "()=>`\u0001The end of Layer 2.\u0001`",
+  "parts": [
+   [
+    "p913",
+    "The end of Layer 2."
+   ]
+  ]
+ },
+ "fayuda.m.ignicion.como": {
+  "skel": "e=>`\u0001At \u0001${e.ign}\u0001 K, the pile burns into plasma. It happens once per save.\u0001`",
+  "parts": [
+   [
+    "p914",
+    "At "
+   ],
+   [
+    "p915",
+    " K, the pile burns into plasma. It happens once per save."
+   ]
+  ]
+ },
+ "fayuda.m.ignicion.numeros": {
+  "skel": "e=>[`\u0001Ignition: \u0001${e.ign}\u0001 K\u0001`,`${e.falta}\u0001 K to go\u0001`]",
+  "parts": [
+   [
+    "p916",
+    "Ignition: "
+   ],
+   [
+    "p917",
+    " K"
+   ],
+   [
+    "p918",
+    " K to go"
+   ]
+  ]
+ },
+ "fayuda.m.ignicion.consejo": {
+  "skel": "()=>`\u0001Anything that raises Temperature brings it closer: Embers, Thermal Compression, Latent heat, heating cycles.\u0001`",
+  "parts": [
+   [
+    "p919",
+    "Anything that raises Temperature brings it closer: Embers, Thermal Compression, Latent heat, heating cycles."
+   ]
+  ]
+ },
+ "fguia.ahora": {
+  "skel": "e=>`\u0001Now: \u0001${e}`",
+  "parts": [
+   [
+    "p920",
+    "Now: "
+   ]
+  ]
+ },
+ "fguia.proximo": {
+  "skel": "(e,t)=>`\u0001Next level: \u0001${e}${t?` · Energy/s ×${t}`:``}`",
+  "parts": [
+   [
+    "p921",
+    "Next level: "
+   ]
+  ]
+ },
+ "fguia.conCompresion": {
+  "skel": "e=>`\u0001After the next Compression: ^\u0001${e}`",
+  "parts": [
+   [
+    "p922",
+    "After the next Compression: ^"
+   ]
+  ]
+ },
+ "fguia.proximoAnillo": {
+  "skel": "(e,t)=>`\u0001Next ring at \u0001${e}\u0001 grains: ×\u0001${t}\u0001 more\u0001`",
+  "parts": [
+   [
+    "p923",
+    "Next ring at "
+   ],
+   [
+    "p924",
+    " grains: ×"
+   ],
+   [
+    "p925",
+    " more"
+   ]
+  ]
+ },
+ "fguia.queColor": {
+  "skel": "(e,t,n)=>`\u0001Makes every topple on \u0001${e}\u0001 worth more. Every \u0001${t}\u0001 levels, an extra ×\u0001${n}\u0001.\u0001`",
+  "parts": [
+   [
+    "p926",
+    "Makes every topple on "
+   ],
+   [
+    "p927",
+    " worth more. Every "
+   ],
+   [
+    "p928",
+    " levels, an extra ×"
+   ],
+   [
+    "p929",
+    "."
+   ]
+  ]
+ },
+ "fguia.aporta": {
+  "skel": "(e,t)=>`\u0001Adds \u0001${e}\u0001: \u0001${t}\u0001% of Energy/s, in orders of magnitude.\u0001`",
+  "parts": [
+   [
+    "p930",
+    "Adds "
+   ],
+   [
+    "p931",
+    ": "
+   ],
+   [
+    "p932",
+    "% of Energy/s, in orders of magnitude."
+   ]
+  ]
+ },
+ "fguia.c1.cauce": {
+  "skel": "e=>`\u0001colors ^(1 + \u0001${e}\u0001 × (n + 1))\u0001`",
+  "parts": [
+   [
+    "p933",
+    "colors ^(1 + "
+   ],
+   [
+    "p934",
+    " × (n + 1))"
+   ]
+  ]
+ },
+ "fguia.c1.presion": {
+  "skel": "(e,t)=>`\u0001P = Σ \u0001${e}\u0001 × k^e × Pressure × (1 + \u0001${t}\u0001 × Pressure level) × full × s_k\u0001`",
+  "parts": [
+   [
+    "p935",
+    "P = Σ "
+   ],
+   [
+    "p936",
+    " × k^e × Pressure × (1 + "
+   ],
+   [
+    "p937",
+    " × Pressure level) × full × s_k"
+   ]
+  ]
+ },
+ "fguia.c1.gamma": {
+  "skel": "(e,t,n)=>`\u0001γ = \u0001${e}\u0001 × Strata × Momentum × (1 + \u0001${t}\u0001 × Permeability) × f₁ × (1 + \u0001${n}\u0001 × s₂)\u0001`",
+  "parts": [
+   [
+    "p938",
+    "γ = "
+   ],
+   [
+    "p939",
+    " × Strata × Momentum × (1 + "
+   ],
+   [
+    "p940",
+    " × Permeability) × f₁ × (1 + "
+   ],
+   [
+    "p941",
+    " × s₂)"
+   ]
+  ]
+ },
+ "fguia.c1.anillo": {
+  "skel": "(e,t)=>`\u0001ring \u0001${e}\u0001: \u0001${t}`",
+  "parts": [
+   [
+    "p942",
+    "ring "
+   ],
+   [
+    "p943",
+    ": "
+   ]
+  ]
+ },
+ "fguia.c1.completos": {
+  "skel": "(e,t)=>`${e}\u0001 of \u0001${t}`",
+  "parts": [
+   [
+    "p944",
+    " of "
+   ]
+  ]
+ },
+ "fguia.c1.engarces": {
+  "skel": "e=>`${e}\u0001 \u0001${e===1?`socket`:`sockets`}`",
+  "parts": [
+   [
+    "p945",
+    " "
+   ]
+  ]
+ },
+ "fguia.c1.porMinuto": {
+  "skel": "e=>`\u0001×\u0001${e}\u0001 per minute\u0001`",
+  "parts": [
+   [
+    "p946",
+    "×"
+   ],
+   [
+    "p947",
+    " per minute"
+   ]
+  ]
+ },
+ "fguia.c1.proximo": {
+  "skel": "(e,t)=>`\u0001Stratum \u0001${e}\u0001 · costs \u0001${t}`",
+  "parts": [
+   [
+    "p948",
+    "Stratum "
+   ],
+   [
+    "p949",
+    " · costs "
+   ]
+  ]
+ },
+ "fguia.c1.intervalo": {
+  "skel": "e=>`\u0001every \u0001${e}\u0001 s or more\u0001`",
+  "parts": [
+   [
+    "p950",
+    "every "
+   ],
+   [
+    "p951",
+    " s or more"
+   ]
+  ]
+ },
+ "fguia.c1.gEsc": {
+  "skel": "(e,t)=>`\u0001g = \u0001${e}\u0001 × (1 + \u0001${t}\u0001 × Pressure) × Growth × Seed × Echo II × Fatigue\u0001`",
+  "parts": [
+   [
+    "p952",
+    "g = "
+   ],
+   [
+    "p953",
+    " × (1 + "
+   ],
+   [
+    "p954",
+    " × Pressure) × Growth × Seed × Echo II × Fatigue"
+   ]
+  ]
+ },
+ "fguia.c1.frenoEsc": {
+  "skel": "e=>`\u0001P = \u0001${e}\u0001 × Threshold × Cold × Inclusion · logX stops at P\u0001`",
+  "parts": [
+   [
+    "p955",
+    "P = "
+   ],
+   [
+    "p956",
+    " × Threshold × Cold × Inclusion · logX stops at P"
+   ]
+  ]
+ },
+ "fguia.c1.romperEsc": {
+  "skel": "(e,t)=>`\u0001at P: gives ⌊P / \u0001${e}\u0001⌋ × Thaw, logX goes back to \u0001${t}`",
+  "parts": [
+   [
+    "p957",
+    "at P: gives ⌊P / "
+   ],
+   [
+    "p958",
+    "⌋ × Thaw, logX goes back to "
+   ]
+  ]
+ },
+ "fguia.granosUnidad": {
+  "skel": "e=>`${e}\u0001 grains\u0001`",
+  "parts": [
+   [
+    "p959",
+    " grains"
+   ]
+  ]
+ },
+ "fguia.derrumbesUnidad": {
+  "skel": "e=>`\u0001≈ \u0001${e}\u0001 topples\u0001`",
+  "parts": [
+   [
+    "p960",
+    "≈ "
+   ],
+   [
+    "p961",
+    " topples"
+   ]
+  ]
+ },
+ "fguia.autoEn": {
+  "skel": "e=>`\u0001Compression \u0001${e}`",
+  "parts": [
+   [
+    "p962",
+    "Compression "
+   ]
+  ]
+ },
+ "fguia.derrumbesTitulo": {
+  "skel": "e=>`\u0001Why does each grain cause about \u0001${e}\u0001 × G topples?\u0001`",
+  "parts": [
+   [
+    "p963",
+    "Why does each grain cause about "
+   ],
+   [
+    "p964",
+    " × G topples?"
+   ]
+  ]
+ },
+ "fguia.mini.derrumbes": {
+  "skel": "e=>`${km(e)}\u0001 \u0001${Am(e,`topple`,`topples`)}\u0001 in this avalanche\u0001`",
+  "parts": [
+   [
+    "p965",
+    " "
+   ],
+   [
+    "p966",
+    " in this avalanche"
+   ]
+  ]
+ },
+ "fguia.mini.caidos": {
+  "skel": "e=>`${km(e)}\u0001 \u0001${Am(e,`grain`,`grains`)}\u0001 fell off the edge\u0001`",
+  "parts": [
+   [
+    "p967",
+    " "
+   ],
+   [
+    "p968",
+    " fell off the edge"
+   ]
+  ]
+ },
+ "fdebug.pilaA": {
+  "skel": "e=>`\u0001Pile to \u0001${km(e)}`",
+  "parts": [
+   [
+    "p969",
+    "Pile to "
+   ]
+  ]
+ },
+ "fdebug.grabando": {
+  "skel": "(e,t,n)=>`\u0001Recording \u0001${e}\u0001/\u0001${t}\u0001: \u0001${n}`",
+  "parts": [
+   [
+    "p970",
+    "Recording "
+   ],
+   [
+    "p971",
+    "/"
+   ],
+   [
+    "p972",
+    ": "
+   ]
+  ]
+ },
+ "fdebug.grabado": {
+  "skel": "e=>`\u0001Done: \u0001${e}\u0001 clips in marketing/clips/\u0001`",
+  "parts": [
+   [
+    "p973",
+    "Done: "
+   ],
+   [
+    "p974",
+    " clips in marketing/clips/"
+   ]
+  ]
+ },
+ "fdebug.falloClip": {
+  "skel": "e=>`\u0001Failed: \u0001${e}`",
+  "parts": [
+   [
+    "p975",
+    "Failed: "
+   ]
+  ]
+ },
+ "fclips.infinito.compresion": {
+  "skel": "e=>`\u0001Compression \u0001${e}`",
+  "parts": [
+   [
+    "p976",
+    "Compression "
+   ]
+  ]
+ },
+ "fpase.respaldoDesc": {
+  "skel": "e=>`\u0001The one you had before loading another (\u0001${e}\u0001).\u0001`",
+  "parts": [
+   [
+    "p977",
+    "The one you had before loading another ("
+   ],
+   [
+    "p978",
+    ")."
+   ]
+  ]
+ },
+ "fbeta.mailA": {
+  "skel": "e=>`\u0001Your email is used only to send you the code (\u0001${e}\u0001).\u0001`",
+  "parts": [
+   [
+    "p979",
+    "Your email is used only to send you the code ("
+   ],
+   [
+    "p980",
+    ")."
+   ]
+  ]
+ },
+ "fbeta.volverDesc": {
+  "skel": "e=>`\u0001The one you had when you entered the beta (\u0001${e}\u0001).\u0001`",
+  "parts": [
+   [
+    "p981",
+    "The one you had when you entered the beta ("
+   ],
+   [
+    "p982",
+    ")."
+   ]
+  ]
+ },
+ "ffuego.kelvin": {
+  "skel": "e=>`${Math.floor(e).toLocaleString(`en-US`)}\u0001 K\u0001`",
+  "parts": [
+   [
+    "p983",
+    " K"
+   ]
+  ]
+ },
+ "ffuego.actualMax": {
+  "skel": "(e,t)=>`${e}\u0001 (max \u0001${t}\u0001)\u0001`",
+  "parts": [
+   [
+    "p984",
+    " (max "
+   ],
+   [
+    "p985",
+    ")"
+   ]
+  ]
+ },
+ "ffuego.conexiones.ir": {
+  "skel": "e=>`\u0001Go to \u0001${e}`",
+  "parts": [
+   [
+    "p986",
+    "Go to "
+   ]
+  ]
+ },
+ "ffuego.conexiones.ahora": {
+  "skel": "e=>`\u0001Now: \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p987",
+    "Now: "
+   ],
+   [
+    "p988",
+    "."
+   ]
+  ]
+ },
+ "ffuego.conexiones.cristalesInf": {
+  "skel": "e=>`\u0001The next Infinity gives \u0001${e}\u0001 Crystals.\u0001`",
+  "parts": [
+   [
+    "p989",
+    "The next Infinity gives "
+   ],
+   [
+    "p990",
+    " Crystals."
+   ]
+  ]
+ },
+ "ffuego.conexiones.brasasFund": {
+  "skel": "e=>`\u0001The next Smelting gives \u0001${e}\u0001 \u0001${e===`1`?`Ember`:`Embers`}\u0001.\u0001`",
+  "parts": [
+   [
+    "p991",
+    "The next Smelting gives "
+   ],
+   [
+    "p992",
+    " "
+   ],
+   [
+    "p993",
+    "."
+   ]
+  ]
+ },
+ "ffuego.conexiones.energiaHay": {
+  "skel": "e=>`\u0001You have \u0001${e}\u0001 Energy.\u0001`",
+  "parts": [
+   [
+    "p994",
+    "You have "
+   ],
+   [
+    "p995",
+    " Energy."
+   ]
+  ]
+ },
+ "ffuego.conexiones.reliquias": {
+  "skel": "e=>e===1?`\u00011 relic\u0001`:`${e}\u0001 relics\u0001`",
+  "parts": [
+   [
+    "p996",
+    "1 relic"
+   ],
+   [
+    "p997",
+    " relics"
+   ]
+  ]
+ },
+ "ffuego.conexiones.porSeg": {
+  "skel": "e=>`${e}\u0001/s\u0001`",
+  "parts": [
+   [
+    "p998",
+    "/s"
+   ]
+  ]
+ },
+ "ffuego.conexiones.cargas": {
+  "skel": "e=>`${e}\u0001 of 8 charges\u0001`",
+  "parts": [
+   [
+    "p999",
+    " of 8 charges"
+   ]
+  ]
+ },
+ "ffuego.conexiones.niveles": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 levels\u0001`",
+  "parts": [
+   [
+    "p1000",
+    "+"
+   ],
+   [
+    "p1001",
+    " levels"
+   ]
+  ]
+ },
+ "ffuego.conexiones.avalanchas": {
+  "skel": "e=>`\u0001Avalanches +\u0001${e}\u0001 K/s\u0001`",
+  "parts": [
+   [
+    "p1002",
+    "Avalanches +"
+   ],
+   [
+    "p1003",
+    " K/s"
+   ]
+  ]
+ },
+ "ffuego.daria": {
+  "skel": "e=>Am(e,`\u0001gives 1 Ember\u0001`,`\u0001gives \u0001${e}\u0001 Embers\u0001`)",
+  "parts": [
+   [
+    "p1004",
+    "gives 1 Ember"
+   ],
+   [
+    "p1005",
+    "gives "
+   ],
+   [
+    "p1006",
+    " Embers"
+   ]
+  ]
+ },
+ "ffuego.hechas": {
+  "skel": "e=>Am(e,`\u00011 Smelting\u0001`,`${e}\u0001 Smeltings\u0001`)",
+  "parts": [
+   [
+    "p1007",
+    "1 Smelting"
+   ],
+   [
+    "p1008",
+    " Smeltings"
+   ]
+  ]
+ },
+ "ffuego.confirmaDa": {
+  "skel": "e=>`\u0001Sand and Crystallization reset, and you get \u0001${Am(e,`1 Ember`,`${e} Embers`)}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1009",
+    "Sand and Crystallization reset, and you get "
+   ],
+   [
+    "p1010",
+    "."
+   ]
+  ]
+ },
+ "ffuego.precio": {
+  "skel": "e=>Am(e,`\u00011 Ember\u0001`,`${km(e)}\u0001 Embers\u0001`)",
+  "parts": [
+   [
+    "p1011",
+    "1 Ember"
+   ],
+   [
+    "p1012",
+    " Embers"
+   ]
+  ]
+ },
+ "ffuego.fundidaSola": {
+  "skel": "e=>`\u0001Auto smelting: \u0001${Am(e,`+1 Ember`,`+${e} Embers`)}`",
+  "parts": [
+   [
+    "p1013",
+    "Auto smelting: "
+   ]
+  ]
+ },
+ "ffuego.efectos.memoria": {
+  "skel": "e=>`\u0001Every run starts with Memory maxed and autobuyers buy ×\u0001${Em(e)}\u0001 as often\u0001`",
+  "parts": [
+   [
+    "p1014",
+    "Every run starts with Memory maxed and autobuyers buy ×"
+   ],
+   [
+    "p1015",
+    " as often"
+   ]
+  ]
+ },
+ "ffuego.efectos.sedimentacion": {
+  "skel": "e=>`\u0001Compressions go past \u0001${e}\u0001: each extra one needs more Energy and adds less Density\u0001`",
+  "parts": [
+   [
+    "p1016",
+    "Compressions go past "
+   ],
+   [
+    "p1017",
+    ": each extra one needs more Energy and adds less Density"
+   ]
+  ]
+ },
+ "ffuego.efectos.eco": {
+  "skel": "()=>`\u0001Echo also counts your total Embers\u0001`",
+  "parts": [
+   [
+    "p1018",
+    "Echo also counts your total Embers"
+   ]
+  ]
+ },
+ "ffuego.efectos.estratos": {
+  "skel": "()=>`\u0001Lights stratum 9: the Kiln melts the falling sand into Glass, faster the fuller stratum 8 is\u0001`",
+  "parts": [
+   [
+    "p1019",
+    "Lights stratum 9: the Kiln melts the falling sand into Glass, faster the fuller stratum 8 is"
+   ]
+  ]
+ },
+ "ffuego.efectos.cristalografia": {
+  "skel": "e=>`\u0001Every Infinity adds \u0001${Em(e)}\u0001 s of Glass\u0001`",
+  "parts": [
+   [
+    "p1020",
+    "Every Infinity adds "
+   ],
+   [
+    "p1021",
+    " s of Glass"
+   ]
+  ]
+ },
+ "ffuego.efectos.cascada_plus": {
+  "skel": "()=>`\u0001Cascade with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more\u0001`",
+  "parts": [
+   [
+    "p1022",
+    "Cascade with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more"
+   ]
+  ]
+ },
+ "ffuego.efectos.mutacion_plus": {
+  "skel": "()=>`\u0001Mutations with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more\u0001`",
+  "parts": [
+   [
+    "p1023",
+    "Mutations with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more"
+   ]
+  ]
+ },
+ "ffuego.efectos.compactacion": {
+  "skel": "e=>`\u0001What Temperature adds to Density, ×\u0001${Em(e)}`",
+  "parts": [
+   [
+    "p1024",
+    "What Temperature adds to Density, ×"
+   ]
+  ]
+ },
+ "ffuego.efectos.inercia": {
+  "skel": "()=>`\u0001Strata momentum ×(1 + √(hours of the run))\u0001`",
+  "parts": [
+   [
+    "p1025",
+    "Strata momentum ×(1 + √(hours of the run))"
+   ]
+  ]
+ },
+ "ffuego.efectos.presion": {
+  "skel": "e=>`\u0001Strata weight ×(1 + \u0001${Em(e)}\u0001 × (T − 300) / 1000)\u0001`",
+  "parts": [
+   [
+    "p1026",
+    "Strata weight ×(1 + "
+   ],
+   [
+    "p1027",
+    " × (T − 300) / 1000)"
+   ]
+  ]
+ },
+ "ffuego.efectos.frio": {
+  "skel": "()=>`\u0001Frost never breaks: it keeps growing (slower past the Breaking point) and gives Shards per second. Its upgrades become permanent\u0001`",
+  "parts": [
+   [
+    "p1028",
+    "Frost never breaks: it keeps growing (slower past the Breaking point) and gives Shards per second. Its upgrades become permanent"
+   ]
+  ]
+ },
+ "ffuego.efectos.germen": {
+  "skel": "e=>`\u0001Frost grows ×(1 + \u0001${Em(e)}\u0001 × (T − 300) / 1000)\u0001`",
+  "parts": [
+   [
+    "p1029",
+    "Frost grows ×(1 + "
+   ],
+   [
+    "p1030",
+    " × (T − 300) / 1000)"
+   ]
+  ]
+ },
+ "ffuego.efectos.engarces": {
+  "skel": "(e,t=0)=>`\u0001Socketed relics give ×\u0001${Em(e)}\u0001 and every \u0001${Em(t)}\u0001 s one relic of each type arrives: they fuse and the best of each type is socketed\u0001`",
+  "parts": [
+   [
+    "p1031",
+    "Socketed relics give ×"
+   ],
+   [
+    "p1032",
+    " and every "
+   ],
+   [
+    "p1033",
+    " s one relic of each type arrives: they fuse and the best of each type is socketed"
+   ]
+  ]
+ },
+ "ffuego.efectos.deshielo": {
+  "skel": "e=>`\u0001Faster cooling: \u0001${e}\u0001 free Coolant levels\u0001`",
+  "parts": [
+   [
+    "p1034",
+    "Faster cooling: "
+   ],
+   [
+    "p1035",
+    " free Coolant levels"
+   ]
+  ]
+ },
+ "ffuego.efectos.engarces2": {
+  "skel": "()=>`\u0001One more relic socket; socketed relics count one level higher\u0001`",
+  "parts": [
+   [
+    "p1036",
+    "One more relic socket; socketed relics count one level higher"
+   ]
+  ]
+ },
+ "ffuego.efectos.ruptura": {
+  "skel": "()=>`\u0001Crystals go past 1e308 (slower past the cap) and the Embers from each Smelting grow with them\u0001`",
+  "parts": [
+   [
+    "p1037",
+    "Crystals go past 1e308 (slower past the cap) and the Embers from each Smelting grow with them"
+   ]
+  ]
+ },
+ "ffuego.efectos.capilaridad": {
+  "skel": "e=>`\u0001The pile's heat speeds up the strata: flow ×(1 + \u0001${Em(e)}\u0001 × log₁₀(1 + pile heat per second))\u0001`",
+  "parts": [
+   [
+    "p1038",
+    "The pile's heat speeds up the strata: flow ×(1 + "
+   ],
+   [
+    "p1039",
+    " × log₁₀(1 + pile heat per second))"
+   ]
+  ]
+ },
+ "ffuego.efectos.sedimento2": {
+  "skel": "e=>`\u0001Stratum 8 pushes Glass harder and Echo melts too: Glass/s ×10^(Echo p × log₁₀ total Crystals / \u0001${Em(1/e)}\u0001)\u0001`",
+  "parts": [
+   [
+    "p1040",
+    "Stratum 8 pushes Glass harder and Echo melts too: Glass/s ×10^(Echo p × log₁₀ total Crystals / "
+   ],
+   [
+    "p1041",
+    ")"
+   ]
+  ]
+ },
+ "ffuego.efectos.compactacion2": {
+  "skel": "e=>`\u0001Each compression adds \u0001${Em(e)}\u0001 K to Temperature, forever\u0001`",
+  "parts": [
+   [
+    "p1042",
+    "Each compression adds "
+   ],
+   [
+    "p1043",
+    " K to Temperature, forever"
+   ]
+  ]
+ },
+ "ffuego.efectos.eco2": {
+  "skel": "e=>`\u0001Each Quench cycle echoes: it gives ×\u0001${Em(1+e)}\u0001 Quench\u0001`",
+  "parts": [
+   [
+    "p1044",
+    "Each Quench cycle echoes: it gives ×"
+   ],
+   [
+    "p1045",
+    " Quench"
+   ]
+  ]
+ },
+ "ffuego.efectos.abismo": {
+  "skel": "e=>`\u0001Glass/s ×\u0001${Em(e)}\u0001 for each full stratum\u0001`",
+  "parts": [
+   [
+    "p1046",
+    "Glass/s ×"
+   ],
+   [
+    "p1047",
+    " for each full stratum"
+   ]
+  ]
+ },
+ "ffuego.efectos.ruptura2": {
+  "skel": "e=>`\u0001Embers scale better with Crystals: their exponent ×\u0001${e.toLocaleString(`en-US`,{maximumFractionDigits:3})}`",
+  "parts": [
+   [
+    "p1048",
+    "Embers scale better with Crystals: their exponent ×"
+   ]
+  ]
+ },
+ "ffuego.efectos.cristalografia2": {
+  "skel": "e=>`\u0001Embers when smelting ×(1 + \u0001${Em(e)}\u0001 × completed Defect tiers)\u0001`",
+  "parts": [
+   [
+    "p1049",
+    "Embers when smelting ×(1 + "
+   ],
+   [
+    "p1050",
+    " × completed Defect tiers)"
+   ]
+  ]
+ },
+ "ffuego.bif.llama": {
+  "skel": "e=>`${e}\u0001: fire side\u0001`",
+  "parts": [
+   [
+    "p1051",
+    ": fire side"
+   ]
+  ]
+ },
+ "ffuego.bif.cristal": {
+  "skel": "e=>`${e}\u0001: ice side\u0001`",
+  "parts": [
+   [
+    "p1052",
+    ": ice side"
+   ]
+  ]
+ },
+ "ffuego.bif.abre": {
+  "skel": "e=>`\u0001The ice side opens at Quench \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1053",
+    "The ice side opens at Quench "
+   ],
+   [
+    "p1054",
+    "."
+   ]
+  ]
+ },
+ "ffuego.bif.pasar": {
+  "skel": "e=>e?`\u0001Switch to ice\u0001`:`\u0001Switch to fire\u0001`",
+  "parts": [
+   [
+    "p1055",
+    "Switch to ice"
+   ],
+   [
+    "p1056",
+    "Switch to fire"
+   ]
+  ]
+ },
+ "ffuego.bif.cuesta": {
+  "skel": "e=>`\u0001Each side switch costs \u0001${e}\u0001 (free at the start of the run).\u0001`",
+  "parts": [
+   [
+    "p1057",
+    "Each side switch costs "
+   ],
+   [
+    "p1058",
+    " (free at the start of the run)."
+   ]
+  ]
+ },
+ "ffuego.bif.efectos.compactacion": {
+  "skel": "e=>`\u0001Frost thickness adds to Density: + \u0001${Dm(e)}\u0001 × thickness\u0001`",
+  "parts": [
+   [
+    "p1059",
+    "Frost thickness adds to Density: + "
+   ],
+   [
+    "p1060",
+    " × thickness"
+   ]
+  ]
+ },
+ "ffuego.bif.efectos.presion": {
+  "skel": "e=>`\u0001Strata grow faster while you cool: flow ×(1 + \u0001${Em(e)}\u0001 × share of time cooling in the last few minutes)\u0001`",
+  "parts": [
+   [
+    "p1061",
+    "Strata grow faster while you cool: flow ×(1 + "
+   ],
+   [
+    "p1062",
+    " × share of time cooling in the last few minutes)"
+   ]
+  ]
+ },
+ "ffuego.bif.efectos.eco": {
+  "skel": "e=>`\u0001Echo counts your total Shards: + p × \u0001${Em(e)}\u0001 × log₁₀ total Shards\u0001`",
+  "parts": [
+   [
+    "p1063",
+    "Echo counts your total Shards: + p × "
+   ],
+   [
+    "p1064",
+    " × log₁₀ total Shards"
+   ]
+  ]
+ },
+ "ffuego.bif.efectos.cristalografia": {
+  "skel": "e=>`\u0001Each Infinity adds \u0001${Em(e)}\u0001 Quench\u0001`",
+  "parts": [
+   [
+    "p1065",
+    "Each Infinity adds "
+   ],
+   [
+    "p1066",
+    " Quench"
+   ]
+  ]
+ },
+ "ffuego.bif.efectos.abismo": {
+  "skel": "e=>`\u0001Shards/s ×\u0001${Em(e)}\u0001 per full stratum\u0001`",
+  "parts": [
+   [
+    "p1067",
+    "Shards/s ×"
+   ],
+   [
+    "p1068",
+    " per full stratum"
+   ]
+  ]
+ },
+ "ffuego.hitos.progreso": {
+  "skel": "(e,t)=>`${e}\u0001 / \u0001${t}\u0001 Smeltings\u0001`",
+  "parts": [
+   [
+    "p1069",
+    " / "
+   ],
+   [
+    "p1070",
+    " Smeltings"
+   ]
+  ]
+ },
+ "ffuego.temple.cambiarA": {
+  "skel": "e=>`${e}\u0001 (switch mode)\u0001`",
+  "parts": [
+   [
+    "p1071",
+    " (switch mode)"
+   ]
+  ]
+ },
+ "ffuego.temple.sinEscarcha": {
+  "skel": "e=>`\u0001Cool unlocks with \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1072",
+    "Cool unlocks with "
+   ],
+   [
+    "p1073",
+    "."
+   ]
+  ]
+ },
+ "ffuego.temple.ciclos": {
+  "skel": "e=>e===1?`\u00011 cycle\u0001`:`${e}\u0001 cycles\u0001`",
+  "parts": [
+   [
+    "p1074",
+    "1 cycle"
+   ],
+   [
+    "p1075",
+    " cycles"
+   ]
+  ]
+ },
+ "ffuego.temple.abre": {
+  "skel": "e=>`\u0001Go above \u0001${e}\u0001 × equilibrium to start a cycle.\u0001`",
+  "parts": [
+   [
+    "p1076",
+    "Go above "
+   ],
+   [
+    "p1077",
+    " × equilibrium to start a cycle."
+   ]
+  ]
+ },
+ "ffuego.temple.cierra": {
+  "skel": "(e,t)=>`\u0001Cool below \u0001${e}\u0001 × equilibrium to close the cycle: +\u0001${t}\u0001 Quench.\u0001`",
+  "parts": [
+   [
+    "p1078",
+    "Cool below "
+   ],
+   [
+    "p1079",
+    " × equilibrium to close the cycle: +"
+   ],
+   [
+    "p1080",
+    " Quench."
+   ]
+  ]
+ },
+ "ffuego.temple.eq": {
+  "skel": "e=>`\u0001equilibrium \u0001${e}`",
+  "parts": [
+   [
+    "p1081",
+    "equilibrium "
+   ]
+  ]
+ },
+ "ffuego.temple.proximo": {
+  "skel": "(e,t)=>`\u0001Quench \u0001${e}\u0001: \u0001${t}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1082",
+    "Quench "
+   ],
+   [
+    "p1083",
+    ": "
+   ],
+   [
+    "p1084",
+    "."
+   ]
+  ]
+ },
+ "ffuego.temple.termostato": {
+  "skel": "(e,t)=>`\u0001Thermostat: cools at \u0001${e}\u0001 and heats at \u0001${t}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1085",
+    "Thermostat: cools at "
+   ],
+   [
+    "p1086",
+    " and heats at "
+   ],
+   [
+    "p1087",
+    "."
+   ]
+  ]
+ },
+ "ffuego.motor.maxima": {
+  "skel": "e=>`\u0001max \u0001${e}`",
+  "parts": [
+   [
+    "p1088",
+    "max "
+   ]
+  ]
+ },
+ "ffuego.motor.densidad": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 to Density\u0001`",
+  "parts": [
+   [
+    "p1089",
+    "+"
+   ],
+   [
+    "p1090",
+    " to Density"
+   ]
+  ]
+ },
+ "ffuego.motor.ignicion": {
+  "skel": "e=>`\u0001Ignition at \u0001${e}`",
+  "parts": [
+   [
+    "p1091",
+    "Ignition at "
+   ]
+  ]
+ },
+ "ffuego.motor.guardado": {
+  "skel": "e=>`\u0001Split \u0001${[`I`,`II`,`III`][e]??e+1}`",
+  "parts": [
+   [
+    "p1092",
+    "Split "
+   ]
+  ]
+ },
+ "ffuego.motor.efecto.pila": {
+  "skel": "e=>`\u0001colors and channel ^\u0001${e}`",
+  "parts": [
+   [
+    "p1093",
+    "colors and channel ^"
+   ]
+  ]
+ },
+ "ffuego.motor.efecto.red": {
+  "skel": "e=>`\u0001Crystals per Infinity \u0001${e}`",
+  "parts": [
+   [
+    "p1094",
+    "Crystals per Infinity "
+   ]
+  ]
+ },
+ "ffuego.motor.efecto.estratos": {
+  "skel": "e=>`\u0001strata flow and Glass/s \u0001${e}`",
+  "parts": [
+   [
+    "p1095",
+    "strata flow and Glass/s "
+   ]
+  ]
+ },
+ "ffuego.motor.efecto.escarcha": {
+  "skel": "e=>`\u0001Shards \u0001${e}`",
+  "parts": [
+   [
+    "p1096",
+    "Shards "
+   ]
+  ]
+ },
+ "ffuego.motor.efecto.relicario": {
+  "skel": "e=>`\u0001set relics \u0001${e}`",
+  "parts": [
+   [
+    "p1097",
+    "set relics "
+   ]
+  ]
+ },
+ "ffuego.motor.parte": {
+  "skel": "e=>`\u0001Share of heat for \u0001${e}\u0001, in percent\u0001`",
+  "parts": [
+   [
+    "p1098",
+    "Share of heat for "
+   ],
+   [
+    "p1099",
+    ", in percent"
+   ]
+  ]
+ },
+ "ffuego.motor.menos": {
+  "skel": "e=>`\u0001Less heat to \u0001${e}`",
+  "parts": [
+   [
+    "p1100",
+    "Less heat to "
+   ]
+  ]
+ },
+ "ffuego.motor.mas": {
+  "skel": "e=>`\u0001More heat to \u0001${e}`",
+  "parts": [
+   [
+    "p1101",
+    "More heat to "
+   ]
+  ]
+ },
+ "ffuego.motor.borde": {
+  "skel": "(e,t)=>`\u0001Heat between \u0001${e}\u0001 and \u0001${t}`",
+  "parts": [
+   [
+    "p1102",
+    "Heat between "
+   ],
+   [
+    "p1103",
+    " and "
+   ]
+  ]
+ },
+ "ffuego.motor.abreCon": {
+  "skel": "e=>`\u0001The iris opens further with \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1104",
+    "The iris opens further with "
+   ],
+   [
+    "p1105",
+    "."
+   ]
+  ]
+ },
+ "ffuego.motor.seAbreCon": {
+  "skel": "(e,t)=>`\u0001Opens when you light \u0001${e}\u0001: the flame of the \u0001${t}\u0001 node in the Lattice, with the node at lv 4 this run.\u0001`",
+  "parts": [
+   [
+    "p1106",
+    "Opens when you light "
+   ],
+   [
+    "p1107",
+    ": the flame of the "
+   ],
+   [
+    "p1108",
+    " node in the Lattice, with the node at lv 4 this run."
+   ]
+  ]
+ },
+ "ffuego.motor.progresoNivel": {
+  "skel": "(e,t,n)=>`${e}\u0001 lv \u0001${t}\u0001 / \u0001${n}`",
+  "parts": [
+   [
+    "p1109",
+    " lv "
+   ],
+   [
+    "p1110",
+    " / "
+   ]
+  ]
+ },
+ "ffuego.motor.progresoBrasas": {
+  "skel": "(e,t)=>`${e}\u0001 / \u0001${t}\u0001 Embers\u0001`",
+  "parts": [
+   [
+    "p1111",
+    " / "
+   ],
+   [
+    "p1112",
+    " Embers"
+   ]
+  ]
+ },
+ "ffuego.motor.verRequisito": {
+  "skel": "e=>`${e}\u0001: locked. See what it needs\u0001`",
+  "parts": [
+   [
+    "p1113",
+    ": locked. See what it needs"
+   ]
+  ]
+ },
+ "ffuego.motor.que": {
+  "skel": "e=>`\u0001Heat is Temperature above \u0001${e}\u0001. Split it between the sectors: each one multiplies its system by how much it gets. There is no perfect split; change it depending on what holds you back.\u0001`",
+  "parts": [
+   [
+    "p1114",
+    "Heat is Temperature above "
+   ],
+   [
+    "p1115",
+    ". Split it between the sectors: each one multiplies its system by how much it gets. There is no perfect split; change it depending on what holds you back."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.fundir_da": {
+  "skel": "e=>`\u0001The next Smelt gives ×\u0001${e}\u0001 total Embers.\u0001`",
+  "parts": [
+   [
+    "p1116",
+    "The next Smelt gives ×"
+   ],
+   [
+    "p1117",
+    " total Embers."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.cerrar_ciclo": {
+  "skel": "e=>`\u0001You are at the top: cool down and the cycle gives +\u0001${e}\u0001 Temper.\u0001`",
+  "parts": [
+   [
+    "p1118",
+    "You are at the top: cool down and the cycle gives +"
+   ],
+   [
+    "p1119",
+    " Temper."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.recalentar": {
+  "skel": "()=>`\u0001Cycle closed: heat up to start another.\u0001`",
+  "parts": [
+   [
+    "p1120",
+    "Cycle closed: heat up to start another."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.horno_frio": {
+  "skel": "()=>`\u0001The Kiln is cold: more heat melts more Glass.\u0001`",
+  "parts": [
+   [
+    "p1121",
+    "The Kiln is cold: more heat melts more Glass."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.escarcha_sin_calor": {
+  "skel": "()=>`\u0001The Frost gets no heat: give it a share in the Split.\u0001`",
+  "parts": [
+   [
+    "p1122",
+    "The Frost gets no heat: give it a share in the Split."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.espejo_suelto": {
+  "skel": "()=>`\u0001The Mirror copies nothing: aim it at a fire node from the Network.\u0001`",
+  "parts": [
+   [
+    "p1123",
+    "The Mirror copies nothing: aim it at a fire node from the Network."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.lupa_sin_calor": {
+  "skel": "()=>`\u0001The Loupe sits on a sector with no heat: move it in the Engine.\u0001`",
+  "parts": [
+   [
+    "p1124",
+    "The Loupe sits on a sector with no heat: move it in the Engine."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.nodo_fuego": {
+  "skel": "()=>`\u0001You have the Embers to light a node in the Network.\u0001`",
+  "parts": [
+   [
+    "p1125",
+    "You have the Embers to light a node in the Network."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.optica": {
+  "skel": "()=>`\u0001You can afford an Optics piece (in the Kiln).\u0001`",
+  "parts": [
+   [
+    "p1126",
+    "You can afford an Optics piece (in the Kiln)."
+   ]
+  ]
+ },
+ "ffuego.pagina.frenos.refrigerante": {
+  "skel": "e=>`\u0001You have the Shards for Coolant lv \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1127",
+    "You have the Shards for Coolant lv "
+   ],
+   [
+    "p1128",
+    "."
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.kps": {
+  "skel": "e=>`${e}\u0001 K/s\u0001`",
+  "parts": [
+   [
+    "p1129",
+    " K/s"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.ps": {
+  "skel": "e=>`${e}\u0001/s\u0001`",
+  "parts": [
+   [
+    "p1130",
+    "/s"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.equilibrio": {
+  "skel": "e=>`\u0001at equilibrium (\u0001${e}\u0001)\u0001`",
+  "parts": [
+   [
+    "p1131",
+    "at equilibrium ("
+   ],
+   [
+    "p1132",
+    ")"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.vez.brasas": {
+  "skel": "e=>`${e}\u0001 on smelting\u0001`",
+  "parts": [
+   [
+    "p1133",
+    " on smelting"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.vez.temple": {
+  "skel": "e=>`\u0001+\u0001${e}\u0001 per cycle\u0001`",
+  "parts": [
+   [
+    "p1134",
+    "+"
+   ],
+   [
+    "p1135",
+    " per cycle"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.vez.cristales": {
+  "skel": "e=>`${e}\u0001 per Infinity\u0001`",
+  "parts": [
+   [
+    "p1136",
+    " per Infinity"
+   ]
+  ]
+ },
+ "ffuego.pagina.flujo.vez.vidrio": {
+  "skel": "()=>`\u0001per Infinity\u0001`",
+  "parts": [
+   [
+    "p1137",
+    "per Infinity"
+   ]
+  ]
+ },
+ "ffuego.pagina.temple.brasas": {
+  "skel": "e=>`\u0001Embers on smelting ×\u0001${e}`",
+  "parts": [
+   [
+    "p1138",
+    "Embers on smelting ×"
+   ]
+  ]
+ },
+ "ffuego.pagina.temple.reliquias": {
+  "skel": "e=>`\u0001Socketed relics ×\u0001${e}`",
+  "parts": [
+   [
+    "p1139",
+    "Socketed relics ×"
+   ]
+  ]
+ },
+ "ffuego.pagina.temple.umbral": {
+  "skel": "e=>`\u0001Temper \u0001${e}`",
+  "parts": [
+   [
+    "p1140",
+    "Temper "
+   ]
+  ]
+ },
+ "ffuego.pagina.temple.termoNota": {
+  "skel": "(e,t)=>`\u0001Cools at \u0001${e}\u0001 and heats at \u0001${t}\u0001 × equilibrium.\u0001`",
+  "parts": [
+   [
+    "p1141",
+    "Cools at "
+   ],
+   [
+    "p1142",
+    " and heats at "
+   ],
+   [
+    "p1143",
+    " × equilibrium."
+   ]
+  ]
+ },
+ "ffuego.pagina.camino.tope": {
+  "skel": "e=>`\u0001your equilibrium \u0001${e}`",
+  "parts": [
+   [
+    "p1144",
+    "your equilibrium "
+   ]
+  ]
+ },
+ "ffuego.pagina.camino.falta": {
+  "skel": "e=>`${e}\u0001 to go\u0001`",
+  "parts": [
+   [
+    "p1145",
+    " to go"
+   ]
+  ]
+ },
+ "ffuego.pagina.camino.barra": {
+  "skel": "(e,t)=>`\u0001Max temperature \u0001${e}\u0001 of \u0001${t}`",
+  "parts": [
+   [
+    "p1146",
+    "Max temperature "
+   ],
+   [
+    "p1147",
+    " of "
+   ]
+  ]
+ },
+ "ffuego.horno.ritmo": {
+  "skel": "e=>`${e}\u0001/s\u0001`",
+  "parts": [
+   [
+    "p1148",
+    "/s"
+   ]
+  ]
+ },
+ "ffuego.horno.efectos.temperatura": {
+  "skel": "(e,t)=>`\u0001Glass/s ×\u0001${e}\u0001 → ×\u0001${t}`",
+  "parts": [
+   [
+    "p1149",
+    "Glass/s ×"
+   ],
+   [
+    "p1150",
+    " → ×"
+   ]
+  ]
+ },
+ "ffuego.horno.efectos.tiro": {
+  "skel": "(e,t)=>`\u0001Heat ×\u0001${e}\u0001 → ×\u0001${t}\u0001, and strata flow\u0001`",
+  "parts": [
+   [
+    "p1151",
+    "Heat ×"
+   ],
+   [
+    "p1152",
+    " → ×"
+   ],
+   [
+    "p1153",
+    ", and strata flow"
+   ]
+  ]
+ },
+ "ffuego.horno.efectos.crisol": {
+  "skel": "(e,t)=>`\u0001Embers per Smelting ×\u0001${e}\u0001 → ×\u0001${t}`",
+  "parts": [
+   [
+    "p1154",
+    "Embers per Smelting ×"
+   ],
+   [
+    "p1155",
+    " → ×"
+   ]
+  ]
+ },
+ "ffuego.horno.efectos.calor_latente": {
+  "skel": "(e,t)=>`\u0001Temperature +\u0001${e}\u0001 K → +\u0001${t}\u0001 K\u0001`",
+  "parts": [
+   [
+    "p1156",
+    "Temperature +"
+   ],
+   [
+    "p1157",
+    " K → +"
+   ],
+   [
+    "p1158",
+    " K"
+   ]
+  ]
+ },
+ "ffuego.horno.efectos.templado": {
+  "skel": "(e,t)=>`\u0001set relics ×\u0001${e}\u0001 → ×\u0001${t}`",
+  "parts": [
+   [
+    "p1159",
+    "set relics ×"
+   ],
+   [
+    "p1160",
+    " → ×"
+   ]
+  ]
+ },
+ "ffuego.horno.mejorar": {
+  "skel": "(e,t)=>`\u0001Upgrade \u0001${e}\u0001. \u0001${t}\u0001 Glass\u0001`",
+  "parts": [
+   [
+    "p1161",
+    "Upgrade "
+   ],
+   [
+    "p1162",
+    ". "
+   ],
+   [
+    "p1163",
+    " Glass"
+   ]
+  ]
+ },
+ "ffuego.optica.efectos.lupa": {
+  "skel": "(e,t,n)=>`\u0001its sector ×\u0001${e}\u0001 → ×\u0001${t}\u0001, others ×\u0001${n}`",
+  "parts": [
+   [
+    "p1164",
+    "its sector ×"
+   ],
+   [
+    "p1165",
+    " → ×"
+   ],
+   [
+    "p1166",
+    ", others ×"
+   ]
+  ]
+ },
+ "ffuego.optica.efectos.prisma": {
+  "skel": "(e,t)=>`\u0001colors and channel ^\u0001${e}\u0001 → ^\u0001${t}`",
+  "parts": [
+   [
+    "p1167",
+    "colors and channel ^"
+   ],
+   [
+    "p1168",
+    " → ^"
+   ]
+  ]
+ },
+ "ffuego.optica.efectos.espejo": {
+  "skel": "(e,t)=>`\u0001copies ×\u0001${e}\u0001 → ×\u0001${t}\u0001 of a fire\u0001`",
+  "parts": [
+   [
+    "p1169",
+    "copies ×"
+   ],
+   [
+    "p1170",
+    " → ×"
+   ],
+   [
+    "p1171",
+    " of a fire"
+   ]
+  ]
+ },
+ "ffuego.optica.efectos.lente": {
+  "skel": "(e,t)=>`\u0001cooling keeps ×\u0001${e}\u0001 → ×\u0001${t}`",
+  "parts": [
+   [
+    "p1172",
+    "cooling keeps ×"
+   ],
+   [
+    "p1173",
+    " → ×"
+   ]
+  ]
+ },
+ "ffuego.optica.abre.lupa": {
+  "skel": "e=>`\u0001Opens at Quench \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1174",
+    "Opens at Quench "
+   ],
+   [
+    "p1175",
+    "."
+   ]
+  ]
+ },
+ "ffuego.optica.abre.espejo": {
+  "skel": "e=>`\u0001Opens with \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1176",
+    "Opens with "
+   ],
+   [
+    "p1177",
+    "."
+   ]
+  ]
+ },
+ "ffuego.optica.abre.lente": {
+  "skel": "e=>`\u0001Opens with \u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1178",
+    "Opens with "
+   ],
+   [
+    "p1179",
+    "."
+   ]
+  ]
+ },
+ "ffuego.optica.lupaEn": {
+  "skel": "e=>`\u0001On \u0001${e}\u0001: drag it in the Engine.\u0001`",
+  "parts": [
+   [
+    "p1180",
+    "On "
+   ],
+   [
+    "p1181",
+    ": drag it in the Engine."
+   ]
+  ]
+ },
+ "ffuego.optica.lupaSola": {
+  "skel": "e=>`\u0001On \u0001${e}\u0001: moves by itself.\u0001`",
+  "parts": [
+   [
+    "p1182",
+    "On "
+   ],
+   [
+    "p1183",
+    ": moves by itself."
+   ]
+  ]
+ },
+ "ffuego.optica.espejoEn": {
+  "skel": "e=>`\u0001Copies \u0001${e}\u0001: aim it from the Network.\u0001`",
+  "parts": [
+   [
+    "p1184",
+    "Copies "
+   ],
+   [
+    "p1185",
+    ": aim it from the Network."
+   ]
+  ]
+ },
+ "ffuego.optica.brasas": {
+  "skel": "e=>`${e}\u0001 Embers\u0001`",
+  "parts": [
+   [
+    "p1186",
+    " Embers"
+   ]
+  ]
+ },
+ "ffuego.optica.esquirlas": {
+  "skel": "e=>`${e}\u0001 Shards\u0001`",
+  "parts": [
+   [
+    "p1187",
+    " Shards"
+   ]
+  ]
+ },
+ "ffuego.optica.mejorar": {
+  "skel": "(e,t)=>`\u0001Upgrade \u0001${e}\u0001. \u0001${t}`",
+  "parts": [
+   [
+    "p1188",
+    "Upgrade "
+   ],
+   [
+    "p1189",
+    ". "
+   ]
+  ]
+ },
+ "ffuego.optica.lupa": {
+  "skel": "e=>`\u0001Loupe on \u0001${e}\u0001. Drag it to another sector or use the arrow keys\u0001`",
+  "parts": [
+   [
+    "p1190",
+    "Loupe on "
+   ],
+   [
+    "p1191",
+    ". Drag it to another sector or use the arrow keys"
+   ]
+  ]
+ },
+ "ffuego.optica.lupaQuieta": {
+  "skel": "e=>`\u0001Loupe on \u0001${e}\u0001: moves by itself\u0001`",
+  "parts": [
+   [
+    "p1192",
+    "Loupe on "
+   ],
+   [
+    "p1193",
+    ": moves by itself"
+   ]
+  ]
+ },
+ "ffuego.optica.apuntado": {
+  "skel": "e=>`\u0001The Mirror copies this fire: it counts ×\u0001${e}\u0001.\u0001`",
+  "parts": [
+   [
+    "p1194",
+    "The Mirror copies this fire: it counts ×"
+   ],
+   [
+    "p1195",
+    "."
+   ]
+  ]
+ }
+}

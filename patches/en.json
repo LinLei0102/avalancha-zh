@@ -1,0 +1,4136 @@
+{
+ "locale": "en-US",
+ "decimal": ".",
+ "potencia": {
+  "__fn": "(e,t)=>`${e} times ten to the ${t}`"
+ },
+ "diezALa": "ten to the ",
+ "titulo": "Avalancha",
+ "jugar": "Play",
+ "continuar": "Continue",
+ "elegirStats": {
+  "titulo": "Before you start",
+  "texto": "Avalancha can send anonymous progress events (first compression, first Infinity, each Defect…) with your play time. No cookies, no personal data. Nothing is sent until you choose, and you can change it in Settings → Game."
+ },
+ "energia": "Energy",
+ "energiaPorSegundo": "per second",
+ "densidad": "Density",
+ "pila": "The sandpile. Tap it or press Space to drop a handful of grains.",
+ "pista": "Tap the pile",
+ "escala": {
+  "__fn": "e=>`1 grain = 10${[...String(e)].map(e=>`⁰¹²³⁴⁵⁶⁷⁸⁹`[+e]).join(``)} grains`"
+ },
+ "avalancha": {
+  "__fn": "e=>`Avalanche ×${km(e)}`"
+ },
+ "anillo": {
+  "__fn": "(e,t)=>`Ring ${e} · ×${Om(t)}`"
+ },
+ "reducirDestellos": "Reduce flashes",
+ "ajustes": "Settings",
+ "sismografo": "Seismograph: the size of every avalanche in the last 20 seconds",
+ "anillos": {
+  "__fn": "e=>`${km(e)} ${Am(e,`ring`,`rings`)}`"
+ },
+ "tienda": "Shop",
+ "abrirTienda": "Open the shop",
+ "cerrarTienda": "Close the shop",
+ "modo": "Buy amount",
+ "modos": {
+  "x1": "x1",
+  "x10": "x10",
+  "max": "Max"
+ },
+ "comprarTodo": "Buy all",
+ "teclaComprarTodo": "M",
+ "nivel": {
+  "__fn": "e=>`Lv ${km(e)}`"
+ },
+ "comprar": "Buy",
+ "comprarCuantos": {
+  "__fn": "e=>`+${km(e)}`"
+ },
+ "caudal": "Flow",
+ "efectoCaudal": {
+  "__fn": "e=>`${e} ${Am(e,`grain`,`grains`)}/s`"
+ },
+ "colores": [
+  "Amber",
+  "Coral",
+  "Jade",
+  "Violet"
+ ],
+ "alturaColor": [
+  "cells with 3 grains",
+  "cells with 2 grains",
+  "empty cells",
+  "cells with 1 grain"
+ ],
+ "mult": {
+  "__fn": "e=>`×${e}`"
+ },
+ "factor": {
+  "base": "base",
+  "niveles": "levels",
+  "hitos": "milestones",
+  "mutacion": "Mutation",
+  "reliquia": "Relic",
+  "cauce": "Channel",
+  "densidad": "Density",
+  "estratos": "Strata",
+  "inercia": "Inertia",
+  "perm": "Permeability",
+  "caudal": "Flow",
+  "empuje": "push from below"
+ },
+ "compresionesHechas": {
+  "__fn": "(e,t)=>t?`${e}/${t} compressions`:`${e} compressions`"
+ },
+ "compresionesTodas": "all done",
+ "compresion": {
+  "__fn": "e=>`Compression ${km(e)}`"
+ },
+ "meta": {
+  "__fn": "e=>`1e${Math.floor(e)}`"
+ },
+ "comprimir": "Compress",
+ "formato": {
+  "palabras": [
+   [
+    {
+     "__num": 63
+    },
+    "vigintillion",
+    "vigintillion"
+   ],
+   [
+    {
+     "__num": 60
+    },
+    "novemdecillion",
+    "novemdecillion"
+   ],
+   [
+    {
+     "__num": 57
+    },
+    "octodecillion",
+    "octodecillion"
+   ],
+   [
+    {
+     "__num": 54
+    },
+    "septendecillion",
+    "septendecillion"
+   ],
+   [
+    {
+     "__num": 51
+    },
+    "sexdecillion",
+    "sexdecillion"
+   ],
+   [
+    {
+     "__num": 48
+    },
+    "quindecillion",
+    "quindecillion"
+   ],
+   [
+    {
+     "__num": 45
+    },
+    "quattuordecillion",
+    "quattuordecillion"
+   ],
+   [
+    {
+     "__num": 42
+    },
+    "tredecillion",
+    "tredecillion"
+   ],
+   [
+    {
+     "__num": 39
+    },
+    "duodecillion",
+    "duodecillion"
+   ],
+   [
+    {
+     "__num": 36
+    },
+    "undecillion",
+    "undecillion"
+   ],
+   [
+    {
+     "__num": 33
+    },
+    "decillion",
+    "decillion"
+   ],
+   [
+    {
+     "__num": 30
+    },
+    "nonillion",
+    "nonillion"
+   ],
+   [
+    {
+     "__num": 27
+    },
+    "octillion",
+    "octillion"
+   ],
+   [
+    {
+     "__num": 24
+    },
+    "septillion",
+    "septillion"
+   ],
+   [
+    {
+     "__num": 21
+    },
+    "sextillion",
+    "sextillion"
+   ],
+   [
+    {
+     "__num": 18
+    },
+    "quintillion",
+    "quintillion"
+   ],
+   [
+    {
+     "__num": 15
+    },
+    "quadrillion",
+    "quadrillion"
+   ],
+   [
+    {
+     "__num": 12
+    },
+    "trillion",
+    "trillion"
+   ],
+   [
+    {
+     "__num": 9
+    },
+    "billion",
+    "billion"
+   ],
+   [
+    {
+     "__num": 6
+    },
+    "million",
+    "million"
+   ],
+   [
+    {
+     "__num": 3
+    },
+    "thousand",
+    "thousand"
+   ]
+  ],
+  "banda": [
+   "to infinity and beyond",
+   "an imperial ton",
+   "a metric ton",
+   "a whole lot",
+   "quite a bit",
+   "some",
+   "a smidge",
+   "nothing"
+  ],
+  "roma": "too much for Rome",
+  "arena": {
+   "__fn": "e=>`×${e} Earths of sand`"
+  },
+  "nombres": {
+   "cientifica": "Scientific",
+   "ingenieria": "Engineering",
+   "letras": "Letters",
+   "palabras": "Words",
+   "logaritmica": "Logarithmic",
+   "mixta": "Mixed",
+   "pila": "Pile",
+   "arena": "Earth sand",
+   "romanos": "Roman",
+   "binario": "Binary",
+   "banda": "A lot",
+   "ciego": "Blind"
+  }
+ },
+ "progreso": {
+  "__fn": "e=>`${Math.floor(e*100)}%`"
+ },
+ "duracion": {
+  "__fn": "e=>e<60?`${Math.ceil(e)}s`:e<3600?`${Math.ceil(e/60)}m`:`${Math.floor(e/3600)}h ${Math.floor(e%3600/60)}m`"
+ },
+ "densidadNueva": {
+  "__fn": "e=>`Density ^${e}`"
+ },
+ "compresionesSeguidas": {
+  "__fn": "e=>`×${e}`"
+ },
+ "haciaInfinito": "Infinity",
+ "caminoInfinito": {
+  "__fn": "e=>`Road to Infinity: ${e}`"
+ },
+ "carambano": {
+  "nombre": "Toward Layer 2",
+  "valor": {
+   "__fn": "e=>`Total Crystals ${e} / 1e308`"
+  }
+ },
+ "auto": "auto",
+ "manual": "manual",
+ "autoDe": {
+  "__fn": "e=>`${e} autobuyer`"
+ },
+ "compresionAuto": "Compress automatically at the goal",
+ "bloqueada": "Locked",
+ "requisito": {
+  "cascada": {
+   "__fn": "(e,t)=>`Unlocks at ${e} compressions (you have ${t}).`"
+  },
+  "mutaciones": {
+   "__fn": "(e,t,n)=>`Unlock at ${e} compressions (you have ${t}) and reaching ${n} Energy.`"
+  }
+ },
+ "pestanas": {
+  "tienda": "Shop",
+  "cascada": "Cascade",
+  "mutaciones": "Mutations"
+ },
+ "explicacion": {
+  "cascada": "Big avalanches pay out more than their size: the more grains in the pile, the bigger the multiplier.",
+  "mutaciones": "Permanent upgrades: they survive Compression."
+ },
+ "cascada": "Cascade",
+ "mutaciones": {
+  "caudal": "Flow",
+  "colores": "Colors",
+  "expansion": "Expansion",
+  "cascada": "Cascade"
+ },
+ "efectoMutacion": {
+  "caudal": {
+   "__fn": "e=>`Flow ×${e}`"
+  },
+  "colores": {
+   "__fn": "e=>`everything ×${e}`"
+  },
+  "expansion": {
+   "__fn": "e=>`each ring ×${e}`"
+  },
+  "cascada": {
+   "__fn": "e=>`+${e} Cascade`"
+  }
+ },
+ "nivelMaximo": "Max",
+ "masAlla": "Beyond Infinity: each level costs ×10 more than the last",
+ "infinito": "∞",
+ "capas": {
+  "barra": "Layers",
+  "arena": "Sand",
+  "cristalizacion": "Crystal­lization",
+  "automatizacion": "Auto­mation",
+  "capa2": "Smelting",
+  "motor": "Engine",
+  "capa3": "Layer 3",
+  "proximamente": "Coming soon",
+  "finCapa1": "You gathered 1e308 Crystals. Beneath the ice, something burns.",
+  "finCapa2": {
+   "__fn": "e=>`You reached ${e}. The sand became plasma, and its edge, a circle.`"
+  }
+ },
+ "automat": {
+  "titulo": "Automation",
+  "encender": "Turn all on",
+  "apagar": "Turn all off",
+  "grupos": {
+   "arena": "Sand",
+   "compresion": "Compression",
+   "cristalizacion": "Crystallization",
+   "reliquias": "Relics",
+   "escarcha": "Frost",
+   "fundicion": "Smelting",
+   "red": "Lattice",
+   "estratos": "Strata",
+   "temple": "Quench",
+   "optica": "Optics"
+  },
+  "nombres": {
+   "caudal": "Flow",
+   "cascada": "Cascade",
+   "mutaciones": "Mutations",
+   "compresion_auto": "Compression",
+   "infinito": "Infinity",
+   "escarcha": "Break the Frost",
+   "escarcha_mejoras": "Frost upgrades",
+   "fundicion": "Smelting",
+   "red": "Lattice nodes",
+   "estratos_perm": "Strata Permeability",
+   "estratos_pres": "Strata Pressure",
+   "termostato": "Thermostat",
+   "bifurcaciones": "Forks",
+   "lupa": "Loupe"
+  },
+  "que": {
+   "red": "Up to lv4, cheapest first",
+   "cascada": "Cheapest first, leaving Energy for the colors",
+   "mutaciones": "All four, cheapest first",
+   "estratos_perm": "Cheapest stratum first, leaving Crystals for the Lattice",
+   "estratos_pres": "Cheapest stratum first, leaving Crystals for the Lattice",
+   "termostato": "Heats and cools on its own",
+   "bifurcaciones": "Fire while heating, ice while cooling",
+   "lupa": "On the Pile when the cycle starts; then where most heat goes"
+  },
+  "interruptor": {
+   "__fn": "e=>`${e} autobuyer`"
+  },
+  "cada": "Every",
+  "seg": "s",
+  "cantidad": "Amount",
+  "cantidades": {
+   "0": "max",
+   "1": "×1",
+   "10": "×10"
+  },
+  "condicion": "Condition",
+  "compresion": {
+   "umbral": "On reaching the goal",
+   "esperar": "Wait longer"
+  },
+  "esperar": "Seconds to wait",
+  "infinito": {
+   "llegar": "As soon as you get there",
+   "multiplicar": "Multiply my Crystals",
+   "cristales": "At X Crystals"
+  },
+  "veces": "Times",
+  "entendido": {
+   "__fn": "e=>`= ${e}`"
+  },
+  "numeroMal": "Enter a number: 1e12, 1.5e30 or 1000000.",
+  "cristales": "Crystals",
+  "daria": {
+   "__fn": "e=>`Infinity gives ${e} now`"
+  },
+  "apenas": "Does Infinity as soon as you get there.",
+  "mejora": "With Break Infinity (Rupture lv1) it can wait until it multiplies your Crystals or gives X Crystals.",
+  "multiplicarNota": {
+   "__fn": "e=>`Goes Infinity when it would give ${e} times your current Crystals.`"
+  },
+  "reliquia": "Relic of each Infinity",
+  "bloqueado": {
+   "__fn": "e=>`With ${e} compressions or Memory lv1`"
+  },
+  "memoria": {
+   "__fn": "e=>`With Memory lv${e}`"
+  },
+  "regla": "Rule",
+  "deshielo": "With Thaw (Lattice, ring 3)",
+  "escarchaNota": {
+   "__fn": "e=>`Breaks it as soon as it reaches the Breaking point. Today it would give ${e}.`"
+  },
+  "deshieloFuego": "With Automatic Thaw (fire)",
+  "termostatoEnfria": "Cool when reaching",
+  "termostatoCalienta": "Heat below",
+  "delEquilibrio": "× equilibrium",
+  "termostatoNota": {
+   "__fn": "(e,t)=>`A cycle needs going above ${e} and below ${t}: wider gives more Quench but takes longer.`"
+  },
+  "escarchaMejorasNota": "Buys Continuous Crystallization, Radiance and Temper, cheapest first.",
+  "reliquiaFuego": "Fire Reliquary: each Infinity brings one relic of each type; they fuse and socket themselves.",
+  "memoriaEterna": "With Eternal Memory (fire)",
+  "fundicion": {
+   "llegar": "As soon as you get there",
+   "multiplicar": "Multiply my Embers"
+  },
+  "brasasX": "Embers ×",
+  "fundicionDaria": {
+   "__fn": "e=>`Smelting gives ${e} right now`"
+  },
+  "fundicionApenas": "Smelts as soon as you reach 1e308 total Crystals (outside a Defect).",
+  "fundicionMejora": "With Infinity Fusion it can wait to multiply your total Embers.",
+  "fundicionNota": {
+   "__fn": "e=>`Smelts when your total Embers would become ×${e}.`"
+  },
+  "fundiciones": {
+   "__fn": "e=>e===1?`Smelt once`:`Smelt ${e} times`"
+  }
+ },
+ "cristal": {
+  "cristales": "Crystals",
+  "porSegundo": {
+   "__fn": "e=>`+${e} per second`"
+  },
+  "porSegundoQue": "Temperature milestone: every second you gain the Crystals of your last Infinity.",
+  "esquirlas": "Shards",
+  "cuantasEsquirlas": {
+   "__fn": "e=>e===`1`?`1 Shard`:`${e} Shards`"
+  },
+  "escarcha": {
+   "cerrada": "Frost unlocks at the 1.1 milestone: Stratum 8 full and the first four Defects cleared.",
+   "vidrio": "There is no Frost in the Glass Defect: it doesn’t grow or boost.",
+   "total": {
+    "__fn": "(e,t,n)=>`Thickness ${e} of ${t} → each topple is worth ×${n}`"
+   },
+   "escena": "The Frost plate over the pile: it thickens on its own and breaks into hexagons.",
+   "espesor": "Thickness",
+   "porMinuto": {
+    "__fn": "e=>`+${e} per min`"
+   },
+   "aporte": "Adds",
+   "aporteQue": "Frost adds m × thickness to log₁₀ V. Since V is raised to Density, each topple is worth this much more.",
+   "aporteCuenta": {
+    "__fn": "(e,t,n,r)=>`10^(${e} × ${t} × Density ${n}) = ×${r}`"
+   },
+   "ruptura": "Breaking point",
+   "rupturaQue": "The Breaking point: the top thickness. Once there you can break it; if you don’t, it waits there and you lose nothing.",
+   "rupturaCuenta": {
+    "__fn": "(e,t)=>`P = ${e} · Threshold ×${t}`"
+   },
+   "crecimiento": "Growth",
+   "crecimientoQue": "How much it thickens per minute. Each factor multiplies it.",
+   "factores": {
+    "base": "Base",
+    "presion": "Pressure",
+    "crecimiento": "Growth",
+    "germen": "Seed",
+    "eco2": "Echo II",
+    "fatiga": "Fatigue",
+    "hieloYFuego": "Ice and Fire",
+    "templanza": "Temper",
+    "enfriando": "Cooling"
+   },
+   "barra": "Progress to the Breaking point",
+   "rompeEn": {
+    "__fn": "e=>`breaks in ~${e}`"
+   },
+   "lista": "Breaking point reached!",
+   "romper": "Break the Frost",
+   "romperDa": {
+    "__fn": "e=>`Gives ${e} and starts over`"
+   },
+   "sola": "Thaw breaks it when it gets there",
+   "ahora": {
+    "__fn": "e=>`Now: ${e}`"
+   },
+   "siguiente": {
+    "__fn": "e=>`Next: ${e}`"
+   },
+   "mejoras": {
+    "crecimiento": [
+     "Growth",
+     "Grows faster: reaches the Breaking point sooner so you break it more often.",
+     {
+      "__fn": "e=>`g ×${e}`"
+     },
+     {
+      "__fn": "e=>`g × ${e}^level`"
+     }
+    ],
+    "brillo": [
+     "Shine",
+     "Each order of thickness multiplies production more while it grows.",
+     {
+      "__fn": "e=>`m = ${e}`"
+     },
+     {
+      "__fn": "e=>`m × ${e}^level`"
+     }
+    ],
+    "umbral": [
+     "Threshold",
+     "Raises the Breaking point: takes longer to get there, but adds more and gives more Shards.",
+     {
+      "__fn": "e=>`P = ${e}`"
+     },
+     {
+      "__fn": "e=>`P × ${e}^level`"
+     }
+    ]
+   },
+   "nv": {
+    "__fn": "e=>`lv ${e}`"
+   },
+   "que": "It grows on its own up to its Breaking point and, while it grows, multiplies production. Once there, break it: it gives Shards and starts over (if not, it waits at the top and you lose nothing). With Shards: Growth gets there sooner, Shine multiplies more and Threshold raises the top.",
+   "eterna": {
+    "total": {
+     "__fn": "(e,t)=>`Eternal Frost: thickness ${e}, multiplies production ×${t}`"
+    },
+    "ruptura": "Temper",
+    "rupturaQue": {
+     "__fn": "e=>`Past this thickness Eternal Frost keeps growing, but slower and slower: × (P / thickness)^${e}.`"
+    },
+    "esquirlas": "Shards per second",
+    "esquirlasQue": "Eternal Frost never breaks: it gives Shards all the time, more the thicker it is.",
+    "esquirlasCuenta": {
+     "__fn": "(e,t,n,r,i,a)=>`${e} × (${t} / ${n})^${r} × Geode ${i} × Engine ${a}`"
+    },
+    "porSegundo": {
+     "__fn": "e=>`+${e} per s`"
+    },
+    "sigue": "It never breaks: it keeps growing between Smeltings too.",
+    "frena": {
+     "__fn": "e=>`Past Temper: grows ×${e} slower`"
+    },
+    "mejoras": {
+     "crecimiento": [
+      "Continuous Crystallization",
+      "Grows faster, with no cap.",
+      {
+       "__fn": "e=>`g ×${e}`"
+      },
+      {
+       "__fn": "e=>`g × ${e}^level`"
+      }
+     ],
+     "brillo": [
+      "Radiance",
+      "Each order of thickness multiplies production more.",
+      {
+       "__fn": "e=>`m = ${e}`"
+      },
+      {
+       "__fn": "e=>`m × ${e}^level`"
+      }
+     ],
+     "umbral": [
+      "Temper",
+      "Raises the thickness where Eternal Frost starts growing slower.",
+      {
+       "__fn": "e=>`P = ${e}`"
+      },
+      {
+       "__fn": "e=>`P × ${e}^level`"
+      }
+     ]
+    },
+    "que": "Eternal Frost never breaks: it always grows (slower past Temper), multiplies production and gives Shards per second. Its upgrades are permanent."
+   },
+   "fuego": {
+    "geoda": [
+     "Geode",
+     {
+      "__fn": "e=>`Eternal Frost Shards per second ×${e} per level. Paid with Embers, forever.`"
+     },
+     {
+      "__fn": "e=>`Shards/s ×${e}`"
+     }
+    ]
+   },
+   "tenesBrasas": {
+    "__fn": "e=>`You have ${e} Embers.`"
+   },
+   "refrigerante": "Coolant",
+   "refrigeranteQue": {
+    "__fn": "(e,t)=>`Cooling lowers the Temperature faster: ×(1 + ${e} × level).${t} Paid with Shards, permanent.`"
+   },
+   "refrigeranteGratis": {
+    "__fn": "e=>` Fire Thaw adds ${e} free levels.`"
+   },
+   "refrigeranteEfecto": {
+    "__fn": "e=>`Cool ×${e}`"
+   }
+  },
+  "totales": "Total Crystals",
+  "sistemas": "Crystallization systems",
+  "pantallas": {
+   "red": "Lattice",
+   "estratos": "Strata",
+   "defectos": "Defects",
+   "escarcha": "Frost",
+   "relicario": "Reliquary"
+  },
+  "vacia": "Nothing here yet.",
+  "ganados": {
+   "__fn": "e=>e===`1`?`+1 Crystal`:`+${e} Crystals`"
+  },
+  "ganadosVarios": {
+   "__fn": "(e,t)=>`+${e} Crystals in ${t} Infinities`"
+  },
+  "topada": "Avalancha was updated. Your save reached the Layer 1 limit (1e308 Crystals): it stays at the cap, ready for Layer 2.",
+  "alInfinito": {
+   "__fn": "(e,t)=>`Crystals from Infinity: ${e} (${t}/min)`"
+  },
+  "intro": [
+   "The pile reached Infinity and crystallized.",
+   "Every Infinity gives you Crystals, and this is where you spend them.",
+   "The Sand starts over, and it gets faster every time."
+  ],
+  "seguir": "Continue",
+  "relicario": {
+   "que": "Only socketed relics have an effect. Every three of a kind fuse into one of the next color.",
+   "tipos": {
+    "cauce": [
+     "Channel",
+     {
+      "__fn": "e=>`Color value ^${Dm(1+e)}`"
+     }
+    ],
+    "cascada": [
+     "Cascade",
+     {
+      "__fn": "e=>`Cascade exponent c +${Dm(e)}`"
+     }
+    ],
+    "mutaciones": [
+     "Mutations",
+     {
+      "__fn": "e=>`Flow and Colors Mutations ^${Dm(1+e)}`"
+     }
+    ]
+   },
+   "grado": {
+    "__fn": "(e,t)=>t?`${e} +${t}`:e"
+   },
+   "elegir": "Choose what your relic does",
+   "elegirQue": "It holds this Infinity’s pile. It starts out Amber; three of a kind fuse into a Coral.",
+   "deDos": {
+    "__fn": "e=>`Relic ${e} of 2`"
+   },
+   "lasDos": "Both of the same type",
+   "ganadas": {
+    "__fn": "e=>`Relics: ${e}`"
+   },
+   "faltan": {
+    "__fn": "e=>e===1?`This one fuses three → Coral`:`${e} more to the next fusion`"
+   },
+   "llenoPop": "Inventory full: this relic will wait aside until you fuse and make room. It is not lost.",
+   "esperando": {
+    "__fn": "e=>`${e===1?`One relic is`:`${e} relics are`} waiting for room: fuse to move ${e===1?`it`:`them`} into the inventory.`"
+   },
+   "notaAuto": {
+    "__fn": "(e,t)=>`Auto Infinity picked a ${e} relic using the “${t}” rule.`"
+   },
+   "configurar": "Configure",
+   "entendido": "Got it",
+   "espera": "The next relic comes with the next Infinity.",
+   "ambar": {
+    "__fn": "e=>`${e} of 3 Amber to fuse`"
+   },
+   "inventario": "Inventory",
+   "inventarioVacio": "Every Infinity leaves you a relic with its pile.",
+   "ocupados": {
+    "__fn": "(e,t)=>`${e}/${t}`"
+   },
+   "lleno": "Inventory full: new relics wait aside until you fuse to make room. With Sockets II they fuse on their own.",
+   "fusionar": "Fuse",
+   "fusionarTodo": "Fuse all",
+   "pulir": {
+    "__fn": "e=>`Polish → ${e}`"
+   },
+   "disolver": "Dissolve",
+   "disolverSeguro": "Dissolve? Tap again",
+   "disolverQue": "Dissolve: the relic disappears and frees its slot. With Frost open it gives Shards (a tenth of what polishing it costs).",
+   "llenoAuto": {
+    "__fn": "e=>`Inventory full: the rule picked ${e} to fuse and make room`"
+   },
+   "pulidoQue": "Polish: spend Shards and the relic goes up one color without fusing.",
+   "fusion": {
+    "__fn": "e=>`3 of a kind → 1 ${e}`"
+   },
+   "deInfinito": {
+    "__fn": "e=>e?`Pile of Infinity ${e}`:`From before the inventory`"
+   },
+   "engarces": "Sockets",
+   "vacio": "Empty socket",
+   "comoEngarzar": "Drag a relic to a socket, or tap it and tap the socket. Drag one onto an equal one to fuse.",
+   "puesta": "Socketed",
+   "suelta": "Not socketed: no effect",
+   "total": "Socketed total",
+   "nada": "Nothing socketed: relics have no effect.",
+   "engarzar": {
+    "__fn": "e=>`Socket ${e}`"
+   },
+   "resumen": {
+    "titulo": "Socketed",
+    "solas": {
+     "__fn": "e=>`${e===1?`One relic kept`:`${e} relics kept`}: they fuse and the best ones socket themselves.`"
+    },
+    "esperan": {
+     "__fn": "e=>`${e===1?`One waits`:`${e} wait`} for room.`"
+    },
+    "multiplica": "What multiplies them",
+    "base": "The socketed relics",
+    "recocido": {
+     "__fn": "e=>`Annealing lv ${e} · Kiln`"
+    },
+    "temple": {
+     "__fn": "e=>`Quench ${e} · Engine`"
+    },
+    "sector": "Reliquary · Engine",
+    "lava": "Lava Setting: +1 level",
+    "fuegoX": "Fire Reliquary · Lattice",
+    "inventario": "Inventory",
+    "inventarioQue": {
+     "__fn": "(e,t)=>`${e} of ${t}: three alike fuse into one of the next color`"
+    },
+    "total": "What reaches the Sand",
+    "enTotal": "In total",
+    "nivel": {
+     "__fn": "e=>`level ${e+1}`"
+    }
+   },
+   "quitar": {
+    "__fn": "e=>`Remove ${e}`"
+   },
+   "pieza": {
+    "__fn": "(e,t)=>`${t} ${e}`"
+   },
+   "regla": {
+    "titulo": "Automatic choice",
+    "nota": "If you don’t choose within 30 s, or during auto-Infinity.",
+    "modos": {
+     "completar": "Complete fusions",
+     "fijo": "Fixed type",
+     "rotar": "Rotate",
+     "subir": "Raise the lowest",
+     "prioridad": "Priority"
+    },
+    "orden": "Order",
+    "subir": {
+     "__fn": "e=>`Move ${e} up`"
+    },
+    "fusionar": "Fuse automatically (with Sockets II)",
+    "equipar": "Always socket the best"
+   },
+   "hay": "A relic is waiting for you to pick it",
+   "fuego": "Fire Reliquary: one relic of each type arrives every few seconds. They fuse on their own and the best of each type is socketed.",
+   "todoAuto": "All automatic"
+  },
+  "defectos": {
+   "que": "A Defect is an Infinity with a broken rule. Entering leaves your current run with no Crystals. Reach the goal and you get that Infinity’s Crystals, a relic and the reward forever. You can quit any time, with no penalty.",
+   "nombres": {
+    "vacancia": "Vacancy",
+    "dislocacion": "Dislocation",
+    "macla": "Twin",
+    "impureza": "Impurity",
+    "fatiga": "Fatigue",
+    "frontera": "Boundary",
+    "inclusion": "Inclusion",
+    "vidrio": "Glass"
+   },
+   "cristal": {
+    "vacancia": "An atom is missing from the lattice",
+    "dislocacion": "Half the lattice slipped",
+    "macla": "The lattice mirrors across a plane",
+    "impureza": "An atom that doesn’t belong",
+    "fatiga": "The lattice tires from bearing load",
+    "frontera": "Two grains that don’t fit",
+    "inclusion": "A bubble trapped inside",
+    "vidrio": "No lattice: atoms without order"
+   },
+   "regla": {
+    "vacancia": {
+     "__fn": "e=>e<=1?`Violet can be bought, but it doesn’t multiply.`:e>=4?`Colors can be bought, but none of them multiply.`:`The ${e} most expensive colors can be bought, but they don’t multiply.`"
+    },
+    "dislocacion": {
+     "__fn": "e=>`The Cascade doesn’t work and Pressure is worth ×${Em(e)}.`"
+    },
+    "macla": {
+     "__fn": "e=>`No Mutations, and Density is worth ×${Em(e)}.`"
+    },
+    "impureza": {
+     "__fn": "(e,t=.5)=>`Topples per grain are capped at 1e${e} and colors are worth ${t===.5?`half (^0.5)`:`^${Dm(t)}`}.`"
+    },
+    "fatiga": {
+     "__fn": "e=>`Production is divided by 10 every ${Em(e/60)} min of the run. Compressing resets the clock.`"
+    },
+    "frontera": {
+     "__fn": "e=>`Density is 1.`"
+    },
+    "inclusion": {
+     "__fn": "e=>`Strata Pressure doesn’t work. Frost and Echo carry you.`"
+    },
+    "vidrio": {
+     "__fn": "e=>`No Reliquary, no Echo, no Frost, frozen strata and no Crystal bonuses. Only the Lattice is left.`"
+    }
+   },
+   "recompensa": {
+    "vacancia": {
+     "__fn": "(e,t)=>`Each color milestone ×${Em(e)} → ×${Em(t)}`"
+    },
+    "dislocacion": {
+     "__fn": "(e,t)=>`Each ring ×${Em(e)} → ×${Em(t)}`"
+    },
+    "macla": {
+     "__fn": "(e,t)=>`Cheaper colors: their quadratic term ×${Em(t)}`"
+    },
+    "impureza": {
+     "__fn": "(e,t)=>`Cascade: +${Em(t)} to c`"
+    },
+    "fatiga": {
+     "__fn": "(e,t)=>`Frost grows ×${Em(t)}`"
+    },
+    "frontera": {
+     "__fn": "(e,t)=>`Density +${Em(t)}`"
+    },
+    "inclusion": {
+     "__fn": "(e,t)=>`Frost Breaking point ×${Em(t)}`"
+    },
+    "vidrio": {
+     "__fn": "(e,t)=>`Crystals ×${Em(10**t)}`"
+    }
+   },
+   "rotulos": {
+    "regla": "Rule",
+    "meta": "Goal",
+    "requisito": "Requirement",
+    "recompensa": "Reward",
+    "cambia": "What changes now"
+   },
+   "meta": {
+    "__fn": "e=>`1e${e} Energy`"
+   },
+   "requisito": {
+    "__fn": "(e,t,n,r)=>`${e?`Defects II`:`Defects`} lv${t} in the Lattice`+(n?` and ${n} open strata`:``)+(r?` and 1e${r} total Crystals`:``)"
+   },
+   "falta": {
+    "hecho": "Cleared: the reward is yours.",
+    "otro": "Another Defect is in progress.",
+    "anterior": {
+     "__fn": "e=>`Clear ${e} first.`"
+    },
+    "red": {
+     "__fn": "(e,t)=>`Needs the ${e?`Defects II`:`Defects`} node at lv${t}.`"
+    },
+    "estratos": {
+     "__fn": "(e,t)=>`Needs ${e} open strata (you have ${t}).`"
+    },
+    "cristales": {
+     "__fn": "(e,t)=>`Needs 1e${e} total Crystals (you have ${t}).`"
+    }
+   },
+   "entrar": "Enter",
+   "entrarQue": "Leaves this run with no Crystals.",
+   "abandonar": "Quit",
+   "abandonarQue": "No penalty: you go back to a normal run.",
+   "superado": "Cleared",
+   "enCurso": "In progress",
+   "cerrado": "Locked",
+   "volver": {
+    "__fn": "(e,t)=>`Next time, come back with ${e} total Crystals (you have ${t}).`"
+   },
+   "enArena": {
+    "__fn": "e=>`Defect · ${e}`"
+   },
+   "entrado": {
+    "__fn": "e=>`You entered ${e}`"
+   },
+   "abandonado": {
+    "__fn": "e=>`You quit ${e}`"
+   },
+   "ganado": {
+    "__fn": "(e,t)=>`${e} cleared · ${t}`"
+   },
+   "mult": {
+    "violeta": "Violet",
+    "cascada": "Cascade",
+    "presion": "Pressure",
+    "densidad": "Density",
+    "mutaciones": "Mutations",
+    "derrumbes": "Topples per grain",
+    "colores": "Colors",
+    "fatiga": "Production",
+    "reloj": "÷10 in",
+    "escarcha": "Frost",
+    "eco": "Echo",
+    "reliquias": "Relics"
+   },
+   "fuera": {
+    "__fn": "e=>`outside ${e}`"
+   },
+   "emblema": {
+    "__fn": "(e,t)=>`${e}: ${t}`"
+   },
+   "lista": "The four Defects, in order",
+   "carga": {
+    "__fn": "(e,t)=>`Tier ${e} of ${t}`"
+   },
+   "cargas": {
+    "__fn": "(e,t)=>`${e} of ${t} tiers cleared`"
+   },
+   "porCarga": {
+    "__fn": "(e,t)=>`Once: +${e} Embers and M_B ×${Dm(t)} forever`"
+   },
+   "combinada": {
+    "__fn": "(e,t)=>`Combined with ${e}: ${t}`"
+   },
+   "fundida": {
+    "sin_enfriar": "Molten: you can’t Cool.",
+    "siempre_frio": "Molten: always cooling, you can’t Heat.",
+    "sin_calor_pila": "Molten: avalanches give no heat.",
+    "horno_apagado": "Molten: Temperature doesn’t multiply production."
+   },
+   "premioOptica": {
+    "__fn": "e=>`Forever: ${e} +1 level`"
+   },
+   "premioCiclo": {
+    "temple_x": {
+     "__fn": "e=>`Forever: Temper per cycle ×${Em(e)}`"
+    },
+    "teq_K": {
+     "__fn": "e=>`Forever: equilibrium Temperature +${Em(e)} K`"
+    },
+    "refrig": {
+     "__fn": "e=>`Forever: +${Em(e)} Coolant levels`"
+    },
+    "calor_x": {
+     "__fn": "e=>`Forever: pile heat ×${Em(e)}`"
+    }
+   },
+   "cargaGanada": {
+    "__fn": "(e,t,n)=>`${e}: tier ${t} cleared · +${n} Embers`"
+   },
+   "grupos": [
+    "Defects",
+    "Defects II"
+   ]
+  },
+  "estratos": {
+   "cerrado": "The Strata are what take you beyond Infinity. Unlock them with the Strata node in the Lattice (requires Break Infinity).",
+   "que": "Sand draining from the pile fills stratum 1, and each stratum feeds the one below. The fuller and deeper they are, the more Pressure. They are kept through Infinity.",
+   "total": {
+    "__fn": "(e,t,n)=>`Pressure ${e} → each topple is worth ×10^(${e} × Density ${t}) = ×${n}`"
+   },
+   "velocidad": "Local speed",
+   "velocidadQue": "How much this stratum’s grains multiply per minute. Each factor speeds up the filling.",
+   "aporteQue": "What this stratum adds to Pressure. Since Pressure is raised to Density, each topple is worth this much more.",
+   "aporteCuenta": {
+    "__fn": "(e,t,n)=>`10^(${e} × Density ${t}) = ×${n}`"
+   },
+   "estrato": {
+    "__fn": "e=>`Stratum ${e}`"
+   },
+   "granos": "Grains",
+   "ritmo": {
+    "__fn": "e=>`×${e} per minute`"
+   },
+   "tope": "Held back by the one above",
+   "aporte": "Adds to Pressure",
+   "abrir": "Open",
+   "sinAbrir": "Closed",
+   "bajar": "↓ Strata",
+   "escena": "The strata, top to bottom. Tap one to see it, or use the arrows.",
+   "roca": {
+    "__fn": "(e,t)=>`Stratum ${e} · ${t}`"
+   },
+   "permEfecto": {
+    "__fn": "(e,t)=>`×${e} → ×${t} flow`"
+   },
+   "presEfecto": {
+    "__fn": "(e,t)=>`×${e} → ×${t} weight`"
+   },
+   "arriba": "Stratum above",
+   "abajo": "Stratum below",
+   "perm": "Permeability",
+   "pres": "Pressure",
+   "nv": {
+    "__fn": "e=>`lv ${e}`"
+   },
+   "permQue": {
+    "__fn": "e=>`Flow in this stratum × (1 + ${e} × level).`"
+   },
+   "presQue": {
+    "__fn": "e=>`Weight of this stratum in Pressure × (1 + ${e} × level).`"
+   }
+  },
+  "red": {
+   "que": "Each node has four levels: Amber, Coral, Jade and Violet. Its first level topples the sand and opens its neighbors.",
+   "nivel": {
+    "__fn": "e=>`Level ${e} of 4`"
+   },
+   "costo": {
+    "__fn": "e=>e===`1`?`Costs 1 Crystal`:`Costs ${e} Crystals`"
+   },
+   "sinComprar": "Not bought",
+   "completo": "Complete",
+   "ahora": {
+    "__fn": "e=>`Now: ${e}`"
+   },
+   "comprar": {
+    "__fn": "e=>`Buy level ${e}`"
+   },
+   "escena": "The Lattice: each node is a sandpile. Pick one to see it on the card; scroll or pinch to zoom and drag to pan.",
+   "bajoHielo": "Under the ice",
+   "sorpresa": "What it does is revealed when it opens.",
+   "zoom": "Lattice zoom",
+   "zoomPista": "Lattice zoom: scroll or pinch; drag to pan. Double-click: fit.",
+   "nv": {
+    "__fn": "(e,t)=>t?`Lv ${e} · ${t}`:`Not bought`"
+   },
+   "ahoraRotulo": "Now:",
+   "siguienteRotulo": "Next:",
+   "nivel1": "With level 1:",
+   "verNivel": {
+    "__fn": "(e,t)=>`See what level ${e} gives (${t})`"
+   },
+   "enNivel": {
+    "__fn": "(e,t)=>`At level ${e} · ${t}`"
+   },
+   "cerrado": "Unlocks once a neighbor closer to Memory has level 1.",
+   "hielo": "Under the ice: unlocks with the Frost.",
+   "requiere": "Unlocks with Break Infinity (Rupture lv1), which lets you go beyond Infinity.",
+   "nodos": {
+    "memoria": [
+     "Memory",
+     "Mem",
+     {
+      "__fn": "(e,t)=>`${[`Autobuyers and auto-Compression from the start`,`Auto-Cascade`,`Auto-Mutations`,`Auto-Infinity`].slice(0,t).join(` · `)}. Keeps ${e.conservar_compresiones} compressions.`"
+     }
+    ],
+    "eco": [
+     "Echo",
+     "Echo",
+     {
+      "__fn": "e=>`Each order of magnitude of your total Crystals multiplies topple value by 10^${Em(e.p)}`"
+     }
+    ],
+    "sedimentacion": [
+     "Sedimen­tation",
+     "Sed",
+     {
+      "__fn": "(e,t)=>`Compression no longer resets ${[`the Flow`,`the Flow or the colors`,`the Flow, the colors or the Cascade`][Math.min(t,3)-1]}${t>=4?`, and Infinity no longer resets the Mutations`:``}`"
+     }
+    ],
+    "estratos": [
+     "Strata",
+     "Str",
+     {
+      "__fn": "(e,t)=>t<=1?`Opens the Strata, which take you beyond Infinity: eight piles under the main one that fill by themselves and multiply everything`:`Strata fill ${Em(e.flujo_x)} times faster`"
+     }
+    ],
+    "defectos": [
+     "Defects",
+     "Def",
+     {
+      "__fn": "(e,t)=>`Opens ${[`Vacancy`,`Dislocation`,`Twin`,`Impurity`].slice(0,t).join(`, `)}`"
+     }
+    ],
+    "ruptura": [
+     "Rupture",
+     "Rup",
+     {
+      "__fn": "e=>`Energy goes past 1e308 and Crystals grow with how far you pass it${e.cristales_log10?`; each Infinity gives ${Em(10**e.cristales_log10)} times more`:`. Opens the Strata; past 1e308 Sand upgrades get pricier`}`"
+     }
+    ],
+    "compactacion": [
+     "Compac­tion",
+     "Comp",
+     {
+      "__fn": "e=>`Every topple weighs more: Density goes up by ${Em(e.densidad)}`"
+     }
+    ],
+    "presion": [
+     "Pressure",
+     "Pres",
+     {
+      "__fn": "e=>`Strata Pressure is worth ${Em(e.w_x)} times more`"
+     }
+    ],
+    "engarces": [
+     "Sockets",
+     "Sock",
+     {
+      "__fn": "e=>`You can socket ${e.espacios} relics at once${e.reliquias_por_infinito>=3?` and each Infinity gives you one relic of each type`:e.reliquias_por_infinito>1?` and you pick ${e.reliquias_por_infinito} relics per Infinity`:``}`"
+     }
+    ],
+    "cascada_plus": [
+     "Cascade+",
+     "Cas+",
+     {
+      "__fn": "e=>`The Cascade can go ${e.nivel_max_extra} levels higher`"
+     }
+    ],
+    "mutacion_plus": [
+     "Mutation+",
+     "Mut+",
+     {
+      "__fn": "e=>`Each Mutation can go ${e.nivel_max_extra} levels higher`"
+     }
+    ],
+    "inercia": [
+     "Inertia",
+     "Inr",
+     {
+      "__fn": "e=>`During each Infinity the strata speed up until they fill ${Em(e.impulso_x)} times faster at 10 minutes`"
+     }
+    ],
+    "cristalografia": [
+     "Crystallo­graphy",
+     "Cry",
+     {
+      "__fn": "e=>`Each Infinity gives ${Em(10**e.cristales_log10)} times more Crystals`"
+     }
+    ],
+    "eco2": [
+     "Echo II",
+     "Echo2",
+     {
+      "__fn": "e=>`The more Crystals you have gathered, the faster Frost grows: × (1 + ${Dm(e.escarcha_eco)} per order of your total Crystals)`"
+     }
+    ],
+    "defectos2": [
+     "Defects II",
+     "Def2",
+     {
+      "__fn": "(e,t)=>`Opens ${[`Fatigue`,`Boundary`,`Inclusion`,`Glass`].slice(0,t).join(`, `)}`"
+     }
+    ],
+    "germen": [
+     "Seed",
+     "Seed",
+     {
+      "__fn": "e=>`Frost grows ${Em(e.escarcha_g_x)} times faster`"
+     }
+    ],
+    "frio": [
+     "Cold",
+     "Cold",
+     {
+      "__fn": "e=>`Frost Breaking point goes up ×${Em(e.escarcha_P_x)}`"
+     }
+    ],
+    "compactacion2": [
+     "Compac­tion II",
+     "Comp2",
+     {
+      "__fn": "e=>`Every 1,000 rings on the pile add ${Em(e.densidad_por_anillo*1e3)} Density for the run`"
+     }
+    ],
+    "sedimento2": [
+     "Sediment II",
+     "Sed2",
+     {
+      "__fn": "e=>`Deep strata weigh more: each one's weight grows as its depth to the power of ${Em(e.exp_profundidad)}`"
+     }
+    ],
+    "capilaridad": [
+     "Capil­larity",
+     "Cap",
+     {
+      "__fn": "e=>`Strata fill higher: each one can sit just ×10^${Em(e.separacion)} below the one above`"
+     }
+    ],
+    "abismo": [
+     "Abyss",
+     "Abys",
+     {
+      "__fn": "e=>`Each stratum filled to its cap weighs ${Em(e.lleno_x)} times more in the Pressure`"
+     }
+    ],
+    "engarces2": [
+     "Sockets II",
+     "Sock2",
+     {
+      "__fn": "e=>`Matching relics fuse by themselves, you get ${e.espacios} slots and Polish is cheaper`"
+     }
+    ],
+    "cristalografia2": [
+     "Crystallo­graphy II",
+     "Cry2",
+     {
+      "__fn": "e=>`Each completed Defect multiplies the Crystals of every Infinity by ${Em(10**e.cristales_log10_por_defecto)}`"
+     }
+    ],
+    "deshielo": [
+     "Thaw",
+     "Thaw",
+     {
+      "__fn": "e=>`Frost breaks by itself at the Breaking point and gives ${e.esquirlas_x} times more Shards`"
+     }
+    ],
+    "ruptura2": [
+     "Rupture II",
+     "Rup2",
+     {
+      "__fn": "e=>`Going past Infinity pays more: each ×10 Crystals needs ${e.Q_resta} fewer orders of Energy`"
+     }
+    ]
+   }
+  }
+ },
+ "resumen": {
+  "subtitulo": "Layer 1 complete",
+  "tiempo": "Time played",
+  "infinitos": "Infinities",
+  "defectos": "Defects",
+  "avalancha": "Biggest avalanche",
+  "reliquia": "Best relic",
+  "descargar": "Download image",
+  "archivo": "avalancha-layer1.png",
+  "alt": "Summary of your run with a snapshot of your pile",
+  "capa2": {
+   "subtitulo": "Layer 2 complete",
+   "fundiciones": "Smeltings",
+   "temperatura": "Peak temperature",
+   "vidrio": "Glass",
+   "archivo": "avalancha-layer2.png",
+   "alt": "Summary of Layer 2 with a snapshot of your pile as plasma"
+  }
+ },
+ "comunidad": {
+  "discord": "Discord",
+  "itch": "itch.io",
+  "titulo": "Thanks for playing!",
+  "texto": "Join the Discord and follow us on itch.io: it helps us a ton to keep making the game.",
+  "cerrar": "Close"
+ },
+ "ausencia": {
+  "calculando": "Working out what happened while you were away…",
+  "titulo": "While you were away",
+  "fuera": {
+   "__fn": "e=>{let t=Math.floor(e/86400);return t>=1?`${km(t)} ${Am(t,`day`,`days`)}`:e<60?`${Math.ceil(e)}s`:e<3600?`${Math.floor(e/60)}m`:`${Math.floor(e/3600)}h ${Math.floor(e%3600/60)}m`}"
+  },
+  "tiempo": {
+   "__fn": "(e,t)=>`You were away ${e} · it counts as ${t} of play`"
+  },
+  "regla": {
+   "__fn": "(e,t)=>`Offline counts up to ${e}h, at ×${t}, with no Infinities`"
+  },
+  "defecto": "Inside a Defect, time away does not advance anything",
+  "energia": "Energy",
+  "compresiones": {
+   "__fn": "e=>`${km(e)} ${Am(e,`compression`,`compressions`)}`"
+  },
+  "seguir": "Continue",
+  "sinInfinito": "No Infinities offline: Energy waits for you at the threshold",
+  "estratos": "Strata",
+  "estrato": {
+   "__fn": "e=>`S${e}`"
+  },
+  "crecio": {
+   "__fn": "e=>`×10^${e}`"
+  },
+  "escarcha": {
+   "__fn": "e=>`Frost: thickness +${e}`"
+  }
+ },
+ "zoom": {
+  "nombre": "Pile zoom",
+  "pista": "Pile zoom. Double-click: fit the whole pile."
+ },
+ "sinWebGL": "This browser can't draw the pile (WebGL2 is missing). The game still runs: try another browser or turn on hardware acceleration.",
+ "secreto": "???",
+ "sinGuardar": "Couldn't save. Export your game from Settings.",
+ "otraPestana": {
+  "titulo": "The game is open in another tab",
+  "texto": "To keep your save safe, only one tab plays and saves.",
+  "jugarAca": "Play in this tab"
+ },
+ "guardadoRoto": {
+  "titulo": "We couldn't load your save",
+  "texto": "The save is corrupted. A backup copy stays in this browser and we won't delete it.",
+  "empezar": "Start over",
+  "copiar": "Copy the damaged save",
+  "copiado": "Copied. Keep it somewhere before starting over.",
+  "copiaAMano": "Couldn't copy it automatically: select the text and copy it."
+ },
+ "menu": {
+  "abrir": "Settings",
+  "estadisticas": "Stats",
+  "cerrar": "Close",
+  "pestanas": {
+   "estadisticas": "Stats",
+   "logros": "Achievements",
+   "ajustes": "Settings"
+  },
+  "logros": "Achievements",
+  "guardarImagen": "Save image",
+  "ayuda": "Help"
+ },
+ "foto": {
+  "guardada": "Image saved",
+  "mandala": "Save your mandala",
+  "pie": {
+   "__fn": "(e,t,n)=>`Energy ${e}  ·  Density ^${t}  ·  ${n}`"
+  }
+ },
+ "estadisticas": {
+  "titulo": "Stats",
+  "pestanas": {
+   "produccion": "Production",
+   "valor": "Value",
+   "corridas": "Runs",
+   "avalanchas": "Avalanches",
+   "general": "General"
+  },
+  "valorV": {
+   "titulo": "Each topple is worth",
+   "ayuda": "How many orders of magnitude (log₁₀) each source adds to the value V of a topple. Then Density raises it all to ^D.",
+   "fuentes": {
+    "colores": "Colors",
+    "anillos": "Rings",
+    "cascada": "Cascade",
+    "mutaciones": "Mutations",
+    "presion": "Pressure (Strata)",
+    "eco": "Echo",
+    "escarcha": "Frost",
+    "reliquias": "Socketed relics",
+    "defectos": "Defects"
+   },
+   "reliquias": {
+    "cauce": "Channel (to colors)",
+    "cascada": "Cascade (to c)",
+    "mutaciones": "Mutations (to Colors)"
+   }
+  },
+  "energiaPorSegundo": "Energy per second",
+  "ayudaBarra": "Each factor takes up bar space by its orders of magnitude (log10).",
+  "factores": {
+   "caudal": "Flow",
+   "derrumbes": "Topples per grain",
+   "ambar": "Amber",
+   "coral": "Coral",
+   "jade": "Jade",
+   "violeta": "Violet",
+   "anillos": "Rings",
+   "cascada": "Cascade",
+   "mutaciones": "Mutations",
+   "presion": "Pressure",
+   "densidad": "Density",
+   "escarcha": "Frost"
+  },
+  "partes": {
+   "base": {
+    "__fn": "()=>`Base grains per second`"
+   },
+   "niveles": {
+    "__fn": "e=>`${e} ${Am(e,`level`,`levels`)}`"
+   },
+   "hitos": {
+    "__fn": "e=>`${e} ${Am(e,`milestone`,`milestones`)} ×4`"
+   },
+   "k": {
+    "__fn": "()=>`Topples per grain in the pile (K)`"
+   },
+   "granos": {
+    "__fn": "()=>`Grains in the pile (G)`"
+   },
+   "cantidad": {
+    "__fn": "e=>`${e} ${Am(e,`ring`,`rings`)}`"
+   },
+   "expansion": {
+    "__fn": "e=>`Expansion Mutation, level ${e}`"
+   },
+   "c": {
+    "__fn": "e=>`Cascade strength: c = ${e}`"
+   },
+   "mutCaudal": {
+    "__fn": "e=>`Flow ×3, level ${e}`"
+   },
+   "mutColores": {
+    "__fn": "e=>`Colors ×10, level ${e}`"
+   },
+   "escarchaAporte": {
+    "__fn": "e=>`Thickness ${e} × m`"
+   },
+   "exponente": {
+    "__fn": "e=>`The ^${e} exponent on each topple's value`"
+   }
+  },
+  "expandir": {
+   "__fn": "e=>`Show the parts of ${e}`"
+  },
+  "numero": "Run",
+  "duracion": "Time",
+  "energia": "Energy",
+  "densidad": "Density",
+  "porMinuto": "Energy/min",
+  "masRapida": "fastest",
+  "sinCorridas": "You haven't compressed yet. Your last 10 runs will show up here.",
+  "ultimas": {
+   "__fn": "e=>e===1?`Last compression`:`Last ${e} compressions`"
+  },
+  "leyPotencias": "Most are tiny; a few are huge. That's the sandpile's power law.",
+  "ejeTamano": "topples per avalanche",
+  "ejeCantidad": "avalanches",
+  "pendiente": {
+   "__fn": "e=>`slope ${e}`"
+  },
+  "sinAvalanchas": "No avalanches yet.",
+  "record": "Record avalanche",
+  "mayorCorrida": "Biggest this run",
+  "contadas": "Avalanches counted",
+  "derrumbesPila": "Topples in the pile",
+  "tiempoTotal": "Play time",
+  "tiempoCorrida": "This run",
+  "partida": "Since the game started",
+  "mejorCorrida": "Fastest run",
+  "granosTotales": "Grains dropped",
+  "derrumbesTotales": "Topples",
+  "compresiones": "Compressions",
+  "graficoEnergia": "Energy over time",
+  "ninguna": "—",
+  "derrumbes": "topples"
+ },
+ "logros": {
+  "deTotal": {
+   "__fn": "e=>`of ${e}`"
+  },
+  "titulo": "Achievements",
+  "capas": {
+   "pila": "Sand",
+   "cristalizacion": "Crystallization",
+   "fuego": "Fire",
+   "secretos": "Secrets"
+  },
+  "bloqueada": {
+   "cristalizacion": "Reach Infinity",
+   "fuego": "Smelt for the first time"
+  },
+  "porCapa": "Layers",
+  "cuenta": {
+   "__fn": "(e,t)=>`${e} / ${t}`"
+  },
+  "volver": "Back to the pile",
+  "conseguido": "Unlocked",
+  "pendiente": "Locked",
+  "nuevo": "Achievement unlocked",
+  "recompensa": {
+   "paleta": "Palette",
+   "efecto": "Effect",
+   "marco": "Frame",
+   "fondo": "Background",
+   "red": "Lattice",
+   "especial": "Special"
+  },
+  "lista": {
+   "derrumbe": [
+    "First topple",
+    {
+     "__fn": "()=>`A cell reaches 4 grains and topples.`"
+    }
+   ],
+   "granos": [
+    {
+     "__fn": "e=>`${e} grains`"
+    },
+    {
+     "__fn": "e=>`Have ${e} grains in the pile.`"
+    }
+   ],
+   "avalancha": [
+    {
+     "__fn": "e=>`Avalanche of ${e}`"
+    },
+    {
+     "__fn": "e=>`An avalanche of ${e} topples.`"
+    }
+   ],
+   "colores": [
+    "All four colors",
+    {
+     "__fn": "()=>`Amber, Coral, Jade and Violet, all at level 1 or higher.`"
+    }
+   ],
+   "hito": [
+    "First ×4",
+    {
+     "__fn": "e=>`Get a color to level ${e}.`"
+    }
+   ],
+   "anillo": [
+    {
+     "__fn": "e=>`Ring ${e}`"
+    },
+    {
+     "__fn": "e=>`Reach ${e} rings in one run.`"
+    }
+   ],
+   "compresion": [
+    "First Compression",
+    {
+     "__fn": "()=>`Compress the pile for the first time.`"
+    }
+   ],
+   "sinAmbar": [
+    "No Amber",
+    {
+     "__fn": "()=>`Compress without buying Amber that run.`"
+    }
+   ],
+   "cascada": [
+    "Maxed Cascade",
+    {
+     "__fn": "()=>`Max out the Cascade.`"
+    }
+   ],
+   "mutacion": [
+    "First Mutation",
+    {
+     "__fn": "()=>`Buy a Mutation.`"
+    }
+   ],
+   "mutaciones": [
+    "Fully mutated",
+    {
+     "__fn": "()=>`Max out every Mutation.`"
+    }
+   ],
+   "densidad": [
+    {
+     "__fn": "e=>`Density ^${e}`"
+    },
+    {
+     "__fn": "e=>`Reach Density ^${e}.`"
+    }
+   ],
+   "anilloGrande": [
+    {
+     "__fn": "e=>`Ring ${e}`"
+    },
+    {
+     "__fn": "e=>`Reach ${e} rings in one run.`"
+    }
+   ],
+   "record": [
+    {
+     "__fn": "e=>`Avalanche of ${e}`"
+    },
+    {
+     "__fn": "e=>`An avalanche of ${e} topples in the pile.`"
+    }
+   ],
+   "infinito": [
+    "Infinity",
+    {
+     "__fn": "()=>`Reach Infinity.`"
+    }
+   ],
+   "llena": [
+    "To the brim",
+    {
+     "__fn": "()=>`Fill the pile until it touches the edge.`"
+    }
+   ],
+   "alud": [
+    "Landslide",
+    {
+     "__fn": "e=>`An avalanche of ${e} topples.`"
+    }
+   ],
+   "anilloMedio": [
+    {
+     "__fn": "e=>`Ring ${e}`"
+    },
+    {
+     "__fn": "e=>`Reach ${e} rings in one run.`"
+    }
+   ],
+   "mandala": [
+    "Full mandala",
+    {
+     "__fn": "e=>`All four colors at level ${e} at once.`"
+    }
+   ],
+   "diez": [
+    {
+     "__fn": "e=>`${e} Compressions`"
+    },
+    {
+     "__fn": "e=>`Compress the pile ${e} times.`"
+    }
+   ],
+   "relampago": [
+    "Lightning run",
+    {
+     "__fn": "e=>`Compress in under ${e} minutes of a run.`"
+    }
+   ],
+   "piloto": [
+    "Autopilot",
+    {
+     "__fn": "()=>`Every autobuyer unlocked and on at once.`"
+    }
+   ],
+   "densidadAlta": [
+    {
+     "__fn": "e=>`Density ^${e}`"
+    },
+    {
+     "__fn": "e=>`Reach Density ^${e}.`"
+    }
+   ],
+   "cristal": [
+    "First Crystal",
+    {
+     "__fn": "()=>`Get your first Crystal.`"
+    }
+   ],
+   "escarcha": [
+    "First frost",
+    {
+     "__fn": "()=>`Unlock the Frost.`"
+    }
+   ],
+   "romper": [
+    "Breaking the ice",
+    {
+     "__fn": "()=>`Break the Frost and collect your first Shard.`"
+    }
+   ],
+   "anillo3": [
+    "Ring of ice",
+    {
+     "__fn": "()=>`All 12 nodes of ring 3 of the Lattice maxed out.`"
+    }
+   ],
+   "fatiga": [
+    "Out of breath",
+    {
+     "__fn": "()=>`Clear the Fatigue Defect.`"
+    }
+   ],
+   "frontera": [
+    "Grain by grain",
+    {
+     "__fn": "()=>`Clear the Boundary Defect.`"
+    }
+   ],
+   "inclusion": [
+    "Bubble",
+    {
+     "__fn": "()=>`Clear the Inclusion Defect.`"
+    }
+   ],
+   "vidrio": [
+    "Amorphous",
+    {
+     "__fn": "()=>`Clear the Glass Defect.`"
+    }
+   ],
+   "finCapa": [
+    "Total crystallization",
+    {
+     "__fn": "()=>`Collect 1e308 total Crystals.`"
+    }
+   ],
+   "chispa": [
+    "First spark",
+    {
+     "__fn": "()=>`Smelt for the first time.`"
+    }
+   ],
+   "puntoFusion": [
+    "Melting point",
+    {
+     "__fn": "e=>`Smelt ${e} times.`"
+    }
+   ],
+   "fragua": [
+    "Forge",
+    {
+     "__fn": "e=>`Smelt ${e} times.`"
+    }
+   ],
+   "rojoVivo": [
+    "Red hot",
+    {
+     "__fn": "e=>`Reach ${e} K.`"
+    }
+   ],
+   "rojoBlanco": [
+    "White hot",
+    {
+     "__fn": "e=>`Reach ${e} K.`"
+    }
+   ],
+   "brasero": [
+    "Brazier",
+    {
+     "__fn": "e=>`Collect ${e} Embers in total.`"
+    }
+   ],
+   "primerVidrio": [
+    "First glass",
+    {
+     "__fn": "()=>`Light the Furnace.`"
+    }
+   ],
+   "soplador": [
+    "Glassblower",
+    {
+     "__fn": "e=>`Collect ${e} Glass.`"
+    }
+   ],
+   "lava": [
+    "Lava in the veins",
+    {
+     "__fn": "()=>`Light your first fire node.`"
+    }
+   ],
+   "redArdiente": [
+    "Burning lattice",
+    {
+     "__fn": "e=>`Have ${e} fire nodes.`"
+    }
+   ],
+   "sinLimites": [
+    "No limits",
+    {
+     "__fn": "()=>`Endless bed, Overflow, Metamorphosis and Eternal inertia.`"
+    }
+   ],
+   "inviernoEterno": [
+    "Eternal winter",
+    {
+     "__fn": "()=>`Light the Eternal frost.`"
+    }
+   ],
+   "manosLibres": [
+    "Hands free",
+    {
+     "__fn": "()=>`Light the Fire reliquary.`"
+    }
+   ],
+   "aFondo": [
+    "All the way",
+    {
+     "__fn": "e=>`Clear tier ${e} of a Defect.`"
+    }
+   ],
+   "todoFalla": [
+    "Everything fails",
+    {
+     "__fn": "e=>`Clear all ${e} Defect tiers.`"
+    }
+   ],
+   "masAlla": [
+    "Beyond",
+    {
+     "__fn": "()=>`Go past 1e308 Crystals.`"
+    }
+   ],
+   "e1000": [
+    "e1000",
+    {
+     "__fn": "e=>`Reach 1e${e.replace(/\\D/g,``)} Crystals.`"
+    }
+   ],
+   "relampagoFuego": [
+    "Lightning",
+    {
+     "__fn": "e=>`Smelt a run shorter than ${e} minutes.`"
+    }
+   ],
+   "ignicion": [
+    "Ignition",
+    {
+     "__fn": "e=>`Reach ${e} K.`"
+    }
+   ]
+  },
+  "secretos": "Secrets",
+  "secretosLista": {
+   "aFuegoLento": [
+    "Slow cooking",
+    "Smelt after a run longer than 3 hours.",
+    "Good things simmer…"
+   ],
+   "jugarConFuego": [
+    "Playing with fire",
+    "Smelt without having bought fire nodes that run.",
+    "Those who play with fire…"
+   ],
+   "lenaAlFuego": [
+    "Fuel to the fire",
+    "Tap the ember in the Engine 100 times.",
+    "Don’t add fuel…"
+   ],
+   "fenix": [
+    "Phoenix",
+    "Three smeltings within 10 minutes.",
+    "From the ashes…"
+   ],
+   "hieloYFuego": [
+    "Ice and fire",
+    "A whole run with all the heat on the Frost.",
+    "Oil and water…"
+   ],
+   "infinitoRapido": [
+    "Infinity speedrun",
+    "Reach Infinity in under 2 hours of play.",
+    "The early bird catches Infinity."
+   ],
+   "galleta": [
+    "This is not a clicker",
+    "Tap the pile 50 times in under 10 seconds.",
+    "Poke the sand enough and it turns into a cookie."
+   ],
+   "paciencia": [
+    "Geological patience",
+    "Watch the pile for 10 minutes without touching anything.",
+    "Don’t lift a finger and watch the mountain grow."
+   ],
+   "anio1987": [
+    "1987",
+    "A single avalanche of 1,987 topples or more.",
+    "Every avalanche has its year."
+   ],
+   "tormenta": [
+    "Perfect storm",
+    "An avalanche 300 times bigger than the run average.",
+    "Every cloud has a sandy lining."
+   ],
+   "conmutativo": [
+    "Commutative",
+    "Buy Coral before Amber in the same run.",
+    "Order doesn’t matter: the sand comes out the same."
+   ],
+   "minimalista": [
+    "Minimalist",
+    "Compress without buying Flow that run.",
+    "No river needed to make a mountain."
+   ],
+   "monocromo": [
+    "Monochrome",
+    "Reach 1e12 Energy in a run with only Amber bought.",
+    "Any way you slice it, it’s all amber."
+   ],
+   "microscopio": [
+    "Microscope",
+    "A whole run, from the start to Compression, at maximum zoom.",
+    "Look too closely and you miss the mountain."
+   ],
+   "fotografo": [
+    "Photographer",
+    "Take 111 photos of the mandala.",
+    "A picture is worth a thousand grains."
+   ],
+   "insomnio": [
+    "Insomnia",
+    "Play during each of the 24 hours of the clock.",
+    "No hour goes by without its grain."
+   ],
+   "capicua": [
+    "Palindrome",
+    "After a manual purchase, the Flow and color levels read the same both ways.",
+    "Forwards and backwards, the same pile."
+   ],
+   "volviste": [
+    "Welcome back",
+    "Come back after 7 days without opening the game.",
+    "Absence makes the pile grow fonder."
+   ],
+   "borde": [
+    "On the edge",
+    "Hold 1e307 Energy and wait 10 minutes without reaching Infinity.",
+    "At the edge of the abyss, haste makes waste."
+   ],
+   "konami": [
+    "Up up down down",
+    "The Konami code.",
+    "Those who know the way walk it by heart."
+   ],
+   "arena": [
+    "Sand",
+    "Type “sand” (works every time).",
+    "A closed mouth catches no sand."
+   ],
+   "firma": [
+    "e",
+    "Click the Exponent logo in Credits.",
+    "Behind every number there is a signature."
+   ],
+   "tempano": [
+    "Iceberg",
+    "Let the Frost grow for 3 hours of play without breaking it.",
+    "Still waters freeze deep."
+   ],
+   "terco": [
+    "Stubborn",
+    "Clear a Defect after giving up on it three times.",
+    "Fourth time’s the charm."
+   ]
+  },
+  "secretoOculto": "secret"
+ },
+ "cosmeticos": {
+  "paleta": {
+   "arena": "Sand",
+   "brasa": "Ember",
+   "aurora": "Aurora",
+   "glaciar": "Glacier",
+   "ceniza": "Ash",
+   "musgo": "Moss",
+   "tinta": "Ink",
+   "negativo": "Negative",
+   "oroViejo": "Old gold",
+   "papelViejo": "Old paper",
+   "todoAmbar": "All Amber",
+   "simetria": "Symmetry",
+   "escarcha": "Frost",
+   "vidrio": "Glass",
+   "plasma": "Plasma"
+  },
+  "efecto": {
+   "normal": "Cell color",
+   "blanco": "White flash",
+   "estela": "Long trail",
+   "chispas": "Sparks",
+   "cascada": "Double wave",
+   "relampago": "Lightning",
+   "mutante": "Mutant",
+   "arcoiris": "Rainbow",
+   "oro": "Gold",
+   "rayo": "Bolt",
+   "lupa": "Magnifier",
+   "arcoirisVivo": "Living rainbow",
+   "espejo": "Mirror trail",
+   "horizonte": "Horizon trail",
+   "hexagonos": "Shattered ice",
+   "latido": "Heartbeat",
+   "burbujas": "Bubbles"
+  },
+  "marco": {
+   "ninguno": "No frame",
+   "fino": "Thin",
+   "doble": "Double",
+   "anillos": "Rings",
+   "orbitas": "Orbits",
+   "muescas": "Notches",
+   "denso": "Dense",
+   "rosa": "Compass rose",
+   "infinito": "Infinity",
+   "galleta": "Cookie",
+   "polaroid": "Polaroid",
+   "arenaDorada": "Golden sand",
+   "exponent": "Exponent",
+   "anilloHelado": "Frozen ring",
+   "bordesGrano": "Grain boundaries",
+   "terco": "Stubborn"
+  },
+  "fondo": {
+   "noche": "Night",
+   "arenaSeca": "Dry sand",
+   "milimetrado": "Graph paper",
+   "desierto": "Desert night",
+   "fractal": "Fractal",
+   "hielo": "Ice",
+   "aurora": "Aurora",
+   "vacio": "Void",
+   "grietas": "Cracks",
+   "tempano": "Iceberg",
+   "brasas": "Embers"
+  },
+  "cursor": {
+   "sistema": "System",
+   "arena": "Sand",
+   "cristal": "Crystal",
+   "brasa": "Ember"
+  },
+  "red": {
+   "hielo": "Ice lattice",
+   "lava": "Lava lattice"
+  },
+  "especial": {
+   "lluvia": "Grain rain when you type “sand”"
+  }
+ },
+ "version": {
+  "hay": "Version 2.0: Layer 2, Fire is here. Update to play it",
+  "actualizar": "Update",
+  "rotulo": "Version"
+ },
+ "opciones": {
+  "creditos": [
+   [
+    "Made by",
+    "feli202"
+   ],
+   [
+    "Inspired by",
+    "Antimatter Dimensions and Revolution Idle"
+   ],
+   [
+    "AI",
+    "Code and text: AI-assisted · Graphics, assets and music: made by us"
+   ]
+  ],
+  "pestanas": {
+   "aspecto": "Appearance",
+   "juego": "Game",
+   "partida": "Save",
+   "teclado": "Controls",
+   "creditos": "Credits"
+  },
+  "cuantos": {
+   "__fn": "(e,t)=>`${e} / ${t}`"
+  },
+  "bloqueadoPor": {
+   "__fn": "e=>`Achievement: ${e}`"
+  },
+  "enUso": "Equipped",
+  "paletaDesc": "The sand colors, from the most common cell to the rarest.",
+  "efectoDesc": "How toppling cells flash. Hover to preview.",
+  "marcoDesc": "The frame around the pile, on screen and in the mandala snapshot.",
+  "fondo": "Background",
+  "fondoDesc": "What shows behind the pile.",
+  "cursor": "Cursor",
+  "cursorDesc": "The mouse pointer. It lights up over anything you can click.",
+  "cursorPide": {
+   "arena": "Every Layer 0 achievement",
+   "cristal": "Every Layer 1 achievement",
+   "brasa": "Ignition"
+  },
+  "red": "Lattice",
+  "redDesc": "How the Crystallization lattice looks.",
+  "estudio": "Studio",
+  "logoEstudio": "Exponent",
+  "fotoDesc": "Saves the pile as it is right now, with the chosen frame.",
+  "notacionDesc": "How big numbers are written.",
+  "reducirDesc": "Tones down animations and flashes on the pile and the interface: no topple flashes, mica sparkle or camera zoom, and nothing moves on its own.",
+  "movimiento": "Reduce motion",
+  "calmaDesc": "Automatic purchases don’t light up their row and numbers update more slowly. The pile changes color more slowly and its flashes are dimmer.",
+  "avisos": "Notices",
+  "avisosDesc": "The messages at the bottom of the screen. Turn off the ones you don’t want.",
+  "tiposAviso": {
+   "revelado": [
+    "Something new",
+    "When a new system or purchase appears."
+   ],
+   "infinito": [
+    "Manual Infinity",
+    "The Crystals from an Infinity you do yourself."
+   ],
+   "auto": [
+    "Automatic Infinity",
+    "The Crystals from automatic Infinity, grouped every 30 s."
+   ],
+   "reliquia": [
+    "Relic picked for you",
+    "When you don’t choose in time and the rule picks."
+   ],
+   "defectos": [
+    "Defects",
+    "When you enter, leave or beat a Defect."
+   ],
+   "logros": [
+    "Achievements",
+    "When you earn an achievement."
+   ]
+  },
+  "ahorro": "Battery saver",
+  "ahorroDesc": "Pile at 20 fps and half resolution, no glow or particles; after a minute without input the pile holds still. You earn the same.",
+  "fps": "Frame rate",
+  "fpsDesc": "Frames per second for the pile. Lower saves battery. The economy is unchanged.",
+  "daltonismoDesc": "Okabe-Ito colors, readable with any kind of color blindness.",
+  "tuPartida": "Your save",
+  "guardadoAuto": "Saves automatically every 10 seconds and when you close the tab.",
+  "exportarDesc": "Copy your save as text to back it up or move it to another device.",
+  "importarDesc": "Paste an exported save to continue from there.",
+  "zonaPeligro": "Start from scratch",
+  "borrarDesc": "Deletes the whole save: pile, achievements and history. Settings are kept.",
+  "aspecto": "Pile look",
+  "paleta": "Palette",
+  "efecto": "Avalanche effect",
+  "marco": "Pile frame",
+  "foto": "Take mandala snapshot",
+  "archivoFoto": "avalancha-mandala.png",
+  "masConLogros": "Achievements unlock more palettes, effects and frames.",
+  "daltonismoManda": "The color-blind palette is on, so the pile uses it.",
+  "notacion": "Notation",
+  "idioma": "Language",
+  "idiomaDesc": "Changing it reloads the page. Your game is saved first.",
+  "idiomas": {
+   "es": "Español",
+   "en": "English"
+  },
+  "volumen": "Master volume",
+  "volumenDesc": "Sound starts with your first tap or key press.",
+  "volumenes": {
+   "volEfectos": [
+    "Effects",
+    "Sand, avalanches, purchases and chords."
+   ],
+   "volMusica": [
+    "Music",
+    "Adds a layer with each color."
+   ]
+  },
+  "daltonismo": "Color-blind palette",
+  "partida": "Save",
+  "guardarAhora": "Save now",
+  "guardado": "Saved.",
+  "exportar": "Export",
+  "exportado": "Copied to clipboard. Keep it somewhere safe.",
+  "reportar": "Report a problem",
+  "reportarDesc": "Copies your save, the game version and the latest errors. Paste it in the bugs channel on Discord.",
+  "reportado": "Copied. Paste it in the #bugs channel on Discord and tell us what happened:",
+  "reportadoSinCopiar": "Copy this text and paste it in the #bugs channel on Discord, telling us what happened:",
+  "reporteEncabezado": {
+   "__fn": "e=>`Avalancha bug report · version ${e}\nWhat happened: (tell us here)`"
+  },
+  "reporteErrores": "Latest errors:",
+  "reportePartida": "Save (exported):",
+  "copias": "Automatic backups",
+  "copiasDesc": "Your last 3 saves (at most one per minute). If something went wrong, restore one.",
+  "copiaDe": {
+   "__fn": "(e,t)=>`${e} · ${t}`"
+  },
+  "recuperar": "Restore",
+  "recuperarConfirma": "Your current save is replaced by the backup and kept as \"Previous save\", in case you want it back.",
+  "estadisticas": "Send anonymous stats",
+  "estadisticasDesc": "Only game milestones (first Infinity, each Defect…) with your play time. No cookies, no personal data.",
+  "estadisticasDnt": "Your browser asks not to be tracked (Do Not Track): nothing is sent.",
+  "privacidad": "Privacy",
+  "privacidadLink": "Privacy policy",
+  "exportadoSinCopiar": "Copy this text and keep it somewhere safe.",
+  "importar": "Import",
+  "pegar": "Paste an exported save here",
+  "importarMal": "That text isn't a valid save.",
+  "noSeEscribio": "Couldn't write to the browser's storage. Your game is unchanged.",
+  "importarConfirma": {
+   "__fn": "e=>`This replaces your current game with the imported one (${e}).`"
+  },
+  "descPartida": {
+   "__fn": "(e,t)=>`${km(e)} ${Am(e,`compression`,`compressions`)}, ${t} played`"
+  },
+  "reemplazar": "Replace my game",
+  "cancelar": "Cancel",
+  "borrar": "Delete save",
+  "borrarConfirma": "Delete your save? All progress is lost. Settings are kept.",
+  "borrarSi": "Yes, delete",
+  "borrarConfirma2": "Last chance: this can't be undone.",
+  "borrarDefinitivo": "Delete forever",
+  "teclado": "Keyboard",
+  "teclas": [
+   [
+    "Space",
+    "drop a handful"
+   ],
+   [
+    "M",
+    "buy all"
+   ],
+   [
+    "C",
+    "compress"
+   ],
+   [
+    "Tab",
+    "move through the UI"
+   ],
+   [
+    "L",
+    "achievements"
+   ],
+   [
+    "E",
+    "stats"
+   ],
+   [
+    "A",
+    "settings"
+   ],
+   [
+    "P",
+    "save an image of the pile"
+   ],
+   [
+    "H",
+    "how it works"
+   ],
+   [
+    "Esc",
+    "back to the pile"
+   ]
+  ]
+ },
+ "revelado": {
+  "derrumbes": "When a cell gets 4 grains it topples. Every topple gives Energy.",
+  "tienda": "Flow: more grains per second, more topples.",
+  "color0": "Amber: cells with 3 grains are now worth more.",
+  "color1": "Coral: cells with 2 grains are now worth more.",
+  "color2": "Jade: empty cells are now worth more.",
+  "color3": "Violet: cells with 1 grain, the rarest, are now worth more.",
+  "anillos": "Ring: every time the pile doubles its grains, everything is worth a bit more.",
+  "compresion": "Compression: once you hit the goal, you'll be able to compress the pile.",
+  "cascada": "Cascade: big avalanches now pay out more than their size.",
+  "mutaciones": "Mutations: upgrades that survive Compression.",
+  "cristales_s": "Temperature milestone: every second you gain the Crystals of your last Infinity.",
+  "auto_compresion_auto": "Auto-Compression: the pile compresses itself at the goal."
+ },
+ "autocompradores": {
+  "__fn": "e=>`${e.length>1?`${e.slice(0,-1).join(`, `)} and ${e.at(-1)}`:e[0]} ${Am(e.length,`autobuyer`,`autobuyers`)}: ${Am(e.length,`buys`,`buy`)} on ${Am(e.length,`its`,`their`)} own once per second.`"
+ },
+ "ayuda": {
+  "titulo": "Help",
+  "que": "What it is",
+  "desbloqueo": "How to unlock it",
+  "siempre": "From the start",
+  "como": "How it works",
+  "numeros": "Numbers that matter",
+  "consejo": "Tip",
+  "bloqueada": "You haven't found this yet. Once you do, this is where you'll see how it works.",
+  "volver": "Mechanics",
+  "descubiertas": {
+   "__fn": "(e,t)=>`${e} of ${t}`"
+  },
+  "m": {
+   "pila": {
+    "titulo": "The pile",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`A grid of cells that collect grains. When one reaches 4, it topples and gives a grain to each neighbor. Every topple gives Energy.`"
+    },
+    "como": {
+     "__fn": "e=>`Grains fall on the center. A topple can trigger others: that's an avalanche. Tap the pile to drop a handful of ${e.punado} grains.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Each grain: ≈ ${e.k} × G topples (G, the grains in the pile)`,`Handfuls: ${e.punado} grains, up to ${e.punadoS} per second`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Early on, tap the pile: handfuls make it grow, and each new grain is worth more than the last.`"
+    }
+   },
+   "caudal": {
+    "titulo": "Flow",
+    "req": {
+     "__fn": "e=>`Collect ${e.tienda} Energy`"
+    },
+    "que": {
+     "__fn": "()=>`How many grains fall per second on the center of the pile.`"
+    },
+    "como": {
+     "__fn": "()=>`Each level multiplies grains per second. More grains mean more topples, and a bigger pile makes each grain trigger more.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Each level: Flow ×${e.caudalX}`,`Starts at ${e.caudalBase} grain/s`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Everything else multiplies what Flow does: keep it up.`"
+    }
+   },
+   "colores": {
+    "titulo": "Colors",
+    "req": {
+     "__fn": "e=>`Collect ${e.ambarE} Energy`"
+    },
+    "que": {
+     "__fn": "()=>`Each color is a height in the pile and makes topples in cells of that height worth more.`"
+    },
+    "como": {
+     "__fn": "()=>`Each level multiplies its height. New colors show up as Energy grows: in the pile, the rarest is the priciest and the strongest.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Per level: ${e.colores}`,`Every ${e.hitoCada} levels: ×${e.hitoX} extra`]"
+    },
+    "consejo": {
+     "__fn": "e=>`Watch the milestones: level ${e.hitoCada} of a color gives ×${e.hitoX} at once.`"
+    }
+   },
+   "anillos": {
+    "titulo": "Rings",
+    "req": {
+     "__fn": "e=>`Reach ${e.anilloG} grains in the pile`"
+    },
+    "que": {
+     "__fn": "()=>`Every time the pile doubles its grains, it gains a ring.`"
+    },
+    "como": {
+     "__fn": "()=>`They aren't bought: they come on their own as the pile grows, and each one multiplies the value of every topple.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`First ring: ${e.anilloG} grains; then, every time they double`,`Each ring: ×${e.anilloX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Whatever grows the pile (Flow, handfuls) also brings rings.`"
+    }
+   },
+   "compresion": {
+    "titulo": "Compression",
+    "req": {
+     "__fn": "e=>`Collect ${e.compE} Energy`"
+    },
+    "que": {
+     "__fn": "()=>`Resetting the pile in exchange for Density.`"
+    },
+    "como": {
+     "__fn": "()=>`At the goal you can compress. You lose Energy, grains, Flow, colors and Cascade. Density is an exponent on the value of every topple: everything you buy afterwards weighs more.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Each Compression: Density +${e.densComp}`,`${e.metas} goals, from ${e.meta0} to ${e.metaN} Energy`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Goals are fixed: compress as soon as you get there and the next run flies.`"
+    }
+   },
+   "cascada": {
+    "titulo": "Cascade",
+    "req": {
+     "__fn": "e=>`Do ${e.cascComp} Compressions`"
+    },
+    "que": {
+     "__fn": "()=>`A multiplier that rewards big piles.`"
+    },
+    "como": {
+     "__fn": "()=>`It multiplies by the grains in the pile, more than proportionally. Each level raises its strength c.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Strength: c +${e.cascC} per level`,`Up to ${e.cascMax} levels`,`×G^(${e.cascEG}·c) / 10^(${e.cascEP}·c)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`The bigger the pile, the more it pays: it shines in long runs.`"
+    }
+   },
+   "mutaciones": {
+    "titulo": "Mutations",
+    "req": {
+     "__fn": "e=>`Do ${e.mutComp} Compressions and collect ${e.mutE} Energy`"
+    },
+    "que": {
+     "__fn": "()=>`Pricey upgrades that aren't lost when you compress.`"
+    },
+    "como": {
+     "__fn": "e=>`There are four: ${e.mutNombres}. Each one boosts its system in every run until the next Infinity.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Flow ×${e.mutCaudal} and Colors ×${e.mutColores} per level`,`Expansion: rings +${e.mutExp} · Cascade: c +${e.mutCasc}`,`Up to ${e.mutMax} levels each`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Pricey but they stay: get them as soon as you can afford them.`"
+    }
+   },
+   "auto": {
+    "titulo": "Autobuyers",
+    "req": {
+     "__fn": "e=>`Do ${e.autoPrimero} Compressions`"
+    },
+    "que": {
+     "__fn": "()=>`They buy their thing on their own.`"
+    },
+    "como": {
+     "__fn": "()=>`They come with Compressions. Each one turns on and off with its switch and buys every level it can afford. Auto Compression compresses on its own at the goal.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`They buy every ${e.autoS} s`,`The first, at ${e.autoPrimero} Compressions; Auto Compression, at ${e.autoComp}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Turn them on and focus on deciding: Cascade and Mutations are still by hand.`"
+    }
+   },
+   "infinito": {
+    "titulo": "Infinity",
+    "req": {
+     "__fn": "e=>`Collect ${e.compE} Energy`"
+    },
+    "que": {
+     "__fn": "e=>`The goal of the Sand: ${e.inf} Energy.`"
+    },
+    "como": {
+     "__fn": "()=>`The bar on the left shows how far you are and where the Compression goals fall. When you get there, the pile crystallizes and something new begins.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Goal: ${e.inf} Energy`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Every Compression brings you closer: Density pushes harder than Energy.`"
+    }
+   },
+   "offline": {
+    "titulo": "Offline",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`How far the game moves while it is closed.`"
+    },
+    "como": {
+     "__fn": "()=>`When you come back, the game simulates your time away at a slower pace: autobuyers and Auto Compression keep running.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Counts up to ${e.offH} h`,`Worth ×${e.offX}: ${e.offH} h away is ${e.offMin} min of play`]"
+    },
+    "consejo": {
+     "__fn": "()=>`It's a nudge: leave the autobuyers on before you close.`"
+    }
+   },
+   "cristales": {
+    "titulo": "Crystals",
+    "req": {
+     "__fn": "()=>`Reach Infinity`"
+    },
+    "que": {
+     "__fn": "()=>`What every Infinity gives you. You spend them on the Lattice and the Strata.`"
+    },
+    "como": {
+     "__fn": "()=>`At Infinity the Sand starts over from zero and gives you Crystals. Crystallization stays, so every run is faster. Total Crystals never go down.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`First Infinity: ${e.crisPrimero} Crystal`,`Then: ⌊10^(mult + ${e.crisBase})⌋, with mult from the Lattice`,`Cap: ${e.tope} total Crystals`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Spend them as soon as you can: a Lattice level today speeds up every run after it.`"
+    }
+   },
+   "red": {
+    "titulo": "Lattice",
+    "req": {
+     "__fn": "()=>`Reach Infinity`"
+    },
+    "que": {
+     "__fn": "e=>`A diamond of ${e.nodosRed} nodes around ${e.nodoMemoria}, bought with Crystals.`"
+    },
+    "como": {
+     "__fn": "e=>`Each node has ${e.nvRed} levels, with the colors of the Sand. The first one topples it and wakes its neighbors: that's how nodes farther out open. No node repeats another.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.nvRed} levels per node`,`Each level costs ×${e.pasoRed} or more than the last`,`The farther out the ring, the pricier`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Center nodes are cheap: max them early.`"
+    }
+   },
+   "relicario": {
+    "titulo": "Reliquary",
+    "req": {
+     "__fn": "()=>`Reach Infinity`"
+    },
+    "que": {
+     "__fn": "()=>`Every Infinity leaves you a relic with that run’s pile.`"
+    },
+    "como": {
+     "__fn": "e=>`You choose its type: ${e.tipos}. It's born ${e.color0}; three alike fuse into one of the next color. They go to the inventory, but only socketed ones have an effect.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Inventory: ${e.casilleros} relics`,`Channel: colors ^(1 + ${e.cauce} × (n + 1))`,`Cascade: c + ${e.cascRel} × (n + 1)`,`Mutations: ^(1 + ${e.mutRel} × (n + 1))`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Socket the highest ones and group the rest in threes so they move up a color.`"
+    }
+   },
+   "automat": {
+    "titulo": "Automation",
+    "req": {
+     "__fn": "()=>`Reach Infinity`"
+    },
+    "que": {
+     "__fn": "()=>`One screen with everything that runs on its own.`"
+    },
+    "como": {
+     "__fn": "e=>`You choose how often and how much each autobuyer buys, when to compress and when to go Infinite. ${e.nodoMemoria} keeps them running from the start of every Infinity. No Infinity happens offline.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Minimum interval: ${e.autoS} s`,`${e.nodoMemoria} lv ${e.memCasc}: Cascade · lv ${e.memMut}: Mutations · lv ${e.memInf}: Infinity`,`Auto Infinity: can wait for ×${e.infX} Crystals`]"
+    },
+    "consejo": {
+     "__fn": "e=>`Raise ${e.nodoMemoria} early: every Infinity starts with everything running.`"
+    }
+   },
+   "estratos": {
+    "titulo": "Strata",
+    "req": {
+     "__fn": "e=>`Buy ${e.nodoEstratos} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`${e.estratosN} layers under the pile that press it from below.`"
+    },
+    "como": {
+     "__fn": "()=>`Sand that seeps down fills the first one, and each feeds the one below. The fuller and deeper, the more Pressure, and Pressure makes every topple worth more. They survive Infinity.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Pressure: every topple ×10^(P × Density)`,`Permeability: speed ×(1 + ${e.sumaGamma} × level)`,`Pressure: weight ×(1 + ${e.sumaW} × level)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`When the Sand slows down, open the next stratum: it arrives full and pushes the ones above.`"
+    }
+   },
+   "romper": {
+    "titulo": "Break Infinity",
+    "req": {
+     "__fn": "e=>`Buy ${e.nodoRuptura} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`Energy no longer stops at ${e.tope}.`"
+    },
+    "como": {
+     "__fn": "()=>`Every extra order of magnitude adds Crystals to the next Infinity. The Sand shows how many you would get and at what rate; the number glows when it pays to go Infinite. Past the cap, upgrades get pricier (∞).`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Crystals ×10 every ${e.Q} extra orders of Energy`,`Past ${e.blando} per Infinity, each order counts ×${e.blandoX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Go Infinite when the number glows: that is when Crystals per minute stop rising.`"
+    }
+   },
+   "defectos": {
+    "titulo": "Defects",
+    "req": {
+     "__fn": "e=>`Buy ${e.nodoDefectos} in the Lattice`"
+    },
+    "que": {
+     "__fn": "()=>`An Infinity with a broken rule.`"
+    },
+    "como": {
+     "__fn": "()=>`Entering takes you out of the run with no Crystals. Reach the goal and it ends like an Infinity, with a reward that stays forever. Quitting has no penalty, and Auto Infinity does not pull you out.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.defectosN} Defects, one at a time, in order`,`Goals: from ${e.defMin} to ${e.defMax} Energy`]"
+    },
+    "consejo": {
+     "__fn": "()=>`If you can't make it, quit and come back with more Crystals: you lose nothing.`"
+    }
+   },
+   "escarcha": {
+    "titulo": "Frost",
+    "req": {
+     "__fn": "e=>`Open all ${e.estratosN} strata, bring the last one to ${e.escMeta} and complete the first ${e.defectos11} Defects`"
+    },
+    "que": {
+     "__fn": "()=>`A layer of ice that grows on its own and multiplies your production.`"
+    },
+    "como": {
+     "__fn": "()=>`It grows up to its Breaking point. When it gets there, break it: it gives Shards and starts over; if not, it waits at the cap and loses nothing. Shards buy Growth, Shine and Threshold.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Breaking point: ${e.P0}, ×${e.xP} per Threshold level`,`Break: ⌊P / ${e.div}⌋ Shards`,`Growth ×${e.xCrec} · Shine ×${e.xBrillo} per level`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Sitting at the cap gives no Shards: break it as soon as it gets there.`"
+    }
+   },
+   "pulido": {
+    "titulo": "Polish",
+    "req": {
+     "__fn": "()=>`Open the Frost`"
+    },
+    "que": {
+     "__fn": "()=>`Raising a relic one color without fusing, with Shards.`"
+    },
+    "como": {
+     "__fn": "()=>`Tap a relic and polish it. If it is socketed, it stays in place.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Level n → n + 1: 10^round(${e.pulC0} + ${e.pulPaso} × n × polish_x) Shards`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Polish the socketed ones; fuse the rest.`"
+    }
+   },
+   "fundicion": {
+    "titulo": "Smelting",
+    "req": {
+     "__fn": "e=>`Collect ${e.fundReq} Crystals this cycle`"
+    },
+    "que": {
+     "__fn": "()=>`Smelting the whole Sand and Crystallization in exchange for Embers.`"
+    },
+    "como": {
+     "__fn": "()=>`Everything resets except Automation. Embers, Temperature and everything fire stays forever.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Needs ${e.fundReq} total Crystals this cycle`,`Embers: ⌊M_B × (log₁₀ C / ${e.brD})^${e.brQ} × √(1 + Tempering) × V⌋ (the first Smelting, at least ${e.primeraMin})`,`V = 60 / minutes of the cycle, from ×1 to ×${e.vMax} (×1 before Infinity Fusion)`,`With Crystals at the cap: M_B (${e.mb} to start)`,`From Smelting ${e.autosBetaF}, Smelting milestones (in the Engine) with autobuyers: ${e.autosBeta}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Early on, smelt as soon as you can: every Ember raises Temperature for good.`"
+    }
+   },
+   "temperatura": {
+    "titulo": "Temperature",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`The heat of the pile. The current one boosts everything; the maximum adds to Density.`"
+    },
+    "como": {
+     "__fn": "e=>`Avalanches heat: the current Temperature rises toward the equilibrium one, which comes from total Embers. The maximum is the highest peak and never goes down. It starts at ${e.t0} K.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Equilibrium = ${e.t0} + ${e.porBrasa} × total Embers^${e.expBrasas}`,`Heat/s = ${e.calorPila} × (log₁₀ of the avalanche size)²`,`Production ×10^(${e.prodExp} × (current − ${e.t0}) / 1000); Furnace ×10^(${e.hornoKK} × (current − ${e.t0}) / 1000)`,`Density +${e.densK} per K of the maximum above ${e.t0}`,`A giant avalanche of the pile gives ${e.golpe} s of heat at once`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Bigger avalanches heat faster: Cascade and Mutations matter in the fire too.`"
+    }
+   },
+   "temple": {
+    "titulo": "Quench",
+    "req": {
+     "__fn": "e=>`Unlocks with ${e.nodoFrio}.`"
+    },
+    "que": {
+     "__fn": "()=>`Heat and cool on purpose: every wide cycle gives Quench.`"
+    },
+    "como": {
+     "__fn": "e=>`With the Engine button (or the small one next to the pile) you pick Heat or Cool. While cooling, the heat flows into the Eternal Frost, which grows faster. A cycle is going above ${e.alto} of the equilibrium Temperature and below ${e.bajo}. From Smelting ${e.termostatoF}, the Thermostat switches on its own with the thresholds you choose.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Quench when a cycle closes = ${e.templeM} × ((peak − low) / 1000)^${e.templeExp}`,`Cool: the Temperature falls toward ${e.t0} K at ${e.enfK}/s × (1 + ${e.refSuma} × Coolant levels)`,`Heat × (1 + ${e.tiroCalor} × Draft level)`,`While cooling, the Eternal Frost grows × (1 + ${e.escEnf} × (current − ${e.t0}) / 1000)`,`Embers × √(1 + Quench); set relics × (1 + ${e.reliq} × log₁₀(1 + Quench) + Annealing)`,`Quench ${e.umbrales}: the Loupe (in the Kiln) and the ice sides of the forks`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Hot pays more now; cold gives Shards and Quench. Short cycles give little each; wide ones give a lot but take longer.`"
+    }
+   },
+   "motor": {
+    "titulo": "Ember Engine",
+    "req": {
+     "__fn": "()=>`Do your first Smelting`"
+    },
+    "que": {
+     "__fn": "()=>`It splits the heat among sectors; each one multiplies its system.`"
+    },
+    "como": {
+     "__fn": "e=>`Heat is (T − ${e.t0}) / 1000. You split it by dragging the ring or with numbers, and keep up to ${e.repartos} splits. The first sectors open with Smelting; the rest, with their fire node.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Each sector: ×(1 + effect × heat)`,`Effect: ${e.efMotor}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`There is no perfect split: send the heat to whatever is holding you back.`"
+    }
+   },
+   "red_fuego": {
+    "titulo": "Fire Lattice",
+    "req": {
+     "__fn": "()=>`Do your first Smelting`"
+    },
+    "que": {
+     "__fn": "()=>`The fifth level of every Lattice node: its flame.`"
+    },
+    "como": {
+     "__fn": "e=>`It is lit with Embers, with the node at level ${e.nvRed} this cycle. It stays forever: the node starts every cycle at level ${e.nvRed} with its fire.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.nodosFuego} nodes with fire`,`Prices: from ${e.precioMin} to ${e.precioMax} Embers`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Light the cheap ones first: they change how every cycle plays.`"
+    }
+   },
+   "esquirlas_fuego": {
+    "titulo": "Frost purchases",
+    "req": {
+     "__fn": "()=>`Do your first Smelting`"
+    },
+    "que": {
+     "__fn": "e=>`${e.refNombre} and ${e.geoNombre}: two uncapped purchases, on the Frost screen. Ice pays for fire and fire pays for ice.`"
+    },
+    "como": {
+     "__fn": "e=>`${e.refNombre} is paid with Shards and makes Cool drop faster (shorter Quench cycles); ${e.geoNombre} is paid with Embers and multiplies the Shards per second of the Eternal Frost. They are forever.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.refNombre}: Cool ×(1 + ${e.refSuma} × level)`,`${e.geoNombre}: ×${e.geoX} per level; each level costs ×${e.geoCx}`]"
+    },
+    "consejo": {
+     "__fn": "e=>`${e.geoNombre} brings Shards and Shards bring ${e.refNombre}: more cycles, more Quench, more Embers.`"
+    }
+   },
+   "horno": {
+    "titulo": "Kiln and Glass",
+    "req": {
+     "__fn": "e=>`Light ${e.hornoNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "()=>`The bottom of the Strata melts the sand that comes down into Glass.`"
+    },
+    "como": {
+     "__fn": "e=>`It melts with all ${e.estratosN} strata open, faster the fuller the last one is. Glass stays forever and pays for its upgrades: ${e.hornoMejoras}.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Glass/s = ${e.v0} × 10^(${e.expS8} × s₈)`,`Kiln Temperature: Glass/s ×${e.hornoTx} per level`,`Latent heat: +${e.calorK} K per level`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Fill the last stratum: Glass comes from there.`"
+    }
+   },
+   "lecho": {
+    "titulo": "Endless Bed",
+    "req": {
+     "__fn": "e=>`Light ${e.lechoNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`Compressions go past ${e.nLecho}.`"
+    },
+    "como": {
+     "__fn": "()=>`Each extra Compression asks for more Energy and adds less Density, but there is no ceiling.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Compression ${e.nLecho} + j: goal ×${e.lechoUx}^j (in orders of magnitude)`,`Each one: Density +${e.lechoD}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`With Auto Compression on, the Bed adds up on its own.`"
+    }
+   },
+   "desborde": {
+    "titulo": "Overflow and Metamorphosis",
+    "req": {
+     "__fn": "e=>`Light ${e.desbNombre} or ${e.metaNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`${e.desbNombre}: Cascade with no max. ${e.metaNombre}: Mutations with no max.`"
+    },
+    "como": {
+     "__fn": "()=>`Past the cap, each level gives less and costs more and more. Autobuyers and Max buy them too.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Past the cap, each level gives ^${e.rinde}`,`Cost: +${e.pasoExtra} × j(j + 1) / 2 orders (j, extra levels)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`They give less, but they never run out: keep buying them.`"
+    }
+   },
+   "escarcha_eterna": {
+    "titulo": "Eternal Frost",
+    "req": {
+     "__fn": "e=>`Light ${e.friaNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "()=>`The Frost stops breaking and gives Shards per second.`"
+    },
+    "como": {
+     "__fn": "e=>`It keeps growing, slower past Temper, also in the Sand and offline. Its upgrades become ${e.escMejoras}, and they are forever.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Shards/s = ${e.escM} × (logX / ${e.escD})^${e.escE} × ${e.geoNombre}`,`Each upgrade: price ×${e.escPaso} per level`]"
+    },
+    "consejo": {
+     "__fn": "()=>`No need to break it anymore: let it grow and spend the Shards.`"
+    }
+   },
+   "relicario_fuego": {
+    "titulo": "Fire Reliquary",
+    "req": {
+     "__fn": "e=>`Light ${e.relNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "()=>`Relics arrive on their own and give more.`"
+    },
+    "como": {
+     "__fn": "e=>`Socketed relics give ×${e.relX}. Every ${e.cadaS} s one relic of each type arrives; they fuse in the inventory and the best of each type is socketed.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`effect = level × ${e.relX}`,`${e.tiposN} relics every ${e.cadaS} s, one of each type`,`Inventory: ${e.casillerosFuego} relics`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Send heat to the Reliquary in the Engine: it multiplies the socketed ones.`"
+    }
+   },
+   "cargas": {
+    "titulo": "Defect tiers",
+    "req": {
+     "__fn": "e=>`Light ${e.fallas} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`Each Defect has ${e.cargas} tiers: the same rule, stronger each time.`"
+    },
+    "como": {
+     "__fn": "e=>`${e.fallas} opens the tiers of the first Defects; ${e.fallas2}, those of the rest. Each tier asks for more Energy, gives Embers once and raises the reward.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Goal of tier n: goal + k × (n − 1)`,`Reward ^(1 + ${e.recCarga} × (n − 1))`,`Embers from tiers 2 to ${e.cargas}: ${e.brasasCargas}`,`Each completed tier: Embers on Smelting ×${e.mbCarga}`,`Tier 4: its rule plus its partner’s tier 1 rule; gives one level of an Optics piece`,`Tier 5: its rule plus a heat rule; gives a Quench cycle upgrade`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Do the low tiers of every Defect before the last tier of one.`"
+    }
+   },
+   "fusion": {
+    "titulo": "Infinity Fusion",
+    "req": {
+     "__fn": "e=>`Light ${e.fusionNombre} in the Lattice`"
+    },
+    "que": {
+     "__fn": "e=>`Crystals go past ${e.tope} and Embers grow with them.`"
+    },
+    "como": {
+     "__fn": "e=>`Past the cap, Crystals grow slower. Each Smelting gives more Embers the further you went. ${e.fusion2Nombre}, farther out in the Lattice, makes them scale better.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Crystals past the cap: ${e.topeL} + (lc − ${e.topeL})^${e.softExp}`,`Embers: ⌊M_B × (log₁₀ C / ${e.brD})^${e.brQ} × √(1 + Tempering) × V⌋ (the first Smelting, at least ${e.primeraMin})`,`V = 60 / minutes of the cycle, from ×1 to ×${e.vMax} (×1 before Infinity Fusion)`,`${e.fusion2Nombre}: exponent ×${e.fusionX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Smelting right away no longer pays: wait until Smelting multiplies your Embers.`"
+    }
+   },
+   "fundicion_auto": {
+    "titulo": "Auto Smelting",
+    "req": {
+     "__fn": "e=>`Light ${e.memEterna} in the Lattice`"
+    },
+    "que": {
+     "__fn": "()=>`Smelting happens on its own.`"
+    },
+    "como": {
+     "__fn": "e=>`It lives in Automation and starts off. It smelts as soon as you get there or, with ${e.fusionNombre}, when it would multiply your total Embers. ${e.memEterna} also starts every cycle with ${e.nodoMemoria} maxed.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Autobuyers: ×${e.autoX} more often`,`Modes: as soon as you get there · multiply my Embers ×N`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Turn it on when the cycle no longer asks you for decisions.`"
+    }
+   },
+   "cristales_s": {
+    "titulo": "Crystals per second",
+    "req": {
+     "__fn": "e=>`Reach ${e.cpsT} K`"
+    },
+    "que": {
+     "__fn": "()=>`Crystals grow on their own.`"
+    },
+    "como": {
+     "__fn": "e=>`From ${e.cpsT} K, outside Defects and with the game open, every second adds what your last Infinity gave.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`From ${e.cpsT} K`,`Per second: ×${e.cpsX} the Crystals of your last Infinity`]"
+    },
+    "consejo": {
+     "__fn": "()=>`A big Infinity before you wait makes Crystals/s grow more.`"
+    }
+   },
+   "flujo": {
+    "titulo": "Flow and What’s holding you back",
+    "req": {
+     "__fn": "()=>`Opens with the first Smelting.`"
+    },
+    "que": {
+     "__fn": "()=>`The map of fire currencies, with their current numbers.`"
+    },
+    "como": {
+     "__fn": "e=>`In the Engine, each currency (heat, Embers, Glass, Shards, Quench, Crystals) is a pipe: what comes in on top, what goes out below, per second or per time. “What’s holding you back” watches your save and tells you, at most ${e.frenosMax} at a time, what to do now. On each screen, the “Fed by / Powers” bar sums up the same.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Pile heat: Heat/s × Draft × (T_eq − T) / (T_eq − ${e.t0}) K/s`,`Close to equilibrium the pile only holds the Temperature: “at equilibrium”`,`Cooling: ${e.enfK} × Coolant × (T − ${e.t0}) K/s go into the Eternal Frost`]"
+    },
+    "consejo": {
+     "__fn": "()=>`A dark pipe is something you are not using: check what holds you back.`"
+    }
+   },
+   "hitos": {
+    "titulo": "Smelting milestones",
+    "req": {
+     "__fn": "()=>`Opens with the first Smelting.`"
+    },
+    "que": {
+     "__fn": "()=>`Permanent rewards that come with your number of Smeltings.`"
+    },
+    "como": {
+     "__fn": "()=>`The ladder is in the Engine, on the Milestones tab. Each step says at which Smelting it comes and the next one has its bar. Almost all are automations: what you did by hand starts doing itself.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Smeltings for each milestone: ${e.hitosN}`,`${e.hitoFalta} to go for the next one`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Early on, smelt often: short runs bring the first milestones closer.`"
+    }
+   },
+   "bifurcaciones": {
+    "titulo": "Branches: fire or ice",
+    "req": {
+     "__fn": "e=>`Light the fire of ${e.bifNodos}.`"
+    },
+    "que": {
+     "__fn": "()=>`Five fire nodes have two sides: the fire one and an ice one.`"
+    },
+    "como": {
+     "__fn": "e=>`Once lit, the node has its fire side. Each one’s ice side opens with Quench. On the node card, the fifth square splits into flame and crystal. Switching sides is free for the first ${e.cambioS} s of the run; after that it costs Embers.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Nodes: ${e.bifNodos}`,`Quench for the ice side, in that order: ${e.bifUmbrales}`,`Switching mid-run: ${e.cambioFrac} × total Embers`,`Frozen Density: +${e.densHel} × Frost thickness`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Fire pays off while heating and ice while cooling. From their milestone on, they switch by themselves with the mode.`"
+    }
+   },
+   "optica": {
+    "titulo": "Optics",
+    "req": {
+     "__fn": "e=>`Opens with ${e.hornoNombre}.`"
+    },
+    "que": {
+     "__fn": "()=>`Glass pieces with levels: Glass’s second sink, and each one touches another system.`"
+    },
+    "como": {
+     "__fn": "e=>`Bought with Glass on the Kiln card. The Loupe opens with Quench ${e.lupaT}; the Mirror with Infinity Fusion (it also takes Embers); the Lens with the Eternal Frost (it also takes Shards). Each tier 4 of the Defects raises one piece a level.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Loupe: the chosen sector ×(1 + ${e.lupaX} × √level); the others ×${e.lupaOtros}`,`Prism: colors ×(1 + ${e.prismaX} × level × (1 + (current T − ${e.t0}) / 1000))`,`Mirror: copies a node’s fire at strength ${e.espejoBase} + ${e.espejoPaso} × level`,`Ice Lens: while cooling, production uses current T + (1 − ${e.lenteQ}^level) × the drop from the peak`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Put the Loupe where your bottleneck is; the Prism pays more with a hot Engine.`"
+    }
+   },
+   "ignicion": {
+    "titulo": "Ignition",
+    "req": {
+     "__fn": "e=>`Reach ${e.ign} K`"
+    },
+    "que": {
+     "__fn": "()=>`The end of Layer 2.`"
+    },
+    "como": {
+     "__fn": "e=>`At ${e.ign} K, the pile burns into plasma. It happens once per save.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Ignition: ${e.ign} K`,`${e.falta} K to go`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Anything that raises Temperature brings it closer: Embers, Thermal Compression, Latent heat, heating cycles.`"
+    }
+   }
+  }
+ },
+ "guia": {
+  "indicador": {
+   "tienda": "Raise your Flow here. Hover or press and hold anything to see what it does.",
+   "color0": "Amber is here. Each level makes cells with 3 grains worth more.",
+   "color1": "Coral is here. Each level makes cells with 2 grains worth more.",
+   "color2": "Jade is here. Each level makes empty cells worth more.",
+   "color3": "Violet is here: the rarest color and the strongest.",
+   "anillos": "Your rings and what they multiply, right here.",
+   "compresion": "Your Compression goal. The ring around the pile shows how far you are.",
+   "cascada": "New tab: Cascade.",
+   "mutaciones": "New tab: Mutations, which are never lost.",
+   "auto_compresion_auto": "Turn it on and the pile compresses itself at the goal.",
+   "c1_cristales": "Your Crystals: every Infinity gives you more. Spend them on the Lattice and the Strata.",
+   "c1_relicario": "Every Infinity leaves you a relic carrying that run's pile. Choose what it does: three alike fuse, and only socketed ones give an effect.",
+   "c1_red": "Each node has four levels. Its first one topples it, waking up its neighbors.",
+   "c1_romper": "You broke Infinity: Energy keeps going, and the further past 1e308, the more Crystals. It glows when Infinity pays off most. Past 1e308 upgrades get pricier (∞), and the Strata can now be opened in the Lattice.",
+   "c1_estratos": "Beyond Infinity: the strata squeeze the pile from below and every topple is worth more. Each stratum you open arrives full and unblocks you.",
+   "c1_automat": "Set up everything that runs on its own here: how often each autobuyer buys, when to compress and when to go Infinite.",
+   "c1_defectos": "A Defect is an Infinity with a broken rule. Reach the goal and the reward stays forever. They go in order and you can quit any time.",
+   "c1_escarcha": "Frost grows on its own up to its Breaking point and, while it grows, multiplies your production. Once there, break it: it gives Shards and starts over (if not, it waits at the top and you lose nothing). Shards buy Growth (gets there sooner), Shine (multiplies more) and Threshold (higher top, more Shards).",
+   "c1_anillo3": "Ring 3 has thawed: twelve new nodes. Several make Frost grow, Thaw breaks it for you and Defects II opens four more Defects.",
+   "c1_pulido": "With Shards you can polish: tap a relic and raise it one color without fusing. If it is socketed, it stays in place.",
+   "c1_defectos2": "Defects II: four new, harder Defects. They open one by one with the Defects II node in ring 3.",
+   "c2_fundicion": "Smelt: with 1e308 Crystals in the run you melt down the Sand and Crystallization for Embers, which stay forever.",
+   "c2_calor_pila": "The pile’s avalanches heat the Engine: the bigger, the hotter. This number says how fast it rises now.",
+   "c2_liberaciones": "With your fire nodes, Cascade, Mutations or Compressions go past their cap: each extra level gives less, but there is no ceiling.",
+   "c2_motor": "Current Temperature rises with avalanches toward your equilibrium, which comes from Embers. The maximum never drops and adds to Density.",
+   "c2_reparto": "Split the heat among the sectors: each one multiplies its system by how much it gets. There is no perfect split; change it by what holds you back.",
+   "c2_temple": "Heat or Cool: while cooling, the heat goes into the Frost. Every wide cycle, from hot to cold, gives you Quench.",
+   "c2_flujo": "Flow shows where each currency comes from and goes, per second. Above, “What’s holding you back” tells you what to do now.",
+   "c2_hitos": "Smelting milestones: every so many Smeltings you win something forever, usually a new automation.",
+   "c2_bif": "Some fire nodes branch: Quench opens their ice side. Pick fire or ice; at the start of a run, switching is free.",
+   "c2_camino": "The Road to Ignition: the goal of this layer is to bring the maximum Temperature to Ignition. The marks show what opens on the way.",
+   "c2_brasas": "The fifth square is the node’s fire: with the node maxed, light it with Embers. It stays lit forever.",
+   "c2_conexiones": "This bar says what feeds this screen and what it powers. Hover or hold a chip to see how much.",
+   "c2_relicario": "Since Smelting, the Reliquary builds itself: it fuses and sets the best relics for you.",
+   "c2_horno": "At the very bottom is the Kiln, stratum 9: with the Engine’s heat it melts Glass, which pays for its upgrades and the Optics.",
+   "c2_optica": "Optics: glass pieces with levels. The Loupe focuses heat, the Prism boosts colors, the Mirror copies a fire and the Lens keeps heat while cooling.",
+   "c2_escarcha": "Eternal Frost: it no longer breaks. It grows forever and gives Shards per second; cooling the Engine makes it grow faster.",
+   "c2_giro": "Tiers 4 and 5 have a twist: tier 4 adds its partner’s rule and tier 5 a heat rule. They give Optics levels and Quench upgrades."
+  },
+  "auto": "This switch turns the autobuyer on and off.",
+  "cerrar": "Close",
+  "verAyuda": "See in Help",
+  "ahora": {
+   "__fn": "e=>`Now: ${e}`"
+  },
+  "proximo": {
+   "__fn": "(e,t)=>`Next level: ${e}${t?` · Energy/s ×${t}`:``}`"
+  },
+  "conCompresion": {
+   "__fn": "e=>`After the next Compression: ^${e}`"
+  },
+  "proximoAnillo": {
+   "__fn": "(e,t)=>`Next ring at ${e} grains: ×${t} more`"
+  },
+  "produccion": "Energy per second",
+  "queColor": {
+   "__fn": "(e,t,n)=>`Makes every topple on ${e} worth more. Every ${t} levels, an extra ×${n}.`"
+  },
+  "que": {
+   "caudal": "Grains falling per second on the center of the pile. More grains, more topples.",
+   "cascada": "Multiplies by how many grains the pile has: big piles pay out more than their size.",
+   "mut_caudal": "More Flow in every run. Kept when you compress.",
+   "mut_colores": "Multiplies the value of every topple. Kept when you compress.",
+   "mut_expansion": "Each ring multiplies a bit more. Kept when you compress.",
+   "mut_cascada": "Makes Cascade stronger, if it has at least one level. Kept when you compress.",
+   "energia": "Topples in the pile make it. You buy everything with it.",
+   "produccion": "Grains per second × topples per grain × value of each topple, raised to Density.",
+   "produccionSinDensidad": "Grains per second × topples per grain × value of each topple.",
+   "densidad": "The exponent Compression gives you. It applies to the value of each topple, so every upgrade weighs more.",
+   "anillos": "Every time the pile doubles its grains it gains a ring, and everything is worth a bit more.",
+   "escala": "The on-screen pile is full: each grain you see stands for many in the real pile.",
+   "comprimir": "Resets the pile in exchange for Density. You lose Energy, grains and levels; you keep colors, Mutations and autobuyers.",
+   "auto": "Once per second it buys every level you can afford. Tap to turn it on or off.",
+   "sismografo": "Each spike is an avalanche in the pile, on a log scale: a spike twice as tall is far more topples."
+  },
+  "factor": {
+   "caudal": "Grains falling per second.",
+   "derrumbes": "How many topples each grain causes: it grows with the grains in the pile.",
+   "color": "What this color multiplies the value of each topple by.",
+   "anillos": "A bit more for every time the pile doubled its grains.",
+   "cascada": "The reward for big piles.",
+   "mutaciones": "The Flow and Colors Mutations.",
+   "presion": "The Pressure of the Strata: the fuller and deeper they are, the more each topple is worth.",
+   "densidad": "What the exponent adds: the value of each topple raised to Density."
+  },
+  "aporta": {
+   "__fn": "(e,t)=>`Adds ${e}: ${t}% of Energy/s, in orders of magnitude.`"
+  },
+  "cifra": {
+   "record": "The avalanche with the most topples in the on-screen pile, across the whole game.",
+   "mayorCorrida": "The biggest avalanche since the last Compression.",
+   "contadas": "Every avalanche that went into the histogram.",
+   "derrumbesPila": "Topples in the on-screen pile. The real one does many more.",
+   "tiempoTotal": "Time played, including the time you were away.",
+   "tiempoCorrida": "Time since the last Compression.",
+   "partida": "Real time since you started this game.",
+   "mejorCorrida": "The shortest run that ended in a Compression (not counting the first).",
+   "compresiones": "How many times you compressed the pile.",
+   "granosTotales": "Every grain that fell: Flow and handfuls.",
+   "derrumbesTotales": "Topples across the whole game in the real pile."
+  },
+  "titulo": "How it works",
+  "curiosos": "For the curious",
+  "v": {
+   "nivel": "level",
+   "mut": "mutation",
+   "anillos": "rings",
+   "comp": "compressions",
+   "expansion": "Expansion"
+  },
+  "c1": {
+   "abre": "a neighbor closer to Memory at lv 1",
+   "multRed": "mult = Rupture + Crystallography + Crystallography II × completed Defects",
+   "costoRed": "10^(ring base + ring step × L)",
+   "cauce": {
+    "__fn": "e=>`colors ^(1 + ${e} × (n + 1))`"
+   },
+   "presion": {
+    "__fn": "(e,t)=>`P = Σ ${e} × k^e × Pressure × (1 + ${t} × Pressure level) × full × s_k`"
+   },
+   "gamma": {
+    "__fn": "(e,t,n)=>`γ = ${e} × Strata × Momentum × (1 + ${t} × Permeability) × f₁ × (1 + ${n} × s₂)`"
+   },
+   "anillo": {
+    "__fn": "(e,t)=>`ring ${e}: ${t}`"
+   },
+   "completos": {
+    "__fn": "(e,t)=>`${e} of ${t}`"
+   },
+   "fusion": "3 alike of level n → 1 of level n + 1 (level n = 3ⁿ Amber)",
+   "engarces": {
+    "__fn": "e=>`${e} ${e===1?`socket`:`sockets`}`"
+   },
+   "porMinuto": {
+    "__fn": "e=>`×${e} per minute`"
+   },
+   "proximo": {
+    "__fn": "(e,t)=>`Stratum ${e} · costs ${t}`"
+   },
+   "todos": "All eight are open",
+   "intervalo": {
+    "__fn": "e=>`every ${e} s or more`"
+   },
+   "espera": "as soon as it arrives; with Break Infinity, when it multiplies your Crystals by N or at X Crystals",
+   "gEsc": {
+    "__fn": "(e,t)=>`g = ${e} × (1 + ${t} × Pressure) × Growth × Seed × Echo II × Fatigue`"
+   },
+   "aporteEsc": "log₁₀ V + m × logX · m = Shine",
+   "frenoEsc": {
+    "__fn": "e=>`P = ${e} × Threshold × Cold × Inclusion · logX stops at P`"
+   },
+   "romperEsc": {
+    "__fn": "(e,t)=>`at P: gives ⌊P / ${e}⌋ × Thaw, logX goes back to ${t}`"
+   }
+  },
+  "rotulo": {
+   "roto": "Crystals with Infinity broken (log₁₀)",
+   "blando": "Soft cap",
+   "softcap": "Upgrades past 1e308",
+   "caudal": "Grains per second",
+   "costo": "Cost of the next level",
+   "produccion": "Energy per second",
+   "mult": "Multiplier",
+   "anillos": "Rings",
+   "multAnillos": "Ring multiplier",
+   "proximoAnillo": "Next ring",
+   "densidad": "Density",
+   "meta": "Next goal",
+   "c": "Cascade strength",
+   "derrumbes": "Topples per grain",
+   "total": "Topples from N grains dropped one by one",
+   "cristales": "Crystals from the next Infinity",
+   "multRed": "Lattice multiplier (log₁₀)",
+   "totales": "Total Crystals",
+   "anillo": "Ring of a node",
+   "costoRed": "Cost of level L",
+   "abre": "Opens with",
+   "completos": "Completed nodes",
+   "efectoRel": "Effect of a level n relic",
+   "fusion": "Fusion",
+   "engarces": "Sockets",
+   "pulido": "Polish (one color, with Shards)",
+   "presion": "Pressure",
+   "velocidad": "Local speed of stratum 1",
+   "abrir": "When stratum k opens",
+   "proximo": "Next stratum",
+   "intervalo": "Autobuyer interval",
+   "memoria": "Memory",
+   "infinitoAuto": "Auto-Infinity",
+   "gEsc": "Growth per second",
+   "aporteEsc": "Adds to V",
+   "frenoEsc": "Breaking point",
+   "romperEsc": "Break"
+  },
+  "granosUnidad": {
+   "__fn": "e=>`${e} grains`"
+  },
+  "derrumbesUnidad": {
+   "__fn": "e=>`≈ ${e} topples`"
+  },
+  "sinMetas": "No goals left: the pile reaches Infinity on its own.",
+  "autoEn": {
+   "__fn": "e=>`Compression ${e}`"
+  },
+  "compresionAuto": "Auto-Compression",
+  "derrumbesTitulo": {
+   "__fn": "e=>`Why does each grain cause about ${e} × G topples?`"
+  },
+  "derrumbesTexto": "Grains enter at the center, but the pile has to end up stable: whatever comes in spreads out to the edge. The pile is a disc whose area grows with G, so each new grain pushes topples across the whole disc, and that grows with G too. Drop N grains one by one and the topples add up to a parabola in N; its derivative is the topples of each new grain.",
+  "potenciasTitulo": "Why are almost all avalanches small?",
+  "potenciasTexto": "The pile settles by itself right at the edge of collapse: physicists call it critical. One grain may move nothing or set off an avalanche across the whole pile, and there's no typical size. That's why your histogram, on log-log axes, is almost a straight line: a power law.",
+  "potenciasFormula": "avalanches of size s ∝ s^−τ",
+  "ordenTitulo": "Why doesn't the order matter?",
+  "ordenTexto": "If two cells are about to topple, it doesn't matter which goes first: a topple only adds grains to the neighbors, and an unstable cell stays unstable until its turn. You end up with exactly the same pile and the same number of topples. That's why it's called abelian, like operations where a + b = b + a. The game takes advantage of it: it topples in the fastest order and the result is the same.",
+  "mini": {
+   "titulo": "Try it",
+   "ayuda": "Tap a cell to drop a grain. Every topple plays in slow motion. Drop several mid-avalanche: the end result is the same in any order.",
+   "pila": "A 15 by 15 mini pile. Tap a cell to drop a grain; with the keyboard, Enter drops one in the center.",
+   "derrumbes": {
+    "__fn": "e=>`${km(e)} ${Am(e,`topple`,`topples`)} in this avalanche`"
+   },
+   "caidos": {
+    "__fn": "e=>`${km(e)} ${Am(e,`grain`,`grains`)} fell off the edge`"
+   },
+   "reiniciar": "Reset"
+  }
+ },
+ "debug": {
+  "titulo": "Debug",
+  "velocidad": "Speed",
+  "darEnergia": "Give Energy",
+  "casiInfinito": "Energy to 1e307 (almost Infinity)",
+  "darCristales": "Crystals ×10 (+10)",
+  "listaDefectos": "Ready for the Defects (mid 1.1)",
+  "listaDefectos2": "Ready for Defects II (1.2)",
+  "finCapa": "End of Layer 1",
+  "infinitoYa": "Infinity now",
+  "saltar": "Jump to Compression",
+  "ir": "Go",
+  "exportar": "Export state (JSON)",
+  "caudalMas": "Flow +1 level",
+  "pilaA": {
+   "__fn": "e=>`Pile to ${km(e)}`"
+  },
+  "pilaLlena": "Full pile (round)",
+  "avalancha": "Big avalanche",
+  "borrar": "Delete save",
+  "nivelColores": "Color level (0 = real)",
+  "fps": "fps",
+  "peorCuadro": "worst frame (ms)",
+  "granosSeg": "grains/s in the pile",
+  "derrumbesSeg": "topples/s",
+  "workerMs": "worker (ms per second)",
+  "cuadroMs": "main thread (ms per frame)",
+  "grabar": "Record 9:16 clips",
+  "grabarTodo": "All",
+  "grabando": {
+   "__fn": "(e,t,n)=>`Recording ${e}/${t}: ${n}`"
+  },
+  "convirtiendo": "Converting to MP4…",
+  "grabado": {
+   "__fn": "e=>`Done: ${e} clips in marketing/clips/`"
+  },
+  "falloClip": {
+   "__fn": "e=>`Failed: ${e}`"
+  }
+ },
+ "clips": {
+  "lema": "An incremental sandpile game",
+  "regla": [
+   "1 rule.",
+   "4 grains and it topples."
+  ],
+  "avalancha": [
+   "One grain too many…",
+   "…and it all comes down.",
+   "Any grain can do it."
+  ],
+  "compresion": [
+   "Compress.",
+   "Start over.",
+   "Stronger."
+  ],
+  "infinito": {
+   "compresion": {
+    "__fn": "e=>`Compression ${e}`"
+   },
+   "fin": "You reached Infinity"
+  },
+  "unica": [
+   "Every pile is unique.",
+   "Same rule. New shape."
+  ]
+ },
+ "instalar": {
+  "titulo": "Install Avalancha as an app",
+  "texto": "It opens full screen from your home screen, like any app, without the browser bar.",
+  "instalar": "Install",
+  "ahoraNo": "Not now",
+  "cerrar": "Close",
+  "iosPaso1": [
+   "Tap",
+   "Share",
+   "at the bottom in Safari (top on iPad)."
+  ],
+  "iosPaso2": [
+   "Choose",
+   "Add to Home Screen",
+   "and confirm with Add."
+  ],
+  "otro": "Open the browser menu (⋮ or ☰) and choose \"Install app\" or \"Add to Home screen\". If it’s not there, try Chrome or Edge on Android, or Safari on iPhone.",
+  "itch": "To install it, the game opens on its own page (feli202.github.io) and takes your save along. It offers the install there.",
+  "itchBoton": "Install as an app",
+  "itchPreparando": "Preparing your save…",
+  "manualTitulo": "Your save is too big to send through the link. Move it by hand:",
+  "manual": [
+   "Copy your save code.",
+   "Open the game page.",
+   "There: Settings → Save → Import, paste the code and Import."
+  ],
+  "copiar": "Copy code",
+  "copiado": "Copied",
+  "abrir": "Open feli202.github.io",
+  "bloqueado": "The browser blocked the new page. Move your save by hand:",
+  "iosCopiar": [
+   "Copy",
+   "your save",
+   ": the installed app starts empty and asks for it."
+  ],
+  "copiarPartida": "Copy save",
+  "copiada": "Copied",
+  "ajustes": "Install as an app",
+  "ajustesDesc": "Play from your phone or computer home screen, full screen."
+ },
+ "pase": {
+  "preguntaSafari": "Load your Safari save?",
+  "textoSafari": "The installed app and Safari keep separate saves. Choose which one to keep in the app.",
+  "deSafari": "From Safari",
+  "cargarSafari": "Load the Safari save",
+  "traerTitulo": "Were you playing in Safari?",
+  "traerTexto": "On iPhone the installed app keeps its save apart from Safari. To continue: in Safari, Settings → Save → Export (or \"Copy save\" in the install guide). Then paste it here.",
+  "traerPegar": "Press and hold, then Paste",
+  "traerCargar": "Load",
+  "traerNueva": "Start fresh",
+  "traerMal": "That’s not a save. Copy it again from Safari and paste the whole thing.",
+  "pregunta": "Load your itch.io save?",
+  "texto": "A save arrived from itch.io. Saves on itch.io and on this page are separate: choose which one to keep here.",
+  "esta": "This one",
+  "itch": "From itch.io",
+  "sinPartida": "No save",
+  "tiempo": "Time played",
+  "energia": "Energy",
+  "cristales": "Total Crystals",
+  "cargar": "Load the itch.io save",
+  "quedarme": "Keep this one",
+  "respaldo": "A copy of this one is kept before replacing it: get it back in Settings → Save.",
+  "fallo": "Couldn’t load the itch.io save",
+  "motivos": {
+   "formato": "The link got cut off or isn’t a save.",
+   "corrupto": "The code arrived damaged (checksum mismatch).",
+   "nueva": "The save comes from a newer version of the game. Update this page (reload it) and try again.",
+   "invalida": "The code doesn’t contain a save this game can read.",
+   "escribir": "The browser couldn’t store the save (out of space or no permission)."
+  },
+  "nadaPerdido": "Nothing changed: your save here and the one on itch.io are as they were. You can move it by hand: on itch.io, Settings → Save → Export; here, Settings → Save → Import.",
+  "entendido": "Got it",
+  "respaldoTitulo": "Previous save",
+  "respaldoDesc": {
+   "__fn": "e=>`The one you had before loading another (${e}).`"
+  },
+  "volver": "Go back to it",
+  "volverConfirma": "Your current save becomes the copy, so you can switch back again."
+ },
+ "beta": {
+  "jugar": "Play beta",
+  "cerrada": "The beta isn’t open yet",
+  "titulo": "Layer 2 beta",
+  "codigo": "Beta code",
+  "entrar": "Enter",
+  "codigoMal": "That code isn’t valid. Check it in the email.",
+  "sinCodigo": "No code? Request one",
+  "comoPedir": "Ask by email or in the beta channel on Discord. We’ll send you one as soon as we can.",
+  "porMail": "Ask by email",
+  "asunto": "Avalancha beta code",
+  "cuerpo": "Hi, I’d like to try the Avalancha Layer 2 beta.\n\nName or Discord username (optional): ",
+  "mailA": {
+   "__fn": "e=>`Your email is used only to send you the code (${e}).`"
+  },
+  "privacidad": "Privacy",
+  "avisoTitulo": "Before you go in",
+  "aviso": "The beta may change and reset your Layer 2 progress. Your current save is kept as “Before the beta”: go back to it anytime in Settings → Save.",
+  "confirmar": "Enter the beta",
+  "cancelar": "Cancel",
+  "cerrar": "Close",
+  "noSeEscribio": "The browser couldn’t save (out of space or no permission). Nothing changed.",
+  "volverTitulo": "Back to my save from before the beta",
+  "volverDesc": {
+   "__fn": "e=>`The one you had when you entered the beta (${e}).`"
+  },
+  "volver": "Go back",
+  "volverConfirma": "Your beta save stays in the backups above, so you can go back to it."
+ },
+ "fuego": {
+  "brasas": "Embers",
+  "kelvin": {
+   "__fn": "e=>`${Math.floor(e).toLocaleString(`en-US`)} K`"
+  },
+  "actualMax": {
+   "__fn": "(e,t)=>`${e} (max ${t})`"
+  },
+  "conexiones": {
+   "titulo": "How it connects",
+   "entra": "Fed by:",
+   "sale": "Powers:",
+   "ir": {
+    "__fn": "e=>`Go to ${e}`"
+   },
+   "lugares": {
+    "arena": "the Sand",
+    "motor": "the Engine",
+    "horno": "the Kiln",
+    "relicario": "the Reliquary",
+    "red": "the Lattice",
+    "estratos": "the Strata",
+    "escarcha": "the Frost",
+    "defectos": "the Defects"
+   },
+   "nombres": {
+    "infinito": "Infinity",
+    "fundicion": "Embers",
+    "calor": "Temperature",
+    "motor": "Engine heat",
+    "recocido": "Annealing",
+    "temple": "Quench",
+    "arena": "the Sand",
+    "presion": "Pressure",
+    "horno": "Kiln",
+    "vidrio": "Glass",
+    "lupa": "Loupe",
+    "espejo": "Mirror",
+    "enfriar": "Cool",
+    "refrigerante": "Coolant",
+    "lente": "Ice Lens",
+    "produccion": "the Sand",
+    "energia": "Energy",
+    "brasas": "Embers",
+    "optica": "Optics",
+    "ciclo": "Quench cycle",
+    "cristales": "Crystals"
+   },
+   "que": {
+    "infinito": "Every Infinity brings new relics.",
+    "recocido": "The Kiln’s Annealing (with Quench) multiplies what the set relics give.",
+    "temple": "Quench from the cycles strengthens the set relics.",
+    "motor": "The share of heat you give this sector in the Engine’s Heat split.",
+    "arena": "What this multiplies in the Sand.",
+    "presion": "Every collapse of the pile is worth this much more.",
+    "horno": "Stratum 9: it melts Glass with the heat.",
+    "vidrio": "The Glass the Kiln melts pays for its upgrades and the Optics.",
+    "calor": "The Engine’s current Temperature: hotter, more Glass per second.",
+    "calorPila": "The pile’s avalanches heat the Engine: bigger ones, more heat.",
+    "lupa": "The Loupe focuses the heat on one Engine sector.",
+    "espejo": "The Mirror copies a fire node of the Lattice.",
+    "enfriar": "When you Cool in the Engine, the heat drains into the Eternal Frost and makes it grow faster.",
+    "refrigerante": "Shards pay for Coolant: Cool drops faster and Quench cycles get shorter.",
+    "lente": "Shards pay for the Kiln’s Ice Lens.",
+    "produccion": "The thickness multiplies the Sand’s production.",
+    "cristales": "The Crystals of every Infinity pay for the nodes.",
+    "fundicion": "The Embers of every Smelting light the nodes’ fire.",
+    "energia": "Every Defect is an Infinity with a broken rule: it is played in the Sand.",
+    "brasas": "Every charge done multiplies the Embers when smelting.",
+    "optica": "Every charge 4 raises one Optics piece of the Kiln one level.",
+    "ciclo": "Every charge 5 improves the Engine’s Quench cycle."
+   },
+   "ahora": {
+    "__fn": "e=>`Now: ${e}.`"
+   },
+   "cristalesInf": {
+    "__fn": "e=>`The next Infinity gives ${e} Crystals.`"
+   },
+   "brasasFund": {
+    "__fn": "e=>`The next Smelting gives ${e} ${e===`1`?`Ember`:`Embers`}.`"
+   },
+   "energiaHay": {
+    "__fn": "e=>`You have ${e} Energy.`"
+   },
+   "reliquias": {
+    "__fn": "e=>e===1?`1 relic`:`${e} relics`"
+   },
+   "porSeg": {
+    "__fn": "e=>`${e}/s`"
+   },
+   "cargas": {
+    "__fn": "e=>`${e} of 8 charges`"
+   },
+   "niveles": {
+    "__fn": "e=>`+${e} levels`"
+   },
+   "avalanchas": {
+    "__fn": "e=>`Avalanches +${e} K/s`"
+   }
+  },
+  "que": "You melt down the whole Sand and Crystallization layers and get Embers. Embers give off heat, and Temperature adds to Density.",
+  "fundir": "Smelt",
+  "daria": {
+   "__fn": "e=>Am(e,`gives 1 Ember`,`gives ${e} Embers`)"
+  },
+  "requisito": "Needs 1e308 total Crystals in this run.",
+  "hechas": {
+   "__fn": "e=>Am(e,`1 Smelting`,`${e} Smeltings`)"
+  },
+  "confirmaTitulo": "Before you smelt",
+  "confirmaOtra": "Smelt now?",
+  "requisitoCorto": "At 1e308 Crystals this run",
+  "confirmaDa": {
+   "__fn": "e=>`Sand and Crystallization reset, and you get ${Am(e,`1 Ember`,`${e} Embers`)}.`"
+  },
+  "tabla": [
+   [
+    "Resets",
+    "All of Sand (Energy, grains, purchases, compressions, Mutations) and all of Crystallization (Crystals, Lattice levels, relics, Strata, Frost and Shards, Defects)."
+   ],
+   [
+    "Kept",
+    "Automation and its settings."
+   ],
+   [
+    "Forever",
+    "Embers, Temperature and everything made of fire: the nodes’ fire levels, Glass and the Kiln, Eternal Frost, Defect tiers and the heat split."
+   ]
+  ],
+  "confirmar": "Smelt",
+  "cancelar": "Cancel",
+  "llama": "See the fire level",
+  "conFuego": "With fire:",
+  "encendido": "Lit: its fire is active from the start of every run.",
+  "encender": "Light",
+  "precio": {
+   "__fn": "e=>Am(e,`1 Ember`,`${km(e)} Embers`)"
+  },
+  "pideNv4": "Lights up with the node at level 4 in this run.",
+  "nombres": {
+   "memoria": "Eternal Memory",
+   "sedimentacion": "Endless Bed",
+   "cascada_plus": "Overflow",
+   "estratos": "The Kiln",
+   "mutacion_plus": "Metamorphosis",
+   "eco": "Resonance",
+   "compactacion": "Igneous Density",
+   "defectos": "Faults",
+   "frio": "Eternal Frost",
+   "inercia": "Eternal Inertia",
+   "presion": "Magma",
+   "cristalografia": "Molten Crystal",
+   "ruptura": "Infinity Fusion",
+   "germen": "Ice and Fire",
+   "engarces": "Fire Reliquary",
+   "capilaridad": "Thermal Current",
+   "sedimento2": "Casting",
+   "defectos2": "Deep Faults",
+   "compactacion2": "Thermal Compression",
+   "eco2": "Quench Echo",
+   "deshielo": "Thaw",
+   "cristalografia2": "Fire Facets",
+   "engarces2": "Lava Setting",
+   "abismo": "Burning Abyss",
+   "ruptura2": "Fusion"
+  },
+  "fundidaSola": {
+   "__fn": "e=>`Auto smelting: ${Am(e,`+1 Ember`,`+${e} Embers`)}`"
+  },
+  "efectos": {
+   "memoria": {
+    "__fn": "e=>`Every run starts with Memory maxed and autobuyers buy ×${Em(e)} as often`"
+   },
+   "sedimentacion": {
+    "__fn": "e=>`Compressions go past ${e}: each extra one needs more Energy and adds less Density`"
+   },
+   "eco": {
+    "__fn": "()=>`Echo also counts your total Embers`"
+   },
+   "estratos": {
+    "__fn": "()=>`Lights stratum 9: the Kiln melts the falling sand into Glass, faster the fuller stratum 8 is`"
+   },
+   "cristalografia": {
+    "__fn": "e=>`Every Infinity adds ${Em(e)} s of Glass`"
+   },
+   "cascada_plus": {
+    "__fn": "()=>`Cascade with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more`"
+   },
+   "mutacion_plus": {
+    "__fn": "()=>`Mutations with no cap: past it, each level gives the square root and costs ×10, ×1,000, … more`"
+   },
+   "compactacion": {
+    "__fn": "e=>`What Temperature adds to Density, ×${Em(e)}`"
+   },
+   "inercia": {
+    "__fn": "()=>`Strata momentum ×(1 + √(hours of the run))`"
+   },
+   "presion": {
+    "__fn": "e=>`Strata weight ×(1 + ${Em(e)} × (T − 300) / 1000)`"
+   },
+   "frio": {
+    "__fn": "()=>`Frost never breaks: it keeps growing (slower past the Breaking point) and gives Shards per second. Its upgrades become permanent`"
+   },
+   "germen": {
+    "__fn": "e=>`Frost grows ×(1 + ${Em(e)} × (T − 300) / 1000)`"
+   },
+   "engarces": {
+    "__fn": "(e,t=0)=>`Socketed relics give ×${Em(e)} and every ${Em(t)} s one relic of each type arrives: they fuse and the best of each type is socketed`"
+   },
+   "deshielo": {
+    "__fn": "e=>`Faster cooling: ${e} free Coolant levels`"
+   },
+   "engarces2": {
+    "__fn": "()=>`One more relic socket; socketed relics count one level higher`"
+   },
+   "ruptura": {
+    "__fn": "()=>`Crystals go past 1e308 (slower past the cap) and the Embers from each Smelting grow with them`"
+   },
+   "capilaridad": {
+    "__fn": "e=>`The pile's heat speeds up the strata: flow ×(1 + ${Em(e)} × log₁₀(1 + pile heat per second))`"
+   },
+   "sedimento2": {
+    "__fn": "e=>`Stratum 8 pushes Glass harder and Echo melts too: Glass/s ×10^(Echo p × log₁₀ total Crystals / ${Em(1/e)})`"
+   },
+   "compactacion2": {
+    "__fn": "e=>`Each compression adds ${Em(e)} K to Temperature, forever`"
+   },
+   "eco2": {
+    "__fn": "e=>`Each Quench cycle echoes: it gives ×${Em(1+e)} Quench`"
+   },
+   "abismo": {
+    "__fn": "e=>`Glass/s ×${Em(e)} for each full stratum`"
+   },
+   "ruptura2": {
+    "__fn": "e=>`Embers scale better with Crystals: their exponent ×${e.toLocaleString(`en-US`,{maximumFractionDigits:3})}`"
+   },
+   "cristalografia2": {
+    "__fn": "e=>`Embers when smelting ×(1 + ${Em(e)} × completed Defect tiers)`"
+   }
+  },
+  "palabras": {
+   "sedimentacion": "BEDROCK",
+   "cascada_plus": "OVERFLOW",
+   "mutacion_plus": "METAMORPHOSIS",
+   "inercia": "ETERNAL"
+  },
+  "descripciones": {
+   "cascada_plus": "Cascade with no level cap; each extra level gives less",
+   "estratos": "Lights stratum 9: Glass",
+   "mutacion_plus": "Mutations with no level cap; each extra level gives less",
+   "compactacion": "Temperature adds more to Density",
+   "defectos": "Opens tiers 2 to 5 of Defects 1 to 4 and clears tier 1 of all 8 for good",
+   "frio": "Frost never breaks and gives Shards per second",
+   "inercia": "Strata momentum grows with the hours of the run",
+   "presion": "Strata weight grows with Temperature",
+   "cristalografia": "Each Infinity adds seconds of Glass",
+   "ruptura": "Crystals go past 1e308",
+   "germen": "Frost grows faster with Temperature",
+   "engarces": "Stronger relics and one of each type every few seconds, already fused and socketed",
+   "capilaridad": "The pile's heat speeds up the strata",
+   "sedimento2": "Stratum 8 and Echo melt more Glass",
+   "defectos2": "Opens tiers 2 to 5 of Defects 5 to 8",
+   "compactacion2": "Each compression raises Temperature",
+   "eco2": "Each cycle gives more Quench",
+   "deshielo": "Cooling discharges faster",
+   "cristalografia2": "More Embers for each completed Defect tier",
+   "engarces2": "One more relic slot; equipped relics count one level higher",
+   "abismo": "More Glass for each full stratum",
+   "ruptura2": "Embers scale better with Crystals"
+  },
+  "cortos": {
+   "memoria": "Eternal",
+   "sedimentacion": "Bed",
+   "cascada_plus": "Overfl.",
+   "estratos": "Kiln",
+   "mutacion_plus": "Metam.",
+   "eco": "Reson.",
+   "compactacion": "Igneous",
+   "defectos": "Faults",
+   "frio": "Frost ∞",
+   "inercia": "Inert. ∞",
+   "presion": "Magma",
+   "cristalografia": "Molten",
+   "ruptura": "Fusion",
+   "germen": "Ice/Fire",
+   "engarces": "Reliq.",
+   "capilaridad": "Curr.",
+   "sedimento2": "Casting",
+   "defectos2": "Faults II",
+   "compactacion2": "Therm.",
+   "eco2": "Q. Echo",
+   "deshielo": "Thaw",
+   "cristalografia2": "Facets",
+   "engarces2": "Setting",
+   "abismo": "Abyss",
+   "ruptura2": "Fusion II"
+  },
+  "ahora": "Now:",
+  "bif": {
+   "titulo": "Forks",
+   "fuego": "Fire",
+   "hielo": "Ice",
+   "llama": {
+    "__fn": "e=>`${e}: fire side`"
+   },
+   "cristal": {
+    "__fn": "e=>`${e}: ice side`"
+   },
+   "conHielo": "With ice:",
+   "abre": {
+    "__fn": "e=>`The ice side opens at Quench ${e}.`"
+   },
+   "pasar": {
+    "__fn": "e=>e?`Switch to ice`:`Switch to fire`"
+   },
+   "gratis": "free",
+   "cuesta": {
+    "__fn": "e=>`Each side switch costs ${e} (free at the start of the run).`"
+   },
+   "gratisAhora": "Switching sides is free at the start of the run; after that it costs Embers.",
+   "solas": "They switch on their own: fire while heating, ice while cooling.",
+   "nombres": {
+    "compactacion": "Frozen Density",
+    "presion": "Glacier",
+    "eco": "Cold Echo",
+    "cristalografia": "Quenched Crystal",
+    "abismo": "Frozen Abyss"
+   },
+   "efectos": {
+    "compactacion": {
+     "__fn": "e=>`Frost thickness adds to Density: + ${Dm(e)} × thickness`"
+    },
+    "presion": {
+     "__fn": "e=>`Strata grow faster while you cool: flow ×(1 + ${Em(e)} × share of time cooling in the last few minutes)`"
+    },
+    "eco": {
+     "__fn": "e=>`Echo counts your total Shards: + p × ${Em(e)} × log₁₀ total Shards`"
+    },
+    "cristalografia": {
+     "__fn": "e=>`Each Infinity adds ${Em(e)} Quench`"
+    },
+    "abismo": {
+     "__fn": "e=>`Shards/s ×${Em(e)} per full stratum`"
+    }
+   }
+  },
+  "hitos": {
+   "titulo": "Smelting milestones",
+   "vista": "Milestones",
+   "progreso": {
+    "__fn": "(e,t)=>`${e} / ${t} Smeltings`"
+   },
+   "todos": "All milestones reached",
+   "proximo": "Next",
+   "proximamente": "Coming soon",
+   "nombres": {
+    "red_auto": "Lattice autobuyer (up to lv4) and auto Infinity from the start",
+    "estratos_auto": "Permeability and Pressure autobuyers; strata start open",
+    "escarcha_auto": "Frost upgrades autobuyer",
+    "fundicion_auto": "Auto Smelting",
+    "compresiones": "Compressions kept; Cascade and Mutations start at their max",
+    "cristales_1e50": "Each cycle starts with 1e50 Crystals",
+    "termostato": "Thermostat: the hot and cold cycle switches by itself",
+    "lupa_auto": "The Loupe moves by itself with the stage of the cycle",
+    "bifurcaciones_auto": "Forks switch by themselves with the mode"
+   }
+  },
+  "temple": {
+   "calentar": "Heat",
+   "enfriar": "Cool",
+   "modo": "Heat mode",
+   "calentando": "Heating: the pile’s heat raises the Temperature",
+   "enfriando": "Cooling: the heat flows into the Eternal Frost",
+   "cambiarA": {
+    "__fn": "e=>`${e} (switch mode)`"
+   },
+   "sinEscarcha": {
+    "__fn": "e=>`Cool unlocks with ${e}.`"
+   },
+   "temple": "Quench",
+   "ciclos": {
+    "__fn": "e=>e===1?`1 cycle`:`${e} cycles`"
+   },
+   "medidor": "Quench cycle: the current Temperature between 300 K and equilibrium",
+   "pico": "peak",
+   "valle": "low",
+   "abre": {
+    "__fn": "e=>`Go above ${e} × equilibrium to start a cycle.`"
+   },
+   "cierra": {
+    "__fn": "(e,t)=>`Cool below ${e} × equilibrium to close the cycle: +${t} Quench.`"
+   },
+   "eq": {
+    "__fn": "e=>`equilibrium ${e}`"
+   },
+   "proximo": {
+    "__fn": "(e,t)=>`Quench ${e}: ${t}.`"
+   },
+   "umbrales": [
+    "the Loupe and Frozen Density (ice side of Compaction)",
+    "Glacier (ice side of Pressure)",
+    "Cold Echo (ice side of Echo)",
+    "Quenched Crystal (ice side of Crystallography)",
+    "Frozen Abyss (ice side of Abyss)"
+   ],
+   "termostato": {
+    "__fn": "(e,t)=>`Thermostat: cools at ${e} and heats at ${t}.`"
+   },
+   "que": "Heating pays more now (production and Glass); cooling grows the Eternal Frost and, when a wide cycle closes, gives Quench: more Embers when smelting and stronger relics."
+  },
+  "motor": {
+   "titulo": "Ember Engine",
+   "temperatura": "Temperature",
+   "maxima": {
+    "__fn": "e=>`max ${e}`"
+   },
+   "densidad": {
+    "__fn": "e=>`+${e} to Density`"
+   },
+   "ignicion": {
+    "__fn": "e=>`Ignition at ${e}`"
+   },
+   "reparto": "Heat split",
+   "guardado": {
+    "__fn": "e=>`Split ${[`I`,`II`,`III`][e]??e+1}`"
+   },
+   "sectores": {
+    "pila": "Pile",
+    "red": "Lattice",
+    "estratos": "Strata",
+    "escarcha": "Frost",
+    "relicario": "Reliquary"
+   },
+   "efecto": {
+    "pila": {
+     "__fn": "e=>`colors and channel ^${e}`"
+    },
+    "red": {
+     "__fn": "e=>`Crystals per Infinity ${e}`"
+    },
+    "estratos": {
+     "__fn": "e=>`strata flow and Glass/s ${e}`"
+    },
+    "escarcha": {
+     "__fn": "e=>`Shards ${e}`"
+    },
+    "relicario": {
+     "__fn": "e=>`set relics ${e}`"
+    }
+   },
+   "parte": {
+    "__fn": "e=>`Share of heat for ${e}, in percent`"
+   },
+   "menos": {
+    "__fn": "e=>`Less heat to ${e}`"
+   },
+   "mas": {
+    "__fn": "e=>`More heat to ${e}`"
+   },
+   "borde": {
+    "__fn": "(e,t)=>`Heat between ${e} and ${t}`"
+   },
+   "abreCon": {
+    "__fn": "e=>`The iris opens further with ${e}.`"
+   },
+   "abierto": "The Engine is fully open.",
+   "cerrado": "Locked",
+   "seAbreCon": {
+    "__fn": "(e,t)=>`Opens when you light ${e}: the flame of the ${t} node in the Lattice, with the node at lv 4 this run.`"
+   },
+   "progresoNivel": {
+    "__fn": "(e,t,n)=>`${e} lv ${t} / ${n}`"
+   },
+   "progresoBrasas": {
+    "__fn": "(e,t)=>`${e} / ${t} Embers`"
+   },
+   "verRequisito": {
+    "__fn": "e=>`${e}: locked. See what it needs`"
+   },
+   "que": {
+    "__fn": "e=>`Heat is Temperature above ${e}. Split it between the sectors: each one multiplies its system by how much it gets. There is no perfect split; change it depending on what holds you back.`"
+   },
+   "brasa": "Ember",
+   "escena": "The Ember Engine: a stone circle with the fire inside and the split ring around it",
+   "vidrio": "Glass"
+  },
+  "pagina": {
+   "secciones": {
+    "frenos": "What holds you back",
+    "reparto": "Heat split",
+    "hitos": "Milestones",
+    "bif": "Forks",
+    "temple": "Temper",
+    "flujo": "Flow",
+    "camino": "Road to Ignition"
+   },
+   "cortos": {
+    "frenos": "Holds",
+    "reparto": "Split",
+    "hitos": "Milestones",
+    "temple": "Temper",
+    "flujo": "Flow",
+    "camino": "Ignition"
+   },
+   "tarjetas": "Engine sections",
+   "sinFrenos": "Nothing holds you back right now.",
+   "frenos": {
+    "fundir_da": {
+     "__fn": "e=>`The next Smelt gives ×${e} total Embers.`"
+    },
+    "cerrar_ciclo": {
+     "__fn": "e=>`You are at the top: cool down and the cycle gives +${e} Temper.`"
+    },
+    "recalentar": {
+     "__fn": "()=>`Cycle closed: heat up to start another.`"
+    },
+    "horno_frio": {
+     "__fn": "()=>`The Kiln is cold: more heat melts more Glass.`"
+    },
+    "escarcha_sin_calor": {
+     "__fn": "()=>`The Frost gets no heat: give it a share in the Split.`"
+    },
+    "espejo_suelto": {
+     "__fn": "()=>`The Mirror copies nothing: aim it at a fire node from the Network.`"
+    },
+    "lupa_sin_calor": {
+     "__fn": "()=>`The Loupe sits on a sector with no heat: move it in the Engine.`"
+    },
+    "nodo_fuego": {
+     "__fn": "()=>`You have the Embers to light a node in the Network.`"
+    },
+    "optica": {
+     "__fn": "()=>`You can afford an Optics piece (in the Kiln).`"
+    },
+    "refrigerante": {
+     "__fn": "e=>`You have the Shards for Coolant lv ${e}.`"
+    }
+   },
+   "flujo": {
+    "entra": "in",
+    "sale": "out",
+    "monedas": {
+     "calor": "Heat",
+     "vidrio": "Glass",
+     "esquirlas": "Shards",
+     "temple": "Temper",
+     "brasas": "Embers",
+     "cristales": "Crystals"
+    },
+    "vias": {
+     "calor.pila": "Pile avalanches",
+     "calor.escarcha": "Discharged into the Frost",
+     "calor.horno": "Makes the Kiln melt",
+     "calor.motor": "Engine split",
+     "calor.lupa": "Focused by the Loupe",
+     "vidrio.horno": "Kiln",
+     "vidrio.cristalografia": "Molten crystal",
+     "vidrio.mejoras_horno": "Kiln upgrades",
+     "vidrio.optica": "Optics",
+     "esquirlas.escarcha": "Eternal Frost",
+     "esquirlas.refrigerante": "Coolant",
+     "esquirlas.mejoras_escarcha": "Frost upgrades",
+     "esquirlas.lente": "Ice lens",
+     "temple.ciclo": "Hot → cold cycle",
+     "temple.templado": "Quenched Crystal (per Infinity)",
+     "temple.brasas": "Multiplies Embers",
+     "temple.reliquias": "Strengthens relics",
+     "brasas.fundicion": "Smelting",
+     "brasas.nodos": "Fire nodes",
+     "brasas.geoda": "Geode",
+     "brasas.espejo": "Mirror",
+     "brasas.bifurcaciones": "Switching sides",
+     "cristales.infinito": "Infinity",
+     "cristales.hito": "3,000 K milestone",
+     "cristales.red": "Network",
+     "cristales.estratos": "Strata"
+    },
+    "kps": {
+     "__fn": "e=>`${e} K/s`"
+    },
+    "ps": {
+     "__fn": "e=>`${e}/s`"
+    },
+    "quieto": "still",
+    "equilibrio": {
+     "__fn": "e=>`at equilibrium (${e})`"
+    },
+    "vez": {
+     "brasas": {
+      "__fn": "e=>`${e} on smelting`"
+     },
+     "temple": {
+      "__fn": "e=>`+${e} per cycle`"
+     },
+     "cristales": {
+      "__fn": "e=>`${e} per Infinity`"
+     },
+     "vidrio": {
+      "__fn": "()=>`per Infinity`"
+     }
+    }
+   },
+   "temple": {
+    "brasas": {
+     "__fn": "e=>`Embers on smelting ×${e}`"
+    },
+    "reliquias": {
+     "__fn": "e=>`Socketed relics ×${e}`"
+    },
+    "umbral": {
+     "__fn": "e=>`Temper ${e}`"
+    },
+    "todos": "Every threshold open.",
+    "termostato": "Thermostat",
+    "termoNota": {
+     "__fn": "(e,t)=>`Cools at ${e} and heats at ${t} × equilibrium.`"
+    }
+   },
+   "camino": {
+    "marcas": {
+     "rojoVivo": "Red hot",
+     "cristales": "Crystals/s",
+     "rojoBlanco": "White hot",
+     "ignicion": "Ignition"
+    },
+    "tope": {
+     "__fn": "e=>`your equilibrium ${e}`"
+    },
+    "falta": {
+     "__fn": "e=>`${e} to go`"
+    },
+    "llegaste": "Ignition!",
+    "barra": {
+     "__fn": "(e,t)=>`Max temperature ${e} of ${t}`"
+    }
+   }
+  },
+  "horno": {
+   "titulo": "The Kiln",
+   "vidrio": "Glass",
+   "porSegundo": "per second",
+   "ritmo": {
+    "__fn": "e=>`${e}/s`"
+   },
+   "apagado": "Melts once all 8 strata are open.",
+   "que": "The bottom of the funnel melts the falling sand into Glass: faster the fuller stratum 8 is. Glass is kept forever.",
+   "nombres": {
+    "temperatura": "Kiln Temperature",
+    "tiro": "Draft",
+    "crisol": "Crucible",
+    "calor_latente": "Latent Heat",
+    "templado": "Annealing"
+   },
+   "efectos": {
+    "temperatura": {
+     "__fn": "(e,t)=>`Glass/s ×${e} → ×${t}`"
+    },
+    "tiro": {
+     "__fn": "(e,t)=>`Heat ×${e} → ×${t}, and strata flow`"
+    },
+    "crisol": {
+     "__fn": "(e,t)=>`Embers per Smelting ×${e} → ×${t}`"
+    },
+    "calor_latente": {
+     "__fn": "(e,t)=>`Temperature +${e} K → +${t} K`"
+    },
+    "templado": {
+     "__fn": "(e,t)=>`set relics ×${e} → ×${t}`"
+    }
+   },
+   "mejorar": {
+    "__fn": "(e,t)=>`Upgrade ${e}. ${t} Glass`"
+   }
+  },
+  "optica": {
+   "titulo": "Optics",
+   "que": "Glass pieces: another way to spend Glass.",
+   "nombres": {
+    "lupa": "Loupe",
+    "prisma": "Prism",
+    "espejo": "Mirror",
+    "lente": "Ice lens"
+   },
+   "efectos": {
+    "lupa": {
+     "__fn": "(e,t,n)=>`its sector ×${e} → ×${t}, others ×${n}`"
+    },
+    "prisma": {
+     "__fn": "(e,t)=>`colors and channel ^${e} → ^${t}`"
+    },
+    "espejo": {
+     "__fn": "(e,t)=>`copies ×${e} → ×${t} of a fire`"
+    },
+    "lente": {
+     "__fn": "(e,t)=>`cooling keeps ×${e} → ×${t}`"
+    }
+   },
+   "abre": {
+    "lupa": {
+     "__fn": "e=>`Opens at Quench ${e}.`"
+    },
+    "espejo": {
+     "__fn": "e=>`Opens with ${e}.`"
+    },
+    "lente": {
+     "__fn": "e=>`Opens with ${e}.`"
+    }
+   },
+   "lupaEn": {
+    "__fn": "e=>`On ${e}: drag it in the Engine.`"
+   },
+   "lupaSola": {
+    "__fn": "e=>`On ${e}: moves by itself.`"
+   },
+   "espejoEn": {
+    "__fn": "e=>`Copies ${e}: aim it from the Network.`"
+   },
+   "espejoSuelto": "No node: aim it from a fire node card in the Network.",
+   "brasas": {
+    "__fn": "e=>`${e} Embers`"
+   },
+   "esquirlas": {
+    "__fn": "e=>`${e} Shards`"
+   },
+   "mejorar": {
+    "__fn": "(e,t)=>`Upgrade ${e}. ${t}`"
+   },
+   "lupa": {
+    "__fn": "e=>`Loupe on ${e}. Drag it to another sector or use the arrow keys`"
+   },
+   "lupaQuieta": {
+    "__fn": "e=>`Loupe on ${e}: moves by itself`"
+   },
+   "apuntar": "Aim the Mirror here",
+   "apuntado": {
+    "__fn": "e=>`The Mirror copies this fire: it counts ×${e}.`"
+   }
+  }
+ }
+}

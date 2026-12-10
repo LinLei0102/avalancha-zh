@@ -1,0 +1,4136 @@
+{
+ "locale": "es-AR",
+ "decimal": ",",
+ "potencia": {
+  "__fn": "(e,t)=>`${e} por diez a la ${t}`"
+ },
+ "diezALa": "diez a la ",
+ "titulo": "Avalancha",
+ "jugar": "Jugar",
+ "continuar": "Continuar",
+ "elegirStats": {
+  "titulo": "Antes de empezar",
+  "texto": "Avalancha puede mandar eventos anónimos de progreso (primera compresión, primer Infinito, cada Defecto…) con el tiempo jugado. Sin cookies ni datos personales. No se manda nada hasta que elijas, y lo podés cambiar en Ajustes → Juego."
+ },
+ "energia": "Energía",
+ "energiaPorSegundo": "por segundo",
+ "densidad": "Densidad",
+ "pila": "La pila de arena. Tocala o apretá la barra espaciadora para soltar un puñado de granos.",
+ "pista": "Tocá la pila",
+ "escala": {
+  "__fn": "e=>`1 grano = 10${[...String(e)].map(e=>`⁰¹²³⁴⁵⁶⁷⁸⁹`[+e]).join(``)} granos`"
+ },
+ "avalancha": {
+  "__fn": "e=>`Avalancha ×${e.toLocaleString(`es-AR`)}`"
+ },
+ "anillo": {
+  "__fn": "(e,t)=>`Anillo ${e} · ×${Mm(t)}`"
+ },
+ "reducirDestellos": "Reducir destellos",
+ "ajustes": "Ajustes",
+ "sismografo": "Sismógrafo: el tamaño de cada avalancha de la pila en los últimos 20 segundos",
+ "anillos": {
+  "__fn": "e=>e===1?`1 anillo`:`${e.toLocaleString(`es-AR`)} anillos`"
+ },
+ "tienda": "Tienda",
+ "abrirTienda": "Abrir la tienda",
+ "cerrarTienda": "Cerrar la tienda",
+ "modo": "Modo de compra",
+ "modos": {
+  "x1": "x1",
+  "x10": "x10",
+  "max": "Máx"
+ },
+ "comprarTodo": "Comprar todo",
+ "teclaComprarTodo": "M",
+ "nivel": {
+  "__fn": "e=>`Nv ${e.toLocaleString(`es-AR`)}`"
+ },
+ "comprar": "Comprar",
+ "comprarCuantos": {
+  "__fn": "e=>`+${e.toLocaleString(`es-AR`)}`"
+ },
+ "caudal": "Caudal",
+ "efectoCaudal": {
+  "__fn": "e=>e===`1`?`1 grano/s`:`${e} granos/s`"
+ },
+ "colores": [
+  "Ámbar",
+  "Coral",
+  "Jade",
+  "Violeta"
+ ],
+ "alturaColor": [
+  "celdas con 3 granos",
+  "celdas con 2 granos",
+  "celdas vacías",
+  "celdas con 1 grano"
+ ],
+ "mult": {
+  "__fn": "e=>`×${e}`"
+ },
+ "factor": {
+  "base": "base",
+  "niveles": "niveles",
+  "hitos": "hitos",
+  "mutacion": "Mutación",
+  "reliquia": "Reliquia",
+  "cauce": "Cauce",
+  "densidad": "Densidad",
+  "estratos": "Estratos",
+  "inercia": "Inercia",
+  "perm": "Permeabilidad",
+  "caudal": "Caudal",
+  "empuje": "empuje del de abajo"
+ },
+ "compresion": {
+  "__fn": "e=>`Compresión ${e.toLocaleString(`es-AR`)}`"
+ },
+ "compresionesHechas": {
+  "__fn": "(e,t)=>t?`${e}/${t} compresiones`:`${e} compresiones`"
+ },
+ "compresionesTodas": "todas hechas",
+ "meta": {
+  "__fn": "e=>`1e${Math.floor(e)}`"
+ },
+ "comprimir": "Comprimir",
+ "formato": {
+  "palabras": [
+   [
+    {
+     "__num": 63
+    },
+    "mil decillones",
+    "mil decillones"
+   ],
+   [
+    {
+     "__num": 60
+    },
+    "decillón",
+    "decillones"
+   ],
+   [
+    {
+     "__num": 57
+    },
+    "mil nonillones",
+    "mil nonillones"
+   ],
+   [
+    {
+     "__num": 54
+    },
+    "nonillón",
+    "nonillones"
+   ],
+   [
+    {
+     "__num": 51
+    },
+    "mil octillones",
+    "mil octillones"
+   ],
+   [
+    {
+     "__num": 48
+    },
+    "octillón",
+    "octillones"
+   ],
+   [
+    {
+     "__num": 45
+    },
+    "mil septillones",
+    "mil septillones"
+   ],
+   [
+    {
+     "__num": 42
+    },
+    "septillón",
+    "septillones"
+   ],
+   [
+    {
+     "__num": 39
+    },
+    "mil sextillones",
+    "mil sextillones"
+   ],
+   [
+    {
+     "__num": 36
+    },
+    "sextillón",
+    "sextillones"
+   ],
+   [
+    {
+     "__num": 33
+    },
+    "mil quintillones",
+    "mil quintillones"
+   ],
+   [
+    {
+     "__num": 30
+    },
+    "quintillón",
+    "quintillones"
+   ],
+   [
+    {
+     "__num": 27
+    },
+    "mil cuatrillones",
+    "mil cuatrillones"
+   ],
+   [
+    {
+     "__num": 24
+    },
+    "cuatrillón",
+    "cuatrillones"
+   ],
+   [
+    {
+     "__num": 21
+    },
+    "mil trillones",
+    "mil trillones"
+   ],
+   [
+    {
+     "__num": 18
+    },
+    "trillón",
+    "trillones"
+   ],
+   [
+    {
+     "__num": 15
+    },
+    "mil billones",
+    "mil billones"
+   ],
+   [
+    {
+     "__num": 12
+    },
+    "billón",
+    "billones"
+   ],
+   [
+    {
+     "__num": 9
+    },
+    "mil millones",
+    "mil millones"
+   ],
+   [
+    {
+     "__num": 6
+    },
+    "millón",
+    "millones"
+   ],
+   [
+    {
+     "__num": 3
+    },
+    "mil",
+    "mil"
+   ]
+  ],
+  "banda": [
+   "infinito y más allá",
+   "una bocha",
+   "una banda",
+   "un montón",
+   "bastante",
+   "algo",
+   "poquito",
+   "nada"
+  ],
+  "roma": "demasiado para Roma",
+  "arena": {
+   "__fn": "e=>`×${e} Tierras de arena`"
+  },
+  "nombres": {
+   "cientifica": "Científica",
+   "ingenieria": "Ingeniería",
+   "letras": "Letras",
+   "palabras": "En palabras",
+   "logaritmica": "Logarítmica",
+   "mixta": "Mixta",
+   "pila": "Pila",
+   "arena": "Arena de la Tierra",
+   "romanos": "Romanos",
+   "binario": "Binario",
+   "banda": "Una banda",
+   "ciego": "Ciego"
+  }
+ },
+ "progreso": {
+  "__fn": "e=>`${Math.floor(e*100)} %`"
+ },
+ "duracion": {
+  "__fn": "e=>e<60?`${Math.ceil(e)} s`:e<3600?`${Math.ceil(e/60)} min`:`${Math.floor(e/3600)} h ${Math.floor(e%3600/60)} min`"
+ },
+ "densidadNueva": {
+  "__fn": "e=>`Densidad ^${e}`"
+ },
+ "compresionesSeguidas": {
+  "__fn": "e=>`×${e}`"
+ },
+ "haciaInfinito": "Infinito",
+ "caminoInfinito": {
+  "__fn": "e=>`Camino al Infinito: ${e}`"
+ },
+ "carambano": {
+  "nombre": "Hacia la Capa 2",
+  "valor": {
+   "__fn": "e=>`Cristales totales ${e} / 1e308`"
+  }
+ },
+ "auto": "auto",
+ "manual": "manual",
+ "autoDe": {
+  "__fn": "e=>`Autocomprador de ${e}`"
+ },
+ "compresionAuto": "Comprimir sola al llegar a la meta",
+ "bloqueada": "Bloqueada",
+ "requisito": {
+  "cascada": {
+   "__fn": "(e,t)=>`Se abre con ${e} compresiones (llevás ${t}).`"
+  },
+  "mutaciones": {
+   "__fn": "(e,t,n)=>`Se abren con ${e} compresiones (llevás ${t}) y llegar a ${n} de Energía.`"
+  }
+ },
+ "pestanas": {
+  "tienda": "Tienda",
+  "cascada": "Cascada",
+  "mutaciones": "Mutaciones"
+ },
+ "explicacion": {
+  "cascada": "Las avalanchas grandes rinden más que proporcionalmente: cuantos más granos tiene la pila, más multiplica.",
+  "mutaciones": "Mejoras permanentes: no se pierden al comprimir."
+ },
+ "cascada": "Cascada",
+ "mutaciones": {
+  "caudal": "Caudal",
+  "colores": "Colores",
+  "expansion": "Expansión",
+  "cascada": "Cascada"
+ },
+ "efectoMutacion": {
+  "caudal": {
+   "__fn": "e=>`Caudal ×${e}`"
+  },
+  "colores": {
+   "__fn": "e=>`todo vale ×${e}`"
+  },
+  "expansion": {
+   "__fn": "e=>`cada anillo ×${e}`"
+  },
+  "cascada": {
+   "__fn": "e=>`+${e} a la Cascada`"
+  }
+ },
+ "nivelMaximo": "Máximo",
+ "masAlla": "Más allá del Infinito: cada nivel cuesta ×10 más que el anterior",
+ "infinito": "∞",
+ "capas": {
+  "barra": "Capas",
+  "arena": "Arena",
+  "cristalizacion": "Crista­lización",
+  "automatizacion": "Automati­zación",
+  "capa2": "Fun­dición",
+  "motor": "Motor",
+  "capa3": "Capa 3",
+  "proximamente": "Próximamente",
+  "finCapa1": "Juntaste 1e308 Cristales. Debajo del hielo, algo arde.",
+  "finCapa2": {
+   "__fn": "e=>`Llegaste a ${e}. La arena se volvió plasma, y su borde, un círculo.`"
+  }
+ },
+ "automat": {
+  "titulo": "Automatización",
+  "encender": "Encender todo",
+  "apagar": "Apagar todo",
+  "grupos": {
+   "arena": "Arena",
+   "compresion": "Compresión",
+   "cristalizacion": "Cristalización",
+   "reliquias": "Reliquias",
+   "escarcha": "Escarcha",
+   "fundicion": "Fundición",
+   "red": "Red",
+   "estratos": "Estratos",
+   "temple": "Temple",
+   "optica": "Óptica"
+  },
+  "nombres": {
+   "caudal": "Caudal",
+   "cascada": "Cascada",
+   "mutaciones": "Mutaciones",
+   "compresion_auto": "Compresión",
+   "infinito": "Infinito",
+   "escarcha": "Romper la Escarcha",
+   "escarcha_mejoras": "Mejoras de la Escarcha",
+   "fundicion": "Fundición",
+   "red": "Nodos de la Red",
+   "estratos_perm": "Permeabilidad de los estratos",
+   "estratos_pres": "Presión de los estratos",
+   "termostato": "Termostato",
+   "bifurcaciones": "Bifurcaciones",
+   "lupa": "Lupa"
+  },
+  "que": {
+   "red": "Hasta nv4, lo más barato primero",
+   "cascada": "Lo más barato primero, dejando Energía para los colores",
+   "mutaciones": "Las cuatro, lo más barato primero",
+   "estratos_perm": "El estrato más barato primero, dejando Cristales para la Red",
+   "estratos_pres": "El estrato más barato primero, dejando Cristales para la Red",
+   "termostato": "Calentar y Enfriar solos",
+   "bifurcaciones": "Fuego al calentar, hielo al enfriar",
+   "lupa": "Sobre Pila al empezar la vuelta; después, donde va más calor"
+  },
+  "interruptor": {
+   "__fn": "e=>`Autocomprador de ${e}`"
+  },
+  "cada": "Cada",
+  "seg": "s",
+  "cantidad": "Cantidad",
+  "cantidades": {
+   "0": "máx",
+   "1": "×1",
+   "10": "×10"
+  },
+  "condicion": "Condición",
+  "compresion": {
+   "umbral": "Al llegar al umbral",
+   "esperar": "Esperar más"
+  },
+  "esperar": "Segundos de espera",
+  "infinito": {
+   "llegar": "Apenas llegás",
+   "multiplicar": "Multiplicar mis Cristales",
+   "cristales": "Al llegar a X Cristales"
+  },
+  "veces": "Veces",
+  "entendido": {
+   "__fn": "e=>`= ${e}`"
+  },
+  "numeroMal": "Escribí un número: 1e12, 1,5e30 o 1000000.",
+  "cristales": "Cristales",
+  "daria": {
+   "__fn": "e=>`Hoy el Infinito da ${e}`"
+  },
+  "apenas": "Hace el Infinito apenas llegás.",
+  "mejora": "Con Romper el Infinito (Ruptura nv1) puede esperar a multiplicar tus Cristales o a dar X Cristales.",
+  "multiplicarNota": {
+   "__fn": "e=>`Hace Infinito cuando daría ${e} veces tus Cristales de ahora.`"
+  },
+  "reliquia": "Reliquia de cada Infinito",
+  "bloqueado": {
+   "__fn": "e=>`Con ${e} compresiones o Memoria nv1`"
+  },
+  "memoria": {
+   "__fn": "e=>`Con Memoria nv${e}`"
+  },
+  "regla": "Regla",
+  "deshielo": "Con Deshielo (Red, anillo 3)",
+  "escarchaNota": {
+   "__fn": "e=>`La rompe apenas llega al Punto de ruptura. Hoy daría ${e}.`"
+  },
+  "deshieloFuego": "Con Deshielo automático (fuego)",
+  "termostatoEnfria": "Enfriar al llegar a",
+  "termostatoCalienta": "Calentar debajo de",
+  "delEquilibrio": "× equilibrio",
+  "termostatoNota": {
+   "__fn": "(e,t)=>`Un ciclo pide pasar ${e} y bajar de ${t}: más amplio da más Temple pero tarda más.`"
+  },
+  "escarchaMejorasNota": "Compra Cristalización continua, Fulgor y Templanza, la más barata primero.",
+  "reliquiaFuego": "Relicario de fuego: cada Infinito trae una reliquia de cada tipo; se fusionan y se engarzan solas.",
+  "memoriaEterna": "Con Memoria eterna (fuego)",
+  "fundicion": {
+   "llegar": "Apenas llegás",
+   "multiplicar": "Multiplicar mis Brasas"
+  },
+  "brasasX": "Brasas ×",
+  "fundicionDaria": {
+   "__fn": "e=>`Hoy la Fundición da ${e}`"
+  },
+  "fundicionApenas": "Funde apenas llegás a 1e308 Cristales totales (fuera de un Defecto).",
+  "fundicionMejora": "Con Fusión del Infinito puede esperar a multiplicar tus Brasas totales.",
+  "fundicionNota": {
+   "__fn": "e=>`Funde cuando tus Brasas totales quedarían ×${e}.`"
+  },
+  "fundiciones": {
+   "__fn": "e=>e===1?`Fundí 1 vez`:`Fundí ${e} veces`"
+  }
+ },
+ "cristal": {
+  "cristales": "Cristales",
+  "porSegundo": {
+   "__fn": "e=>`+${e} por segundo`"
+  },
+  "porSegundoQue": "Hito de Temperatura: cada segundo ganás los Cristales de tu último Infinito.",
+  "esquirlas": "Esquirlas",
+  "cuantasEsquirlas": {
+   "__fn": "e=>e===`1`?`1 Esquirla`:`${e} Esquirlas`"
+  },
+  "escarcha": {
+   "cerrada": "La Escarcha se abre con el hito de la 1.1: el Estrato 8 lleno teniendo los cuatro primeros Defectos.",
+   "vidrio": "En el Defecto Vidrio no hay Escarcha: no crece ni suma.",
+   "total": {
+    "__fn": "(e,t,n)=>`Espesor ${e} de ${t} → cada derrumbe vale ×${n}`"
+   },
+   "escena": "La placa de Escarcha sobre la pila: engorda sola y se rompe en hexágonos.",
+   "espesor": "Espesor",
+   "porMinuto": {
+    "__fn": "e=>`+${e} por min`"
+   },
+   "aporte": "Suma",
+   "aporteQue": "La Escarcha suma m × espesor a log₁₀ V. Como V va elevada a la Densidad, cada derrumbe vale este número más.",
+   "aporteCuenta": {
+    "__fn": "(e,t,n,r)=>`10^(${e} × ${t} × Densidad ${n}) = ×${r}`"
+   },
+   "ruptura": "Ruptura",
+   "rupturaQue": "El Punto de ruptura: el espesor tope. Al llegar se puede romper; si no la rompés, se queda ahí sin perder nada.",
+   "rupturaCuenta": {
+    "__fn": "(e,t)=>`P = ${e} · Umbral ×${t}`"
+   },
+   "crecimiento": "Crecimiento",
+   "crecimientoQue": "Cuánto engorda por minuto. Cada factor lo multiplica.",
+   "factores": {
+    "base": "Base",
+    "presion": "Presión",
+    "crecimiento": "Crecimiento",
+    "germen": "Germen",
+    "eco2": "Eco II",
+    "fatiga": "Fatiga",
+    "hieloYFuego": "Hielo y fuego",
+    "templanza": "Templanza",
+    "enfriando": "Enfriando"
+   },
+   "barra": "Progreso al Punto de ruptura",
+   "rompeEn": {
+    "__fn": "e=>`rompe en ~${e}`"
+   },
+   "lista": "¡Llegó al Punto de ruptura!",
+   "romper": "Romper la Escarcha",
+   "romperDa": {
+    "__fn": "e=>`Da ${e} y vuelve a empezar`"
+   },
+   "sola": "Deshielo la rompe sola al llegar",
+   "ahora": {
+    "__fn": "e=>`Ahora: ${e}`"
+   },
+   "siguiente": {
+    "__fn": "e=>`Siguiente: ${e}`"
+   },
+   "mejoras": {
+    "crecimiento": [
+     "Crecimiento",
+     "Crece más rápido: llega antes al Punto de ruptura y rompés más seguido.",
+     {
+      "__fn": "e=>`g ×${e}`"
+     },
+     {
+      "__fn": "e=>`g × ${e}^nivel`"
+     }
+    ],
+    "brillo": [
+     "Brillo",
+     "Cada orden de espesor multiplica más la producción mientras crece.",
+     {
+      "__fn": "e=>`m = ${e}`"
+     },
+     {
+      "__fn": "e=>`m × ${e}^nivel`"
+     }
+    ],
+    "umbral": [
+     "Umbral",
+     "Sube el Punto de ruptura: tarda más en llegar, pero suma más y da más Esquirlas.",
+     {
+      "__fn": "e=>`P = ${e}`"
+     },
+     {
+      "__fn": "e=>`P × ${e}^nivel`"
+     }
+    ]
+   },
+   "nv": {
+    "__fn": "e=>`nv ${e}`"
+   },
+   "que": "Crece sola hasta su Punto de ruptura y, mientras crece, multiplica la producción. Al llegar, rompela: da Esquirlas y vuelve a empezar (si no, espera en el tope sin perder nada). Con Esquirlas: Crecimiento llega antes, Brillo multiplica más y Umbral sube el tope.",
+   "eterna": {
+    "total": {
+     "__fn": "(e,t)=>`Escarcha eterna: espesor ${e}, multiplica la producción ×${t}`"
+    },
+    "ruptura": "Templanza",
+    "rupturaQue": {
+     "__fn": "e=>`Pasado este espesor la Escarcha eterna sigue creciendo, pero cada vez más lento: × (P / espesor)^${e}.`"
+    },
+    "esquirlas": "Esquirlas por segundo",
+    "esquirlasQue": "La Escarcha eterna no se rompe: da Esquirlas todo el tiempo, más cuanto más gruesa está.",
+    "esquirlasCuenta": {
+     "__fn": "(e,t,n,r,i,a)=>`${e} × (${t} / ${n})^${r} × Geoda ${i} × Motor ${a}`"
+    },
+    "porSegundo": {
+     "__fn": "e=>`+${e} por s`"
+    },
+    "sigue": "No se rompe: sigue creciendo también entre Fundiciones.",
+    "frena": {
+     "__fn": "e=>`Pasó la Templanza: crece ×${e} más lento`"
+    },
+    "mejoras": {
+     "crecimiento": [
+      "Cristalización continua",
+      "Crece más rápido, sin tope.",
+      {
+       "__fn": "e=>`g ×${e}`"
+      },
+      {
+       "__fn": "e=>`g × ${e}^nivel`"
+      }
+     ],
+     "brillo": [
+      "Fulgor",
+      "Cada orden de espesor multiplica más la producción.",
+      {
+       "__fn": "e=>`m = ${e}`"
+      },
+      {
+       "__fn": "e=>`m × ${e}^nivel`"
+      }
+     ],
+     "umbral": [
+      "Templanza",
+      "Sube el espesor donde la Escarcha eterna empieza a crecer más lento.",
+      {
+       "__fn": "e=>`P = ${e}`"
+      },
+      {
+       "__fn": "e=>`P × ${e}^nivel`"
+      }
+     ]
+    },
+    "que": "La Escarcha eterna no se rompe: crece siempre (más lento pasada la Templanza), multiplica la producción y da Esquirlas por segundo. Sus mejoras son permanentes."
+   },
+   "fuego": {
+    "geoda": [
+     "Geoda",
+     {
+      "__fn": "e=>`Las Esquirlas por segundo de la Escarcha eterna ×${e} por nivel. Se paga con Brasas y es para siempre.`"
+     },
+     {
+      "__fn": "e=>`Esquirlas/s ×${e}`"
+     }
+    ]
+   },
+   "tenesBrasas": {
+    "__fn": "e=>`Tenés ${e} Brasas.`"
+   },
+   "refrigerante": "Refrigerante",
+   "refrigeranteQue": {
+    "__fn": "(e,t)=>`Enfriar baja la Temperatura más rápido: ×(1 + ${e} × nivel).${t} Se paga con Esquirlas y es para siempre.`"
+   },
+   "refrigeranteGratis": {
+    "__fn": "e=>` Deshielo de fuego suma ${e} niveles gratis.`"
+   },
+   "refrigeranteEfecto": {
+    "__fn": "e=>`Enfriar ×${e}`"
+   }
+  },
+  "totales": "Cristales totales",
+  "sistemas": "Sistemas de Cristalización",
+  "pantallas": {
+   "red": "Red",
+   "estratos": "Estratos",
+   "defectos": "Defectos",
+   "escarcha": "Escarcha",
+   "relicario": "Relicario"
+  },
+  "vacia": "Todavía no hay nada acá.",
+  "ganados": {
+   "__fn": "e=>e===`1`?`+1 Cristal`:`+${e} Cristales`"
+  },
+  "ganadosVarios": {
+   "__fn": "(e,t)=>`+${e} Cristales en ${t} Infinitos`"
+  },
+  "topada": "Avalancha se actualizó. Tu partida llegó al límite de la Capa 1 (1e308 Cristales): quedó en el tope, lista para la Capa 2.",
+  "alInfinito": {
+   "__fn": "(e,t)=>`Cristales al hacer Infinito: ${e} (${t}/min)`"
+  },
+  "intro": [
+   "La pila llegó al Infinito y se cristalizó.",
+   "Cada Infinito te da Cristales, que se gastan acá.",
+   "La Arena empieza de nuevo, y cada vez va a ir más rápido."
+  ],
+  "seguir": "Seguir",
+  "relicario": {
+   "que": "Solo las reliquias engarzadas dan efecto. Cada tres iguales se funden en una del color siguiente.",
+   "tipos": {
+    "cauce": [
+     "Cauce",
+     {
+      "__fn": "e=>`El valor de los colores ^${Pm(1+e)}`"
+     }
+    ],
+    "cascada": [
+     "Cascada",
+     {
+      "__fn": "e=>`Exponente c de la Cascada +${Pm(e)}`"
+     }
+    ],
+    "mutaciones": [
+     "Mutaciones",
+     {
+      "__fn": "e=>`Las Mutaciones de Caudal y Colores ^${Pm(1+e)}`"
+     }
+    ]
+   },
+   "grado": {
+    "__fn": "(e,t)=>t?`${e} +${t}`:e"
+   },
+   "elegir": "Elegí qué hace tu reliquia",
+   "elegirQue": "Lleva grabada la pila de este Infinito. Es Ámbar; tres iguales se fusionan en una Coral.",
+   "ganadas": {
+    "__fn": "e=>`Reliquias: ${e}`"
+   },
+   "deDos": {
+    "__fn": "e=>`Reliquia ${e} de 2`"
+   },
+   "lasDos": "Las dos del mismo tipo",
+   "faltan": {
+    "__fn": "e=>e===1?`Con esta se fusionan tres → Coral`:`Faltan ${e} para la próxima fusión`"
+   },
+   "llenoPop": "Inventario lleno: esta reliquia va a esperar aparte hasta que fusiones y hagas lugar. No se pierde.",
+   "esperando": {
+    "__fn": "e=>`${e===1?`Una reliquia espera`:`${e} reliquias esperan`} lugar: fusioná para que entre${e===1?``:`n`} al inventario.`"
+   },
+   "notaAuto": {
+    "__fn": "(e,t)=>`El Infinito automático eligió la reliquia ${e} con la regla «${t}».`"
+   },
+   "configurar": "Configurar",
+   "entendido": "Entendido",
+   "espera": "La próxima reliquia llega con el próximo Infinito.",
+   "ambar": {
+    "__fn": "e=>`${e} de 3 Ámbar para fusionar`"
+   },
+   "inventario": "Inventario",
+   "inventarioVacio": "Cada Infinito te deja una reliquia con su pila.",
+   "ocupados": {
+    "__fn": "(e,t)=>`${e}/${t}`"
+   },
+   "lleno": "Inventario lleno: las reliquias nuevas esperan aparte hasta que fusiones y hagas lugar. Con Engarces II se fusionan solas.",
+   "fusionar": "Fusionar",
+   "fusionarTodo": "Fusionar todo",
+   "pulir": {
+    "__fn": "e=>`Pulir → ${e}`"
+   },
+   "disolver": "Disolver",
+   "disolverSeguro": "¿Disolver? Tocá de nuevo",
+   "disolverQue": "Disolver: la reliquia desaparece y libera su casillero. Con la Escarcha abierta da Esquirlas (un décimo de lo que cuesta pulirla).",
+   "llenoAuto": {
+    "__fn": "e=>`Inventario lleno: la regla eligió ${e} para fusionar y hacer lugar`"
+   },
+   "pulidoQue": "Pulir: gastás Esquirlas y la reliquia sube un color sin fusionar.",
+   "fusion": {
+    "__fn": "e=>`3 iguales → 1 ${e}`"
+   },
+   "deInfinito": {
+    "__fn": "e=>e?`Pila del Infinito ${e}`:`De antes del inventario`"
+   },
+   "engarces": "Engarces",
+   "vacio": "Engarce vacío",
+   "comoEngarzar": "Arrastrá una reliquia a un engarce, o tocala y tocá el engarce. Arrastrá una sobre otra igual para fusionar.",
+   "puesta": "Engarzada",
+   "suelta": "Sin engarzar: no da efecto",
+   "total": "Lo engarzado suma",
+   "nada": "Nada engarzado: las reliquias no dan efecto.",
+   "engarzar": {
+    "__fn": "e=>`Engarzar ${e}`"
+   },
+   "resumen": {
+    "titulo": "Engarzadas",
+    "solas": {
+     "__fn": "e=>`${e===1?`Una reliquia guardada`:`${e} reliquias guardadas`}: se fusionan y se engarzan solas las mejores.`"
+    },
+    "esperan": {
+     "__fn": "e=>`${e===1?`Una espera`:`${e} esperan`} lugar.`"
+    },
+    "multiplica": "Qué las multiplica",
+    "base": "Las engarzadas",
+    "recocido": {
+     "__fn": "e=>`Recocido nv ${e} · Horno`"
+    },
+    "temple": {
+     "__fn": "e=>`Temple ${e} · Motor`"
+    },
+    "sector": "Relicario · Motor",
+    "lava": "Engaste de lava: +1 nivel",
+    "fuegoX": "Relicario de fuego · Red",
+    "inventario": "Inventario",
+    "inventarioQue": {
+     "__fn": "(e,t)=>`${e} de ${t}: tres iguales se fusionan en una del color siguiente`"
+    },
+    "total": "Lo que llega a la Arena",
+    "enTotal": "En total",
+    "nivel": {
+     "__fn": "e=>`nivel ${e+1}`"
+    }
+   },
+   "quitar": {
+    "__fn": "e=>`Quitar ${e}`"
+   },
+   "pieza": {
+    "__fn": "(e,t)=>`${e} ${t}`"
+   },
+   "regla": {
+    "titulo": "Elección automática",
+    "nota": "Si no elegís en 30 s, o con el Infinito automático.",
+    "modos": {
+     "completar": "Completar fusiones",
+     "fijo": "Tipo fijo",
+     "rotar": "Rotar",
+     "subir": "Subir el más bajo",
+     "prioridad": "Prioridad"
+    },
+    "orden": "Orden",
+    "subir": {
+     "__fn": "e=>`Subir ${e}`"
+    },
+    "fusionar": "Fusionar solas (con Engarces II)",
+    "equipar": "Engarzar siempre las mejores"
+   },
+   "hay": "Hay una reliquia para elegir",
+   "fuego": "Relicario de fuego: llega una reliquia de cada tipo cada pocos segundos. Se fusionan solas y se engarza la mejor de cada tipo.",
+   "todoAuto": "Todo automático"
+  },
+  "defectos": {
+   "que": "Un Defecto es un Infinito con una regla rota. Entrar te saca de la corrida sin Cristales. Si llegás a la meta te da los Cristales de ese Infinito, una reliquia y la recompensa para siempre. Podés abandonar cuando quieras, sin castigo.",
+   "nombres": {
+    "vacancia": "Vacancia",
+    "dislocacion": "Dislocación",
+    "macla": "Macla",
+    "impureza": "Impureza",
+    "fatiga": "Fatiga",
+    "frontera": "Frontera",
+    "inclusion": "Inclusión",
+    "vidrio": "Vidrio"
+   },
+   "cristal": {
+    "vacancia": "Falta un átomo en la red",
+    "dislocacion": "Media red se corrió",
+    "macla": "La red se refleja en un plano",
+    "impureza": "Un átomo que no es de acá",
+    "fatiga": "La red se cansa de tanto cargar",
+    "frontera": "Dos granos que no encajan",
+    "inclusion": "Una burbuja atrapada adentro",
+    "vidrio": "Sin red: átomos sin orden"
+   },
+   "regla": {
+    "vacancia": {
+     "__fn": "e=>e<=1?`Violeta se compra, pero no multiplica.`:e>=4?`Los colores se compran, pero ninguno multiplica.`:`Los ${e} colores más caros se compran, pero no multiplican.`"
+    },
+    "dislocacion": {
+     "__fn": "e=>`La Cascada no funciona y la Presión vale ×${Nm(e)}.`"
+    },
+    "macla": {
+     "__fn": "e=>`No hay Mutaciones y la Densidad vale ×${Nm(e)}.`"
+    },
+    "impureza": {
+     "__fn": "(e,t=.5)=>`Los derrumbes por grano tienen tope 1e${e} y los colores valen ${t===.5?`a la mitad (^0,5)`:`^${Pm(t)}`}.`"
+    },
+    "fatiga": {
+     "__fn": "e=>`La producción se divide por 10 cada ${Nm(e/60)} min de corrida. Comprimir reinicia el reloj.`"
+    },
+    "frontera": {
+     "__fn": "e=>`La Densidad vale 1.`"
+    },
+    "inclusion": {
+     "__fn": "e=>`La Presión de los Estratos no cuenta. Para avanzar quedan la Escarcha y el Eco.`"
+    },
+    "vidrio": {
+     "__fn": "e=>`Sin Relicario, sin Eco, sin Escarcha, los estratos quietos y sin bonos de Cristales. Solo queda la Red.`"
+    }
+   },
+   "recompensa": {
+    "vacancia": {
+     "__fn": "(e,t)=>`El hito de cada color ×${Nm(e)} → ×${Nm(t)}`"
+    },
+    "dislocacion": {
+     "__fn": "(e,t)=>`Cada anillo ×${Nm(e)} → ×${Nm(t)}`"
+    },
+    "macla": {
+     "__fn": "(e,t)=>`Colores más baratos: su término cuadrático ×${Nm(t)}`"
+    },
+    "impureza": {
+     "__fn": "(e,t)=>`Cascada: +${Nm(t)} a c`"
+    },
+    "fatiga": {
+     "__fn": "(e,t)=>`La Escarcha crece ×${Nm(t)}`"
+    },
+    "frontera": {
+     "__fn": "(e,t)=>`Densidad +${Nm(t)}`"
+    },
+    "inclusion": {
+     "__fn": "(e,t)=>`Punto de ruptura de la Escarcha ×${Nm(t)}`"
+    },
+    "vidrio": {
+     "__fn": "(e,t)=>`Cristales ×${Nm(10**t)}`"
+    }
+   },
+   "rotulos": {
+    "regla": "Regla",
+    "meta": "Meta",
+    "requisito": "Requisito",
+    "recompensa": "Recompensa",
+    "cambia": "Lo que cambia ahora"
+   },
+   "meta": {
+    "__fn": "e=>`1e${e} de Energía`"
+   },
+   "requisito": {
+    "__fn": "(e,t,n,r)=>`${e?`Defectos II`:`Defectos`} nv${t} en la Red`+(n?` y ${n} estratos abiertos`:``)+(r?` y 1e${r} Cristales totales`:``)"
+   },
+   "falta": {
+    "hecho": "Superado: la recompensa ya es tuya.",
+    "otro": "Hay otro Defecto en curso.",
+    "anterior": {
+     "__fn": "e=>`Primero superá ${e}.`"
+    },
+    "red": {
+     "__fn": "(e,t)=>`Pide el nodo ${e?`Defectos II`:`Defectos`} en nv${t}.`"
+    },
+    "estratos": {
+     "__fn": "(e,t)=>`Pide ${e} estratos abiertos (tenés ${t}).`"
+    },
+    "cristales": {
+     "__fn": "(e,t)=>`Pide 1e${e} Cristales totales (tenés ${t}).`"
+    }
+   },
+   "entrar": "Entrar",
+   "entrarQue": "Sale de esta corrida sin Cristales.",
+   "abandonar": "Abandonar",
+   "abandonarQue": "Sin castigo: volvés a una corrida normal.",
+   "superado": "Superado",
+   "enCurso": "En curso",
+   "cerrado": "Cerrado",
+   "volver": {
+    "__fn": "(e,t)=>`Para la próxima, conviene volver con ${e} Cristales totales (tenés ${t}).`"
+   },
+   "enArena": {
+    "__fn": "e=>`Defecto · ${e}`"
+   },
+   "entrado": {
+    "__fn": "e=>`Entraste a ${e}`"
+   },
+   "abandonado": {
+    "__fn": "e=>`Abandonaste ${e}`"
+   },
+   "ganado": {
+    "__fn": "(e,t)=>`${e} superado · ${t}`"
+   },
+   "mult": {
+    "violeta": "Violeta",
+    "cascada": "Cascada",
+    "presion": "Presión",
+    "densidad": "Densidad",
+    "mutaciones": "Mutaciones",
+    "derrumbes": "Derrumbes por grano",
+    "colores": "Colores",
+    "fatiga": "Producción",
+    "reloj": "÷10 en",
+    "escarcha": "Escarcha",
+    "eco": "Eco",
+    "reliquias": "Reliquias"
+   },
+   "fuera": {
+    "__fn": "e=>`fuera ${e}`"
+   },
+   "emblema": {
+    "__fn": "(e,t)=>`${e}: ${t}`"
+   },
+   "lista": "Los cuatro Defectos, en orden",
+   "grupos": [
+    "Defectos",
+    "Defectos II"
+   ],
+   "carga": {
+    "__fn": "(e,t)=>`Carga ${e} de ${t}`"
+   },
+   "cargas": {
+    "__fn": "(e,t)=>`${e} de ${t} cargas superadas`"
+   },
+   "porCarga": {
+    "__fn": "(e,t)=>`Una vez: +${e} Brasas y M_B ×${Pm(t)} para siempre`"
+   },
+   "combinada": {
+    "__fn": "(e,t)=>`Combinada con ${e}: ${t}`"
+   },
+   "fundida": {
+    "sin_enfriar": "Fundida: no se puede Enfriar.",
+    "siempre_frio": "Fundida: enfría todo el tiempo, no se puede Calentar.",
+    "sin_calor_pila": "Fundida: las avalanchas no dan calor.",
+    "horno_apagado": "Fundida: la Temperatura no multiplica la producción."
+   },
+   "premioOptica": {
+    "__fn": "e=>`Para siempre: ${e} +1 nivel`"
+   },
+   "premioCiclo": {
+    "temple_x": {
+     "__fn": "e=>`Para siempre: Temple por ciclo ×${Nm(e)}`"
+    },
+    "teq_K": {
+     "__fn": "e=>`Para siempre: Temperatura de equilibrio +${Nm(e)} K`"
+    },
+    "refrig": {
+     "__fn": "e=>`Para siempre: +${Nm(e)} niveles de Refrigerante`"
+    },
+    "calor_x": {
+     "__fn": "e=>`Para siempre: calor de la pila ×${Nm(e)}`"
+    }
+   },
+   "cargaGanada": {
+    "__fn": "(e,t,n)=>`${e}: carga ${t} superada · +${n} Brasas`"
+   }
+  },
+  "estratos": {
+   "cerrado": "Los Estratos son lo que te deja ir más allá del Infinito: se abren con el nodo Estratos de la Red, que pide Romper el Infinito.",
+   "que": "La arena que se escurre de la pila llena el estrato 1, y cada estrato alimenta al de abajo. Cuanto más llenos y más profundos, más Presión. No se pierden en el Infinito.",
+   "total": {
+    "__fn": "(e,t,n)=>`Presión ${e} → cada derrumbe vale ×10^(${e} × Densidad ${t}) = ×${n}`"
+   },
+   "velocidad": "Velocidad local",
+   "velocidadQue": "Cuánto se multiplican por minuto los granos de este estrato. Cada factor acelera el llenado.",
+   "aporteQue": "Lo que suma este estrato a la Presión. Como la Presión va elevada a la Densidad, cada derrumbe vale este número más.",
+   "aporteCuenta": {
+    "__fn": "(e,t,n)=>`10^(${e} × Densidad ${t}) = ×${n}`"
+   },
+   "estrato": {
+    "__fn": "e=>`Estrato ${e}`"
+   },
+   "granos": "Granos",
+   "ritmo": {
+    "__fn": "e=>`×${e} por minuto`"
+   },
+   "tope": "Frenado por el de arriba",
+   "aporte": "Aporte a la Presión",
+   "abrir": "Abrir",
+   "sinAbrir": "Sin abrir",
+   "bajar": "↓ Estratos",
+   "escena": "Los estratos, de arriba a abajo. Tocá uno para verlo, o usá las flechas.",
+   "roca": {
+    "__fn": "(e,t)=>`Estrato ${e} · ${t}`"
+   },
+   "permEfecto": {
+    "__fn": "(e,t)=>`×${e} → ×${t} de flujo`"
+   },
+   "presEfecto": {
+    "__fn": "(e,t)=>`×${e} → ×${t} de peso`"
+   },
+   "arriba": "Estrato de arriba",
+   "abajo": "Estrato de abajo",
+   "perm": "Permeabilidad",
+   "pres": "Presión",
+   "nv": {
+    "__fn": "e=>`nv ${e}`"
+   },
+   "permQue": {
+    "__fn": "e=>`Flujo de este estrato × (1 + ${e} × nivel).`"
+   },
+   "presQue": {
+    "__fn": "e=>`Peso de este estrato en la Presión × (1 + ${e} × nivel).`"
+   }
+  },
+  "red": {
+   "que": "Cada nodo tiene cuatro niveles: Ámbar, Coral, Jade y Violeta. Con el primer nivel, la arena se derrumba y abre a sus vecinos.",
+   "nivel": {
+    "__fn": "e=>`Nivel ${e} de 4`"
+   },
+   "costo": {
+    "__fn": "e=>e===`1`?`Cuesta 1 Cristal`:`Cuesta ${e} Cristales`"
+   },
+   "sinComprar": "Sin comprar",
+   "completo": "Completo",
+   "ahora": {
+    "__fn": "e=>`Ahora: ${e}`"
+   },
+   "comprar": {
+    "__fn": "e=>`Comprar nivel ${e}`"
+   },
+   "escena": "La Red: cada nodo es una pila de arena. Elegí uno para verlo en la ficha; rueda o pellizco para acercarla y arrastrá para moverla.",
+   "bajoHielo": "Bajo el hielo",
+   "sorpresa": "Lo que da se descubre cuando se abre.",
+   "zoom": "Zoom de la Red",
+   "zoomPista": "Zoom de la Red: rueda o pellizco; arrastrá para moverla. Doble clic: encuadre.",
+   "nv": {
+    "__fn": "(e,t)=>t?`Nv ${e} · ${t}`:`Sin comprar`"
+   },
+   "ahoraRotulo": "Ahora:",
+   "siguienteRotulo": "Siguiente:",
+   "nivel1": "Con el nivel 1:",
+   "verNivel": {
+    "__fn": "(e,t)=>`Ver qué da el nivel ${e} (${t})`"
+   },
+   "enNivel": {
+    "__fn": "(e,t)=>`Con el nivel ${e} · ${t}`"
+   },
+   "cerrado": "Se abre cuando un vecino más cerca de Memoria tiene su primer nivel.",
+   "hielo": "Bajo el hielo: se abre con la Escarcha.",
+   "requiere": "Se abre con Romper el Infinito (Ruptura nv1): es lo que te deja ir más allá del Infinito.",
+   "nodos": {
+    "memoria": [
+     "Memoria",
+     "Mem",
+     {
+      "__fn": "(e,t)=>`${[`Autocompradores y Compresión automática desde el inicio`,`Cascada automática`,`Mutaciones automáticas`,`Infinito automático`].slice(0,t).join(` · `)}. Conserva ${e.conservar_compresiones} compresiones.`"
+     }
+    ],
+    "eco": [
+     "Eco",
+     "Eco",
+     {
+      "__fn": "e=>`Cada orden de magnitud de tus Cristales totales multiplica el valor de los derrumbes por 10^${Nm(e.p)}`"
+     }
+    ],
+    "sedimentacion": [
+     "Sedimen­tación",
+     "Sed",
+     {
+      "__fn": "(e,t)=>`La Compresión ya no reinicia ${[`el Caudal`,`el Caudal ni los colores`,`el Caudal, los colores ni la Cascada`][Math.min(t,3)-1]}${t>=4?`, y el Infinito ya no reinicia las Mutaciones`:``}`"
+     }
+    ],
+    "estratos": [
+     "Estratos",
+     "Est",
+     {
+      "__fn": "(e,t)=>t<=1?`Abre los Estratos, lo que te deja ir más allá del Infinito: ocho pilas debajo de la principal que se llenan solas y multiplican todo`:`Los estratos se llenan ${Nm(e.flujo_x)} veces más rápido`"
+     }
+    ],
+    "defectos": [
+     "Defectos",
+     "Def",
+     {
+      "__fn": "(e,t)=>`Abre ${[`Vacancia`,`Dislocación`,`Macla`,`Impureza`].slice(0,t).join(`, `)}`"
+     }
+    ],
+    "ruptura": [
+     "Ruptura",
+     "Rup",
+     {
+      "__fn": "e=>`La Energía pasa de 1e308 y los Cristales crecen con cuánto la pasás${e.cristales_log10?`; cada Infinito da ${Nm(10**e.cristales_log10)} veces más`:`. Abre los Estratos; arriba de 1e308 las mejoras de la Arena se encarecen`}`"
+     }
+    ],
+    "compactacion": [
+     "Compac­tación",
+     "Comp",
+     {
+      "__fn": "e=>`Cada derrumbe pesa más: la Densidad sube ${Nm(e.densidad)}`"
+     }
+    ],
+    "presion": [
+     "Presión",
+     "Pres",
+     {
+      "__fn": "e=>`La Presión de los estratos vale ${Nm(e.w_x)} veces más`"
+     }
+    ],
+    "engarces": [
+     "Engarces",
+     "Eng",
+     {
+      "__fn": "e=>`Podés equipar ${e.espacios} reliquias a la vez${e.reliquias_por_infinito>=3?` y cada Infinito te da una reliquia de cada tipo`:e.reliquias_por_infinito>1?` y elegís ${e.reliquias_por_infinito} reliquias por Infinito`:``}`"
+     }
+    ],
+    "cascada_plus": [
+     "Cascada+",
+     "Cas+",
+     {
+      "__fn": "e=>`La Cascada puede subir ${e.nivel_max_extra} niveles más`"
+     }
+    ],
+    "mutacion_plus": [
+     "Mutación+",
+     "Mut+",
+     {
+      "__fn": "e=>`Cada Mutación puede subir ${e.nivel_max_extra} niveles más`"
+     }
+    ],
+    "inercia": [
+     "Inercia",
+     "Iner",
+     {
+      "__fn": "e=>`En cada Infinito los estratos se van acelerando hasta llenarse ${Nm(e.impulso_x)} veces más rápido a los 10 minutos`"
+     }
+    ],
+    "cristalografia": [
+     "Cristalo­grafía",
+     "Crist",
+     {
+      "__fn": "e=>`Cada Infinito da ${Nm(10**e.cristales_log10)} veces más Cristales`"
+     }
+    ],
+    "eco2": [
+     "Eco II",
+     "Eco2",
+     {
+      "__fn": "e=>`Cuantos más Cristales juntaste, más rápido crece la Escarcha: × (1 + ${Pm(e.escarcha_eco)} por cada orden de tus Cristales totales)`"
+     }
+    ],
+    "defectos2": [
+     "Defectos II",
+     "Def2",
+     {
+      "__fn": "(e,t)=>`Abre ${[`Fatiga`,`Frontera`,`Inclusión`,`Vidrio`].slice(0,t).join(`, `)}`"
+     }
+    ],
+    "germen": [
+     "Germen",
+     "Germ",
+     {
+      "__fn": "e=>`La Escarcha crece ${Nm(e.escarcha_g_x)} veces más rápido`"
+     }
+    ],
+    "frio": [
+     "Frío",
+     "Frío",
+     {
+      "__fn": "e=>`El Punto de ruptura de la Escarcha sube ×${Nm(e.escarcha_P_x)}`"
+     }
+    ],
+    "compactacion2": [
+     "Compac­tación II",
+     "Comp2",
+     {
+      "__fn": "e=>`Cada 1.000 anillos de la pila suman ${Nm(e.densidad_por_anillo*1e3)} de Densidad en la corrida`"
+     }
+    ],
+    "sedimento2": [
+     "Sedimento II",
+     "Sed2",
+     {
+      "__fn": "e=>`Los estratos profundos pesan más: el peso de cada uno crece como su profundidad elevada a ${Nm(e.exp_profundidad)}`"
+     }
+    ],
+    "capilaridad": [
+     "Capila­ridad",
+     "Cap",
+     {
+      "__fn": "e=>`Los estratos se llenan más: cada uno puede quedar a solo ×10^${Nm(e.separacion)} del de arriba`"
+     }
+    ],
+    "abismo": [
+     "Abismo",
+     "Abis",
+     {
+      "__fn": "e=>`Cada estrato lleno hasta su tope pesa ${Nm(e.lleno_x)} veces más en la Presión`"
+     }
+    ],
+    "engarces2": [
+     "Engarces II",
+     "Eng2",
+     {
+      "__fn": "e=>`Las reliquias iguales se fusionan solas, tenés ${e.espacios} espacios y el Pulido sale más barato`"
+     }
+    ],
+    "cristalografia2": [
+     "Cristalo­grafía II",
+     "Crist2",
+     {
+      "__fn": "e=>`Cada Defecto completo multiplica los Cristales de cada Infinito por ${Nm(10**e.cristales_log10_por_defecto)}`"
+     }
+    ],
+    "deshielo": [
+     "Deshielo",
+     "Desh",
+     {
+      "__fn": "e=>`La Escarcha se rompe sola al llegar al Punto de ruptura y da ${e.esquirlas_x} veces más Esquirlas`"
+     }
+    ],
+    "ruptura2": [
+     "Ruptura II",
+     "Rup2",
+     {
+      "__fn": "e=>`Pasar el Infinito rinde más: cada ×10 de Cristales pide ${e.Q_resta} órdenes de Energía menos`"
+     }
+    ]
+   }
+  }
+ },
+ "resumen": {
+  "subtitulo": "Capa 1 completa",
+  "tiempo": "Tiempo jugado",
+  "infinitos": "Infinitos",
+  "defectos": "Defectos",
+  "avalancha": "Mayor avalancha",
+  "reliquia": "Reliquia más alta",
+  "descargar": "Descargar imagen",
+  "archivo": "avalancha-capa1.png",
+  "alt": "Resumen de tu partida con la foto de tu pila",
+  "capa2": {
+   "subtitulo": "Capa 2 completa",
+   "fundiciones": "Fundiciones",
+   "temperatura": "Temperatura máxima",
+   "vidrio": "Vidrio",
+   "archivo": "avalancha-capa2.png",
+   "alt": "Resumen de la Capa 2 con la foto de tu pila en plasma"
+  }
+ },
+ "comunidad": {
+  "discord": "Discord",
+  "itch": "itch.io",
+  "titulo": "¡Gracias por jugar!",
+  "texto": "Sumate al Discord y seguinos en itch.io: nos ayuda muchísimo a seguir haciendo el juego.",
+  "cerrar": "Cerrar"
+ },
+ "ausencia": {
+  "calculando": "Calculando lo que pasó mientras no estabas…",
+  "titulo": "Mientras no estabas",
+  "fuera": {
+   "__fn": "e=>{let t=Math.floor(e/86400);return t>=1?t===1?`1 día`:`${t.toLocaleString(`es-AR`)} días`:e<60?`${Math.ceil(e)} s`:e<3600?`${Math.floor(e/60)} min`:`${Math.floor(e/3600)} h ${Math.floor(e%3600/60)} min`}"
+  },
+  "tiempo": {
+   "__fn": "(e,t)=>`Estuviste ${e} fuera · cuenta como ${t} de juego`"
+  },
+  "regla": {
+   "__fn": "(e,t)=>`Fuera de línea cuenta hasta ${e} h, a ×${t}, y sin Infinitos`"
+  },
+  "defecto": "Dentro de un Defecto, el tiempo fuera no avanza nada",
+  "energia": "de Energía",
+  "compresiones": {
+   "__fn": "e=>e===1?`1 compresión`:`${e.toLocaleString(`es-AR`)} compresiones`"
+  },
+  "seguir": "Seguir",
+  "sinInfinito": "Sin Infinitos fuera de línea: la Energía te espera en el umbral",
+  "estratos": "Estratos",
+  "estrato": {
+   "__fn": "e=>`E${e}`"
+  },
+  "crecio": {
+   "__fn": "e=>`×10^${e}`"
+  },
+  "escarcha": {
+   "__fn": "e=>`Escarcha: espesor +${e}`"
+  }
+ },
+ "zoom": {
+  "nombre": "Zoom de la pila",
+  "pista": "Zoom de la pila. Doble clic: encuadre automático."
+ },
+ "sinWebGL": "Este navegador no puede dibujar la pila (falta WebGL2). El juego sigue andando: probá con otro navegador o activá la aceleración por hardware.",
+ "secreto": "???",
+ "sinGuardar": "No se pudo guardar. Exportá tu partida desde Ajustes.",
+ "otraPestana": {
+  "titulo": "El juego está abierto en otra pestaña",
+  "texto": "Para no pisar tu partida, solo una pestaña juega y guarda.",
+  "jugarAca": "Jugar en esta pestaña"
+ },
+ "guardadoRoto": {
+  "titulo": "No pudimos leer tu partida",
+  "texto": "El guardado está dañado. Queda una copia de respaldo en este navegador y no la vamos a borrar.",
+  "empezar": "Empezar de nuevo",
+  "copiar": "Copiar la partida dañada",
+  "copiado": "Copiada. Guardala en algún lado antes de empezar de nuevo.",
+  "copiaAMano": "No pudimos copiarla sola: seleccioná el texto y copialo."
+ },
+ "menu": {
+  "abrir": "Ajustes",
+  "estadisticas": "Estadísticas",
+  "cerrar": "Cerrar",
+  "pestanas": {
+   "estadisticas": "Estadísticas",
+   "logros": "Logros",
+   "ajustes": "Ajustes"
+  },
+  "logros": "Logros",
+  "guardarImagen": "Guardar imagen",
+  "ayuda": "Ayuda"
+ },
+ "foto": {
+  "guardada": "Imagen guardada",
+  "mandala": "Guardá tu mandala",
+  "pie": {
+   "__fn": "(e,t,n)=>`Energía ${e}  ·  Densidad ^${t}  ·  ${n}`"
+  }
+ },
+ "estadisticas": {
+  "titulo": "Estadísticas",
+  "pestanas": {
+   "produccion": "Producción",
+   "valor": "Valor",
+   "corridas": "Corridas",
+   "avalanchas": "Avalanchas",
+   "general": "General"
+  },
+  "valorV": {
+   "titulo": "Cada derrumbe vale",
+   "ayuda": "Cuántos órdenes de magnitud (log₁₀) suma cada fuente al valor V de un derrumbe. Después, la Densidad eleva todo a ^D.",
+   "fuentes": {
+    "colores": "Colores",
+    "anillos": "Anillos",
+    "cascada": "Cascada",
+    "mutaciones": "Mutaciones",
+    "presion": "Presión (Estratos)",
+    "eco": "Eco",
+    "escarcha": "Escarcha",
+    "reliquias": "Reliquias engarzadas",
+    "defectos": "Defectos"
+   },
+   "reliquias": {
+    "cauce": "Cauce (a los colores)",
+    "cascada": "Cascada (a c)",
+    "mutaciones": "Mutaciones (a la de Colores)"
+   }
+  },
+  "energiaPorSegundo": "Energía por segundo",
+  "ayudaBarra": "Cada factor ocupa en la barra lo que aporta en órdenes de magnitud (log10).",
+  "factores": {
+   "caudal": "Caudal",
+   "derrumbes": "Derrumbes por grano",
+   "ambar": "Ámbar",
+   "coral": "Coral",
+   "jade": "Jade",
+   "violeta": "Violeta",
+   "anillos": "Anillos",
+   "cascada": "Cascada",
+   "mutaciones": "Mutaciones",
+   "presion": "Presión",
+   "densidad": "Densidad",
+   "escarcha": "Escarcha"
+  },
+  "partes": {
+   "base": {
+    "__fn": "()=>`Granos por segundo de base`"
+   },
+   "niveles": {
+    "__fn": "e=>`${e} ${e===`1`?`nivel`:`niveles`}`"
+   },
+   "hitos": {
+    "__fn": "e=>`${e} ${e===`1`?`hito`:`hitos`} ×4`"
+   },
+   "k": {
+    "__fn": "()=>`Derrumbes por grano de la pila (K)`"
+   },
+   "granos": {
+    "__fn": "()=>`Granos en la pila (G)`"
+   },
+   "cantidad": {
+    "__fn": "e=>`${e} ${e===`1`?`anillo`:`anillos`}`"
+   },
+   "expansion": {
+    "__fn": "e=>`Mutación Expansión, nivel ${e}`"
+   },
+   "c": {
+    "__fn": "e=>`Fuerza de la Cascada: c = ${e}`"
+   },
+   "mutCaudal": {
+    "__fn": "e=>`Caudal ×3, nivel ${e}`"
+   },
+   "mutColores": {
+    "__fn": "e=>`Colores ×10, nivel ${e}`"
+   },
+   "escarchaAporte": {
+    "__fn": "e=>`Espesor ${e} × m`"
+   },
+   "exponente": {
+    "__fn": "e=>`El exponente ^${e} sobre el valor de cada derrumbe`"
+   }
+  },
+  "expandir": {
+   "__fn": "e=>`Ver las partes de ${e}`"
+  },
+  "numero": "Corrida",
+  "duracion": "Duración",
+  "energia": "Energía",
+  "densidad": "Densidad",
+  "porMinuto": "Energía/min",
+  "masRapida": "la más rápida",
+  "sinCorridas": "Todavía no comprimiste. Acá van a aparecer tus últimas 10 corridas.",
+  "ultimas": {
+   "__fn": "e=>e===1?`La última compresión`:`Últimas ${e} compresiones`"
+  },
+  "leyPotencias": "Casi todas son chicas; unas pocas son enormes: la ley de potencias de la pila de arena.",
+  "ejeTamano": "derrumbes por avalancha",
+  "ejeCantidad": "avalanchas",
+  "pendiente": {
+   "__fn": "e=>`pendiente ${e}`"
+  },
+  "sinAvalanchas": "Todavía no hubo avalanchas.",
+  "record": "Avalancha récord",
+  "mayorCorrida": "La más grande de esta corrida",
+  "contadas": "Avalanchas contadas",
+  "derrumbesPila": "Derrumbes en la pila",
+  "tiempoTotal": "Tiempo de juego",
+  "tiempoCorrida": "Esta corrida",
+  "partida": "Desde que empezó la partida",
+  "mejorCorrida": "Corrida más rápida",
+  "granosTotales": "Granos soltados",
+  "derrumbesTotales": "Derrumbes",
+  "compresiones": "Compresiones",
+  "graficoEnergia": "Energía en el tiempo",
+  "ninguna": "—",
+  "derrumbes": "derrumbes"
+ },
+ "logros": {
+  "deTotal": {
+   "__fn": "e=>`de ${e}`"
+  },
+  "titulo": "Logros",
+  "capas": {
+   "pila": "Arena",
+   "cristalizacion": "Cristalización",
+   "fuego": "Fuego",
+   "secretos": "Secretos"
+  },
+  "bloqueada": {
+   "cristalizacion": "Llegá al Infinito",
+   "fuego": "Hacé tu primera Fundición"
+  },
+  "porCapa": "Capas",
+  "cuenta": {
+   "__fn": "(e,t)=>`${e} / ${t}`"
+  },
+  "volver": "Volver a la pila",
+  "conseguido": "Conseguido",
+  "pendiente": "Sin conseguir",
+  "nuevo": "Logro conseguido",
+  "recompensa": {
+   "paleta": "Paleta",
+   "efecto": "Efecto",
+   "marco": "Marco",
+   "fondo": "Fondo",
+   "red": "Red",
+   "especial": "Especial"
+  },
+  "lista": {
+   "derrumbe": [
+    "Primer derrumbe",
+    {
+     "__fn": "()=>`Una celda junta 4 granos y se derrumba.`"
+    }
+   ],
+   "granos": [
+    {
+     "__fn": "e=>`${e} granos`"
+    },
+    {
+     "__fn": "e=>`Tener ${e} granos en la pila.`"
+    }
+   ],
+   "avalancha": [
+    {
+     "__fn": "e=>`Avalancha de ${e}`"
+    },
+    {
+     "__fn": "e=>`Una avalancha de ${e} derrumbes.`"
+    }
+   ],
+   "colores": [
+    "Los cuatro colores",
+    {
+     "__fn": "()=>`Ámbar, Coral, Jade y Violeta, todos con al menos un nivel.`"
+    }
+   ],
+   "hito": [
+    "Primer ×4",
+    {
+     "__fn": "e=>`Llevar un color al nivel ${e}.`"
+    }
+   ],
+   "anillo": [
+    {
+     "__fn": "e=>`Anillo ${e}`"
+    },
+    {
+     "__fn": "e=>`Llegar a ${e} anillos en una corrida.`"
+    }
+   ],
+   "compresion": [
+    "Primera Compresión",
+    {
+     "__fn": "()=>`Comprimir la pila por primera vez.`"
+    }
+   ],
+   "sinAmbar": [
+    "Sin Ámbar",
+    {
+     "__fn": "()=>`Comprimir sin haber comprado Ámbar en esa corrida.`"
+    }
+   ],
+   "cascada": [
+    "Cascada al máximo",
+    {
+     "__fn": "()=>`Llevar la Cascada a su nivel máximo.`"
+    }
+   ],
+   "mutacion": [
+    "Primera Mutación",
+    {
+     "__fn": "()=>`Comprar una Mutación.`"
+    }
+   ],
+   "mutaciones": [
+    "Mutación total",
+    {
+     "__fn": "()=>`Todas las Mutaciones al máximo.`"
+    }
+   ],
+   "densidad": [
+    {
+     "__fn": "e=>`Densidad ^${e}`"
+    },
+    {
+     "__fn": "e=>`Llegar a Densidad ^${e}.`"
+    }
+   ],
+   "anilloGrande": [
+    {
+     "__fn": "e=>`Anillo ${e}`"
+    },
+    {
+     "__fn": "e=>`Llegar a ${e} anillos en una corrida.`"
+    }
+   ],
+   "record": [
+    {
+     "__fn": "e=>`Avalancha de ${e}`"
+    },
+    {
+     "__fn": "e=>`Una avalancha de ${e} derrumbes en la pila.`"
+    }
+   ],
+   "infinito": [
+    "Infinito",
+    {
+     "__fn": "()=>`Llegar al Infinito.`"
+    }
+   ],
+   "llena": [
+    "Hasta el borde",
+    {
+     "__fn": "()=>`Llenar la pila hasta que toque el borde.`"
+    }
+   ],
+   "alud": [
+    "Alud",
+    {
+     "__fn": "e=>`Una avalancha de ${e} derrumbes.`"
+    }
+   ],
+   "anilloMedio": [
+    {
+     "__fn": "e=>`Anillo ${e}`"
+    },
+    {
+     "__fn": "e=>`Llegar a ${e} anillos en una corrida.`"
+    }
+   ],
+   "mandala": [
+    "Mandala pleno",
+    {
+     "__fn": "e=>`Los cuatro colores en nivel ${e} a la vez.`"
+    }
+   ],
+   "diez": [
+    {
+     "__fn": "e=>`${e} Compresiones`"
+    },
+    {
+     "__fn": "e=>`Comprimir la pila ${e} veces.`"
+    }
+   ],
+   "relampago": [
+    "Corrida relámpago",
+    {
+     "__fn": "e=>`Comprimir en menos de ${e} minutos de corrida.`"
+    }
+   ],
+   "piloto": [
+    "Piloto automático",
+    {
+     "__fn": "()=>`Todos los autocompradores desbloqueados y encendidos a la vez.`"
+    }
+   ],
+   "densidadAlta": [
+    {
+     "__fn": "e=>`Densidad ^${e}`"
+    },
+    {
+     "__fn": "e=>`Llegar a Densidad ^${e}.`"
+    }
+   ],
+   "cristal": [
+    "Primer Cristal",
+    {
+     "__fn": "()=>`Conseguir el primer Cristal.`"
+    }
+   ],
+   "escarcha": [
+    "Primera helada",
+    {
+     "__fn": "()=>`Abrir la Escarcha.`"
+    }
+   ],
+   "romper": [
+    "Quebrar el hielo",
+    {
+     "__fn": "()=>`Romper la Escarcha y juntar la primera Esquirla.`"
+    }
+   ],
+   "anillo3": [
+    "Anillo de hielo",
+    {
+     "__fn": "()=>`Los 12 nodos del anillo 3 de la Red al máximo.`"
+    }
+   ],
+   "fatiga": [
+    "Sin aliento",
+    {
+     "__fn": "()=>`Superar el Defecto Fatiga.`"
+    }
+   ],
+   "frontera": [
+    "Grano por grano",
+    {
+     "__fn": "()=>`Superar el Defecto Frontera.`"
+    }
+   ],
+   "inclusion": [
+    "Burbuja",
+    {
+     "__fn": "()=>`Superar el Defecto Inclusión.`"
+    }
+   ],
+   "vidrio": [
+    "Amorfo",
+    {
+     "__fn": "()=>`Superar el Defecto Vidrio.`"
+    }
+   ],
+   "finCapa": [
+    "Cristalización total",
+    {
+     "__fn": "()=>`Juntar 1e308 Cristales totales.`"
+    }
+   ],
+   "chispa": [
+    "Primera chispa",
+    {
+     "__fn": "()=>`Fundir por primera vez.`"
+    }
+   ],
+   "puntoFusion": [
+    "Punto de fusión",
+    {
+     "__fn": "e=>`Hacer ${e} Fundiciones.`"
+    }
+   ],
+   "fragua": [
+    "Fragua",
+    {
+     "__fn": "e=>`Hacer ${e} Fundiciones.`"
+    }
+   ],
+   "rojoVivo": [
+    "Al rojo vivo",
+    {
+     "__fn": "e=>`Llegar a ${e} K.`"
+    }
+   ],
+   "rojoBlanco": [
+    "Al rojo blanco",
+    {
+     "__fn": "e=>`Llegar a ${e} K.`"
+    }
+   ],
+   "brasero": [
+    "Brasero",
+    {
+     "__fn": "e=>`Juntar ${e} Brasas en total.`"
+    }
+   ],
+   "primerVidrio": [
+    "Primer vidrio",
+    {
+     "__fn": "()=>`Encender el Horno.`"
+    }
+   ],
+   "soplador": [
+    "Soplador",
+    {
+     "__fn": "e=>`Juntar ${e} de Vidrio.`"
+    }
+   ],
+   "lava": [
+    "Lava en las venas",
+    {
+     "__fn": "()=>`Encender el primer nodo de fuego.`"
+    }
+   ],
+   "redArdiente": [
+    "Red ardiente",
+    {
+     "__fn": "e=>`Tener ${e} nodos con fuego.`"
+    }
+   ],
+   "sinLimites": [
+    "Sin límites",
+    {
+     "__fn": "()=>`Lecho infinito, Desborde, Metamorfosis e Inercia eterna.`"
+    }
+   ],
+   "inviernoEterno": [
+    "Invierno eterno",
+    {
+     "__fn": "()=>`Encender la Escarcha eterna.`"
+    }
+   ],
+   "manosLibres": [
+    "Manos libres",
+    {
+     "__fn": "()=>`Encender el Relicario de fuego.`"
+    }
+   ],
+   "aFondo": [
+    "A fondo",
+    {
+     "__fn": "e=>`Superar la carga ${e} de un Defecto.`"
+    }
+   ],
+   "todoFalla": [
+    "Todo falla",
+    {
+     "__fn": "e=>`Superar las ${e} cargas de los Defectos.`"
+    }
+   ],
+   "masAlla": [
+    "Más allá",
+    {
+     "__fn": "()=>`Pasar de 1e308 Cristales.`"
+    }
+   ],
+   "e1000": [
+    "e1000",
+    {
+     "__fn": "e=>`Llegar a 1e${e.replace(/\\D/g,``)} Cristales.`"
+    }
+   ],
+   "relampagoFuego": [
+    "Relámpago",
+    {
+     "__fn": "e=>`Fundir en una vuelta de menos de ${e} minutos.`"
+    }
+   ],
+   "ignicion": [
+    "Ignición",
+    {
+     "__fn": "e=>`Llegar a ${e} K.`"
+    }
+   ]
+  },
+  "secretos": "Secretos",
+  "secretosLista": {
+   "aFuegoLento": [
+    "A fuego lento",
+    "Fundir después de una vuelta de más de 3 horas.",
+    "Lo bueno se cocina…"
+   ],
+   "jugarConFuego": [
+    "Jugar con fuego",
+    "Fundir sin haber comprado nodos de fuego en esa vuelta.",
+    "El que juega con fuego…"
+   ],
+   "lenaAlFuego": [
+    "Leña al fuego",
+    "Tocar la brasa del Motor 100 veces.",
+    "No eches leña…"
+   ],
+   "fenix": [
+    "Fénix",
+    "Tres Fundiciones en 10 minutos.",
+    "De las cenizas…"
+   ],
+   "hieloYFuego": [
+    "Hielo y fuego",
+    "Una vuelta entera con todo el calor en la Escarcha.",
+    "Agua y aceite…"
+   ],
+   "infinitoRapido": [
+    "Infinito veloz",
+    "Llegar al Infinito en menos de 2 horas de juego.",
+    "Al que madruga, el Infinito lo ayuda."
+   ],
+   "galleta": [
+    "Esto no es un clicker",
+    "Tocar la pila 50 veces en menos de 10 segundos.",
+    "Tanto va el dedo a la arena, que al final se hornea."
+   ],
+   "paciencia": [
+    "Paciencia geológica",
+    "Mirar la pila 10 minutos sin tocar nada.",
+    "Quien no mueve un dedo ve crecer la montaña."
+   ],
+   "anio1987": [
+    "1987",
+    "Una sola avalancha de 1.987 derrumbes o más.",
+    "Toda avalancha tiene su año."
+   ],
+   "tormenta": [
+    "Tormenta perfecta",
+    "Una avalancha 300 veces más grande que el promedio de la corrida.",
+    "No hay mal que por bien no caiga."
+   ],
+   "conmutativo": [
+    "Conmutativo",
+    "Comprar Coral antes que Ámbar en una misma corrida.",
+    "El orden de los factores no altera la arena."
+   ],
+   "minimalista": [
+    "Minimalista",
+    "Comprimir sin haber comprado Caudal en esa corrida.",
+    "Sin río también se hace montaña."
+   ],
+   "monocromo": [
+    "Monocromo",
+    "Llegar a 1e12 de Energía en una corrida con solo Ámbar comprado.",
+    "Del color que se lo mire, todo es ámbar."
+   ],
+   "microscopio": [
+    "Microscopio",
+    "Una corrida entera, del principio a la Compresión, con el zoom al máximo.",
+    "El que mira de cerca no ve la montaña."
+   ],
+   "fotografo": [
+    "Fotógrafo",
+    "Sacar 111 fotos del mandala.",
+    "Una imagen vale más que mil granos."
+   ],
+   "insomnio": [
+    "Insomnio",
+    "Jugar en cada una de las 24 horas del reloj.",
+    "No hay hora que no tenga su grano."
+   ],
+   "capicua": [
+    "Capicúa",
+    "Después de una compra a mano, los niveles de Caudal y de los colores forman un capicúa.",
+    "Al derecho y al revés, la misma pila es."
+   ],
+   "volviste": [
+    "Volviste",
+    "Volver después de 7 días sin abrir el juego.",
+    "El que se va sin que lo echen vuelve sin que lo llamen."
+   ],
+   "borde": [
+    "Al borde",
+    "Tener 1e307 de Energía y esperar 10 minutos sin llegar al Infinito.",
+    "Al borde del abismo, el apuro es mal consejero."
+   ],
+   "konami": [
+    "Arriba arriba abajo abajo",
+    "El código Konami.",
+    "Quien conoce el camino lo recorre de memoria."
+   ],
+   "arena": [
+    "Arena",
+    "Escribir «arena» (se repite cada vez).",
+    "En boca cerrada no entra arena."
+   ],
+   "firma": [
+    "e",
+    "Tocar el logo de Exponent en Créditos.",
+    "Detrás de todo número hay una firma."
+   ],
+   "tempano": [
+    "Témpano",
+    "Dejar crecer la Escarcha 3 horas de juego sin romperla.",
+    "Agua que no has de romper, dejala crecer."
+   ],
+   "terco": [
+    "Terco",
+    "Superar un Defecto después de haberlo abandonado tres veces.",
+    "A la tercera no fue la vencida."
+   ]
+  },
+  "secretoOculto": "secreto"
+ },
+ "cosmeticos": {
+  "paleta": {
+   "arena": "Arena",
+   "brasa": "Brasa",
+   "aurora": "Aurora",
+   "glaciar": "Glaciar",
+   "ceniza": "Ceniza",
+   "musgo": "Musgo",
+   "tinta": "Tinta",
+   "negativo": "Negativo",
+   "oroViejo": "Oro viejo",
+   "papelViejo": "Papel viejo",
+   "todoAmbar": "Todo Ámbar",
+   "simetria": "Simetría",
+   "escarcha": "Escarcha",
+   "vidrio": "Vidrio",
+   "plasma": "Plasma"
+  },
+  "efecto": {
+   "normal": "Del color de la celda",
+   "blanco": "Destello blanco",
+   "estela": "Estela larga",
+   "chispas": "Chispas",
+   "cascada": "Onda doble",
+   "relampago": "Relámpago",
+   "mutante": "Mutante",
+   "arcoiris": "Arcoíris",
+   "oro": "Oro",
+   "rayo": "Rayo",
+   "lupa": "Lupa",
+   "arcoirisVivo": "Arcoíris vivo",
+   "espejo": "Estela espejo",
+   "horizonte": "Estela horizonte",
+   "hexagonos": "Hielo en pedazos",
+   "latido": "Latido",
+   "burbujas": "Burbujas"
+  },
+  "marco": {
+   "ninguno": "Sin marco",
+   "fino": "Fino",
+   "doble": "Doble",
+   "anillos": "Anillos",
+   "orbitas": "Órbitas",
+   "muescas": "Muescas",
+   "denso": "Denso",
+   "rosa": "Rosa de los vientos",
+   "infinito": "Infinito",
+   "galleta": "Galleta",
+   "polaroid": "Polaroid",
+   "arenaDorada": "Arena dorada",
+   "exponent": "Exponent",
+   "anilloHelado": "Anillo helado",
+   "bordesGrano": "Bordes de grano",
+   "terco": "Terco"
+  },
+  "fondo": {
+   "noche": "Noche",
+   "arenaSeca": "Arena seca",
+   "milimetrado": "Papel milimetrado",
+   "desierto": "Desierto de noche",
+   "fractal": "Fractal",
+   "hielo": "Hielo",
+   "aurora": "Aurora",
+   "vacio": "Vacío",
+   "grietas": "Grietas",
+   "tempano": "Témpano",
+   "brasas": "Brasas"
+  },
+  "cursor": {
+   "sistema": "Del sistema",
+   "arena": "Arena",
+   "cristal": "Cristal",
+   "brasa": "Brasa"
+  },
+  "red": {
+   "hielo": "Red de hielo",
+   "lava": "Red de lava"
+  },
+  "especial": {
+   "lluvia": "Lluvia de granos al escribir «arena»"
+  }
+ },
+ "version": {
+  "hay": "Versión 2.0: llega la Capa 2, Fuego. Actualizá para jugarla",
+  "actualizar": "Actualizar",
+  "rotulo": "Versión"
+ },
+ "opciones": {
+  "creditos": [
+   [
+    "Hecho por",
+    "feli202"
+   ],
+   [
+    "Inspirado en",
+    "Antimatter Dimensions y Revolution Idle"
+   ],
+   [
+    "IA",
+    "Código y texto: asistidos por IA · Gráficos, recursos y música: hechos por nosotros"
+   ]
+  ],
+  "pestanas": {
+   "aspecto": "Aspecto",
+   "juego": "Juego",
+   "partida": "Partida",
+   "teclado": "Teclado",
+   "creditos": "Créditos"
+  },
+  "cuantos": {
+   "__fn": "(e,t)=>`${e} / ${t}`"
+  },
+  "bloqueadoPor": {
+   "__fn": "e=>`Logro: ${e}`"
+  },
+  "enUso": "En uso",
+  "paletaDesc": "Los colores de la arena, de la celda más común a la más rara.",
+  "efectoDesc": "Cómo destellan las celdas que se derrumban. Pasá el mouse para verlo.",
+  "marcoDesc": "El marco alrededor de la pila, en pantalla y en la foto del mandala.",
+  "fondo": "Fondo",
+  "fondoDesc": "Lo que se ve detrás de la pila.",
+  "cursor": "Cursor",
+  "cursorDesc": "El puntero del mouse. Se enciende al pasar sobre lo que se puede tocar.",
+  "cursorPide": {
+   "arena": "Todos los logros de la Capa 0",
+   "cristal": "Todos los logros de la Capa 1",
+   "brasa": "La Ignición"
+  },
+  "red": "Red",
+  "redDesc": "Cómo se ve la Red de Cristalización.",
+  "estudio": "Estudio",
+  "logoEstudio": "Exponent",
+  "fotoDesc": "Guarda la pila tal como está ahora, con el marco elegido.",
+  "notacionDesc": "Cómo se escriben los números grandes.",
+  "reducirDesc": "Baja las animaciones y los destellos de la pila y de la interfaz: sin destellos de derrumbe, mica ni zoom de cámara, y nada que se mueva solo.",
+  "movimiento": "Reducir movimiento",
+  "calmaDesc": "Las compras automáticas no encienden su fila y los números se actualizan más despacio. La pila cambia de color más despacio y sus destellos son más tenues.",
+  "avisos": "Avisos",
+  "avisosDesc": "Los mensajes de abajo de la pantalla. Apagá los que no quieras ver.",
+  "tiposAviso": {
+   "revelado": [
+    "Algo nuevo",
+    "Cuando aparece un sistema o una compra nueva."
+   ],
+   "infinito": [
+    "Infinito a mano",
+    "Los Cristales que te da un Infinito que hacés vos."
+   ],
+   "auto": [
+    "Infinito automático",
+    "Los Cristales del Infinito automático, juntos cada 30 s."
+   ],
+   "reliquia": [
+    "Reliquia elegida sola",
+    "Cuando no elegís a tiempo y la elige la regla."
+   ],
+   "defectos": [
+    "Defectos",
+    "Al entrar, abandonar o superar un Defecto."
+   ],
+   "logros": [
+    "Logros",
+    "Cuando conseguís un logro."
+   ]
+  },
+  "ahorro": "Ahorrar batería",
+  "ahorroDesc": "Pila a 20 fps y a media resolución, sin brillos ni partículas; si no tocás nada por un minuto, la pila se queda quieta. Se gana igual.",
+  "fps": "Tasa de refresco",
+  "fpsDesc": "Cuadros por segundo de la pila. Menos ahorra batería. La economía no cambia.",
+  "daltonismoDesc": "Colores Okabe-Ito, distinguibles con cualquier tipo de daltonismo.",
+  "tuPartida": "Tu partida",
+  "guardadoAuto": "Se guarda sola cada 10 segundos y al cerrar la pestaña.",
+  "exportarDesc": "Copiá tu partida como texto para guardarla aparte o pasarla a otro dispositivo.",
+  "importarDesc": "Pegá el texto de una partida exportada para seguir desde ahí.",
+  "zonaPeligro": "Empezar de cero",
+  "borrarDesc": "Borra la partida entera: la pila, los logros y el historial. Los ajustes quedan.",
+  "aspecto": "Aspecto de la pila",
+  "paleta": "Paleta",
+  "efecto": "Efecto de avalancha",
+  "marco": "Marco de la pila",
+  "foto": "Sacar foto del mandala",
+  "archivoFoto": "avalancha-mandala.png",
+  "masConLogros": "Los logros desbloquean más paletas, efectos y marcos.",
+  "daltonismoManda": "Con la paleta para daltonismo activada, la pila usa esa.",
+  "notacion": "Notación",
+  "idioma": "Idioma",
+  "idiomaDesc": "Cambiarlo recarga la página. La partida se guarda antes.",
+  "idiomas": {
+   "es": "Español",
+   "en": "English"
+  },
+  "volumen": "Volumen general",
+  "volumenDesc": "El sonido arranca con el primer toque o tecla.",
+  "volumenes": {
+   "volEfectos": [
+    "Efectos",
+    "Arena, avalanchas, compras y acordes."
+   ],
+   "volMusica": [
+    "Música",
+    "Suma una capa con cada color."
+   ]
+  },
+  "daltonismo": "Paleta para daltonismo",
+  "partida": "Partida",
+  "guardarAhora": "Guardar ahora",
+  "guardado": "Guardado.",
+  "exportar": "Exportar",
+  "exportado": "Copiado al portapapeles. Guardalo donde quieras.",
+  "reportar": "Reportar un problema",
+  "reportarDesc": "Copia tu partida, la versión y los últimos errores. Pegalo en el canal de bugs del Discord.",
+  "reportado": "Copiado. Pegalo en el canal #bugs del Discord, contando qué pasó:",
+  "reportadoSinCopiar": "Copiá este texto y pegalo en el canal #bugs del Discord, contando qué pasó:",
+  "reporteEncabezado": {
+   "__fn": "e=>`Reporte de Avalancha · versión ${e}\nQué pasó: (contalo acá)`"
+  },
+  "reporteErrores": "Últimos errores:",
+  "reportePartida": "Partida (exportada):",
+  "copias": "Respaldos automáticos",
+  "copiasDesc": "Las últimas 3 partidas guardadas (una por minuto como mucho). Si algo salió mal, recuperá una.",
+  "copiaDe": {
+   "__fn": "(e,t)=>`${e} · ${t}`"
+  },
+  "recuperar": "Recuperar",
+  "recuperarConfirma": "Tu partida actual se reemplaza por el respaldo y queda como \"Partida anterior\", por si querés volver.",
+  "estadisticas": "Enviar estadísticas anónimas",
+  "estadisticasDesc": "Solo hitos del juego (primer Infinito, cada Defecto…) con el tiempo jugado. Sin cookies ni datos personales.",
+  "estadisticasDnt": "Tu navegador pide no rastrear (Do Not Track): no se manda nada.",
+  "privacidad": "Privacidad",
+  "privacidadLink": "Política de privacidad",
+  "exportadoSinCopiar": "Copiá este texto y guardalo donde quieras.",
+  "importar": "Importar",
+  "pegar": "Pegá acá el texto de una partida exportada",
+  "importarMal": "Ese texto no es una partida válida.",
+  "noSeEscribio": "No se pudo escribir en el almacenamiento del navegador. Tu partida sigue como estaba.",
+  "importarConfirma": {
+   "__fn": "e=>`Esto reemplaza tu partida actual por la importada (${e}).`"
+  },
+  "descPartida": {
+   "__fn": "(e,t)=>`${e===1?`1 compresión`:`${e.toLocaleString(`es-AR`)} compresiones`}, ${t} de juego`"
+  },
+  "reemplazar": "Reemplazar mi partida",
+  "cancelar": "Cancelar",
+  "borrar": "Borrar partida",
+  "borrarConfirma": "¿Borrar tu partida? Se pierde todo el progreso. Los ajustes quedan.",
+  "borrarSi": "Sí, borrar",
+  "borrarConfirma2": "Última confirmación: no se puede deshacer.",
+  "borrarDefinitivo": "Borrar para siempre",
+  "teclado": "Teclado",
+  "teclas": [
+   [
+    "Espacio",
+    "soltar un puñado"
+   ],
+   [
+    "M",
+    "comprar todo"
+   ],
+   [
+    "C",
+    "comprimir"
+   ],
+   [
+    "Tab",
+    "moverse por la interfaz"
+   ],
+   [
+    "L",
+    "ver los logros"
+   ],
+   [
+    "E",
+    "ver las estadísticas"
+   ],
+   [
+    "A",
+    "abrir los ajustes"
+   ],
+   [
+    "P",
+    "guardar una imagen de la pila"
+   ],
+   [
+    "H",
+    "ver cómo funciona"
+   ],
+   [
+    "Esc",
+    "volver a la pila"
+   ]
+  ]
+ },
+ "revelado": {
+  "derrumbes": "Cuando una celda junta 4 granos se derrumba. Cada derrumbe da Energía.",
+  "tienda": "Caudal: más granos por segundo, más derrumbes.",
+  "color0": "Ámbar: las celdas con 3 granos ahora valen más.",
+  "color1": "Coral: las celdas con 2 granos ahora valen más.",
+  "color2": "Jade: las celdas vacías ahora valen más.",
+  "color3": "Violeta: las celdas con 1 grano, las más raras, ahora valen más.",
+  "anillos": "Anillo: cada vez que la pila duplica sus granos, todo vale un poco más.",
+  "compresion": "Compresión: al llegar a la meta vas a poder comprimir la pila.",
+  "cascada": "Cascada: las avalanchas grandes ahora rinden más que proporcionalmente.",
+  "mutaciones": "Mutaciones: mejoras que sobreviven a la Compresión.",
+  "cristales_s": "Hito de Temperatura: cada segundo ganás los Cristales de tu último Infinito.",
+  "auto_compresion_auto": "Compresión automática: la pila comprime sola al llegar a la meta."
+ },
+ "autocompradores": {
+  "__fn": "e=>`${e.length===1?`Autocomprador`:`Autocompradores`} de ${e.join(` y `)}: compra${e.length===1?``:`n`} solo${e.length===1?``:`s`} una vez por segundo.`"
+ },
+ "ayuda": {
+  "titulo": "Ayuda",
+  "que": "Qué es",
+  "desbloqueo": "Cómo se desbloquea",
+  "siempre": "Desde el principio",
+  "como": "Cómo funciona",
+  "numeros": "Números que importan",
+  "consejo": "Consejo",
+  "bloqueada": "Todavía no lo descubriste. Cuando llegues, acá vas a ver cómo funciona.",
+  "volver": "Mecánicas",
+  "descubiertas": {
+   "__fn": "(e,t)=>`${e} de ${t}`"
+  },
+  "m": {
+   "pila": {
+    "titulo": "La pila",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`Una grilla de celdas que juntan granos. Cuando una llega a 4, se derrumba y le pasa un grano a cada vecina. Cada derrumbe da Energía.`"
+    },
+    "como": {
+     "__fn": "e=>`Los granos caen en el centro. Un derrumbe puede disparar otros: eso es una avalancha. Si tocás la pila, soltás un puñado de ${e.punado} granos.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cada grano: ≈ ${e.k} × G derrumbes (G, los granos de la pila)`,`Puñados: ${e.punado} granos, hasta ${e.punadoS} por segundo`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Al principio, tocá la pila: los puñados la hacen crecer y cada grano nuevo rinde más que el anterior.`"
+    }
+   },
+   "caudal": {
+    "titulo": "Caudal",
+    "req": {
+     "__fn": "e=>`Juntá ${e.tienda} de Energía`"
+    },
+    "que": {
+     "__fn": "()=>`Cuántos granos caen por segundo sobre el centro de la pila.`"
+    },
+    "como": {
+     "__fn": "()=>`Cada nivel multiplica los granos por segundo. Más granos son más derrumbes, y una pila más grande hace que cada grano dispare más.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cada nivel: Caudal ×${e.caudalX}`,`Arranca en ${e.caudalBase} grano/s`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Todo lo demás multiplica lo que hace el Caudal: no lo dejes atrás.`"
+    }
+   },
+   "colores": {
+    "titulo": "Colores",
+    "req": {
+     "__fn": "e=>`Juntá ${e.ambarE} de Energía`"
+    },
+    "que": {
+     "__fn": "()=>`Cada color es una altura de la pila y hace valer más los derrumbes de las celdas de esa altura.`"
+    },
+    "como": {
+     "__fn": "()=>`Cada nivel multiplica su altura. Los colores nuevos aparecen con la Energía: en la pila, el más raro es el más caro y el más fuerte.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Por nivel: ${e.colores}`,`Cada ${e.hitoCada} niveles: ×${e.hitoX} extra`]"
+    },
+    "consejo": {
+     "__fn": "e=>`Mirá los hitos: el nivel ${e.hitoCada} de un color da ×${e.hitoX} de golpe.`"
+    }
+   },
+   "anillos": {
+    "titulo": "Anillos",
+    "req": {
+     "__fn": "e=>`Llegá a ${e.anilloG} granos en la pila`"
+    },
+    "que": {
+     "__fn": "()=>`Cada vez que la pila duplica sus granos, gana un anillo.`"
+    },
+    "como": {
+     "__fn": "()=>`No se compran: llegan solos a medida que la pila crece, y cada uno multiplica el valor de cada derrumbe.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Primer anillo: ${e.anilloG} granos; después, cada vez que se duplican`,`Cada anillo: ×${e.anilloX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Lo que hace crecer la pila (Caudal, puñados) también trae anillos.`"
+    }
+   },
+   "compresion": {
+    "titulo": "Compresión",
+    "req": {
+     "__fn": "e=>`Juntá ${e.compE} de Energía`"
+    },
+    "que": {
+     "__fn": "()=>`Volver la pila a cero a cambio de Densidad.`"
+    },
+    "como": {
+     "__fn": "()=>`Al llegar a la meta podés comprimir. Se pierden la Energía, los granos, el Caudal, los colores y la Cascada. La Densidad es un exponente sobre el valor de cada derrumbe: todo lo que compres después pesa más.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cada Compresión: Densidad +${e.densComp}`,`${e.metas} metas, de ${e.meta0} a ${e.metaN} de Energía`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Las metas son fijas: comprimí apenas llegues y la próxima corrida vuela.`"
+    }
+   },
+   "cascada": {
+    "titulo": "Cascada",
+    "req": {
+     "__fn": "e=>`Hacé ${e.cascComp} Compresiones`"
+    },
+    "que": {
+     "__fn": "()=>`Un multiplicador que premia las pilas grandes.`"
+    },
+    "como": {
+     "__fn": "()=>`Multiplica según los granos de la pila, más que proporcionalmente. Cada nivel sube su fuerza c.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Fuerza: c +${e.cascC} por nivel`,`Hasta ${e.cascMax} niveles`,`×G^(${e.cascEG}·c) / 10^(${e.cascEP}·c)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Rinde más cuanto más grande es la pila: brilla en las corridas largas.`"
+    }
+   },
+   "mutaciones": {
+    "titulo": "Mutaciones",
+    "req": {
+     "__fn": "e=>`Hacé ${e.mutComp} Compresiones y juntá ${e.mutE} de Energía`"
+    },
+    "que": {
+     "__fn": "()=>`Mejoras caras que no se pierden al comprimir.`"
+    },
+    "como": {
+     "__fn": "e=>`Son cuatro: ${e.mutNombres}. Cada una potencia su sistema en todas las corridas hasta el próximo Infinito.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Caudal ×${e.mutCaudal} y Colores ×${e.mutColores} por nivel`,`Expansión: anillos +${e.mutExp} · Cascada: c +${e.mutCasc}`,`Hasta ${e.mutMax} niveles cada una`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Son caras pero quedan: priorizalas apenas te alcance.`"
+    }
+   },
+   "auto": {
+    "titulo": "Autocompradores",
+    "req": {
+     "__fn": "e=>`Hacé ${e.autoPrimero} Compresiones`"
+    },
+    "que": {
+     "__fn": "()=>`Compran solos lo suyo.`"
+    },
+    "como": {
+     "__fn": "()=>`Llegan con las Compresiones. Cada uno se prende y se apaga con su interruptor y compra todos los niveles que alcancen. La Compresión automática comprime sola al llegar a la meta.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Compran cada ${e.autoS} s`,`El primero, con ${e.autoPrimero} Compresiones; la Compresión automática, con ${e.autoComp}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Prendelos y ocupate de decidir: la Cascada y las Mutaciones siguen siendo a mano.`"
+    }
+   },
+   "infinito": {
+    "titulo": "Infinito",
+    "req": {
+     "__fn": "e=>`Juntá ${e.compE} de Energía`"
+    },
+    "que": {
+     "__fn": "e=>`La meta de la Arena: ${e.inf} de Energía.`"
+    },
+    "como": {
+     "__fn": "()=>`La barra de la izquierda marca cuánto falta y dónde caen las metas de Compresión. Al llegar, la pila se cristaliza y empieza algo nuevo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Meta: ${e.inf} de Energía`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Cada Compresión te acerca: la Densidad empuja más que la Energía.`"
+    }
+   },
+   "offline": {
+    "titulo": "Fuera de línea",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`Lo que avanza la partida con el juego cerrado.`"
+    },
+    "como": {
+     "__fn": "()=>`Al volver, el juego simula la ausencia más despacio: corren los autocompradores y la Compresión automática.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cuenta hasta ${e.offH} h`,`Vale ×${e.offX}: ${e.offH} h fuera son ${e.offMin} min de juego`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Es un empujoncito: dejá los autocompradores prendidos antes de cerrar.`"
+    }
+   },
+   "cristales": {
+    "titulo": "Cristales",
+    "req": {
+     "__fn": "()=>`Llegá al Infinito`"
+    },
+    "que": {
+     "__fn": "()=>`Lo que te da cada Infinito. Se gastan en la Red y en los Estratos.`"
+    },
+    "como": {
+     "__fn": "()=>`En el Infinito la Arena vuelve a empezar de cero y te da Cristales. Lo de la Cristalización queda, así que cada corrida va más rápido. Los Cristales totales nunca bajan.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Primer Infinito: ${e.crisPrimero} Cristal`,`Después: ⌊10^(mult + ${e.crisBase})⌋, con mult de la Red`,`Tope: ${e.tope} Cristales totales`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Gastalos apenas puedas: un nivel de la Red hoy acelera todas las corridas que siguen.`"
+    }
+   },
+   "red": {
+    "titulo": "Red",
+    "req": {
+     "__fn": "()=>`Llegá al Infinito`"
+    },
+    "que": {
+     "__fn": "e=>`Un rombo de ${e.nodosRed} nodos alrededor de ${e.nodoMemoria}, que se compran con Cristales.`"
+    },
+    "como": {
+     "__fn": "e=>`Cada nodo tiene ${e.nvRed} niveles, con los colores de la Arena. El primero lo derrumba y despierta a sus vecinos: así se abren los nodos más lejos del centro. Ningún nodo repite lo que hace otro.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.nvRed} niveles por nodo`,`Cada nivel cuesta ×${e.pasoRed} o más que el anterior`,`Cuanto más afuera el anillo, más caro`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Los nodos del centro son baratos: completalos temprano.`"
+    }
+   },
+   "relicario": {
+    "titulo": "Relicario",
+    "req": {
+     "__fn": "()=>`Llegá al Infinito`"
+    },
+    "que": {
+     "__fn": "()=>`Cada Infinito te deja una reliquia con la pila de esa corrida.`"
+    },
+    "como": {
+     "__fn": "e=>`Elegís su tipo: ${e.tipos}. Nace ${e.color0}; tres iguales se fusionan en una del color siguiente. Van al inventario, pero solo dan efecto las engarzadas.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Inventario: ${e.casilleros} reliquias`,`Cauce: colores ^(1 + ${e.cauce} × (n + 1))`,`Cascada: c + ${e.cascRel} × (n + 1)`,`Mutaciones: ^(1 + ${e.mutRel} × (n + 1))`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Engarzá las de más nivel y juntá de a tres las demás para que suban de color.`"
+    }
+   },
+   "automat": {
+    "titulo": "Automatización",
+    "req": {
+     "__fn": "()=>`Llegá al Infinito`"
+    },
+    "que": {
+     "__fn": "()=>`Una pantalla con todo lo que se hace solo.`"
+    },
+    "como": {
+     "__fn": "e=>`Elegís cada cuánto y cuánto compra cada autocomprador, cuándo comprimir y cuándo hacer Infinito. ${e.nodoMemoria} los deja andando desde el inicio de cada Infinito. Fuera de línea no se hace ningún Infinito.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Intervalo mínimo: ${e.autoS} s`,`${e.nodoMemoria} nv ${e.memCasc}: Cascada · nv ${e.memMut}: Mutaciones · nv ${e.memInf}: Infinito`,`Infinito automático: puede esperar a ×${e.infX} los Cristales`]"
+    },
+    "consejo": {
+     "__fn": "e=>`Subí ${e.nodoMemoria} temprano: cada Infinito arranca con todo andando.`"
+    }
+   },
+   "estratos": {
+    "titulo": "Estratos",
+    "req": {
+     "__fn": "e=>`Comprá ${e.nodoEstratos} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`${e.estratosN} capas debajo de la pila que la aprietan desde abajo.`"
+    },
+    "como": {
+     "__fn": "()=>`La arena que se escurre llena el primero y cada uno alimenta al de abajo. Cuanto más lleno y más profundo, más Presión, y la Presión hace valer más cada derrumbe. No se pierden en el Infinito.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Presión: cada derrumbe ×10^(P × Densidad)`,`Permeabilidad: velocidad ×(1 + ${e.sumaGamma} × nivel)`,`Presión: peso ×(1 + ${e.sumaW} × nivel)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Cuando la Arena se frena, abrí el próximo estrato: llega lleno y empuja a los de arriba.`"
+    }
+   },
+   "romper": {
+    "titulo": "Romper el Infinito",
+    "req": {
+     "__fn": "e=>`Comprá ${e.nodoRuptura} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`La Energía deja de frenarse en ${e.tope}.`"
+    },
+    "como": {
+     "__fn": "()=>`Cada orden de magnitud de más suma Cristales al próximo Infinito. La Arena muestra cuántos darías y a qué ritmo; el número brilla cuando conviene hacer Infinito. Más allá del tope, las mejoras se encarecen (∞).`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cristales ×10 cada ${e.Q} órdenes de Energía de más`,`Pasado ${e.blando} por Infinito, cada orden cuenta ×${e.blandoX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Hacé Infinito cuando el número brilla: ahí los Cristales por minuto dejan de subir.`"
+    }
+   },
+   "defectos": {
+    "titulo": "Defectos",
+    "req": {
+     "__fn": "e=>`Comprá ${e.nodoDefectos} en la Red`"
+    },
+    "que": {
+     "__fn": "()=>`Un Infinito con una regla rota.`"
+    },
+    "como": {
+     "__fn": "()=>`Entrar te saca de la corrida sin Cristales. Si llegás a la meta, termina como un Infinito y te deja una recompensa para siempre. Abandonar no tiene castigo, y el Infinito automático no te saca.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.defectosN} Defectos, de a uno y en orden`,`Metas: de ${e.defMin} a ${e.defMax} de Energía`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Si no llegás, abandoná y volvé con más Cristales: no perdés nada.`"
+    }
+   },
+   "escarcha": {
+    "titulo": "Escarcha",
+    "req": {
+     "__fn": "e=>`Abrí los ${e.estratosN} estratos, llevá el último a ${e.escMeta} y completá los ${e.defectos11} primeros Defectos`"
+    },
+    "que": {
+     "__fn": "()=>`Una capa de hielo que crece sola y multiplica tu producción.`"
+    },
+    "como": {
+     "__fn": "()=>`Crece hasta su Punto de ruptura. Al llegar, rompela: te da Esquirlas y vuelve a empezar; si no, espera en el tope sin perder nada. Con Esquirlas comprás Crecimiento, Brillo y Umbral.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Punto de ruptura: ${e.P0}, ×${e.xP} por nivel de Umbral`,`Romper: ⌊P / ${e.div}⌋ Esquirlas`,`Crecimiento ×${e.xCrec} · Brillo ×${e.xBrillo} por nivel`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Quieta en el tope no da Esquirlas: rompela apenas llegue.`"
+    }
+   },
+   "pulido": {
+    "titulo": "Pulido",
+    "req": {
+     "__fn": "()=>`Abrí la Escarcha`"
+    },
+    "que": {
+     "__fn": "()=>`Subir una reliquia un color sin fusionar, con Esquirlas.`"
+    },
+    "como": {
+     "__fn": "()=>`Tocá una reliquia y pulila. Si está engarzada, sigue en su lugar.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Nivel n → n + 1: 10^round(${e.pulC0} + ${e.pulPaso} × n × pulido_x) Esquirlas`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Pulí las engarzadas; las demás, fusionalas.`"
+    }
+   },
+   "fundicion": {
+    "titulo": "Fundición",
+    "req": {
+     "__fn": "e=>`Juntá ${e.fundReq} Cristales en la vuelta`"
+    },
+    "que": {
+     "__fn": "()=>`Fundir la Arena y la Cristalización enteras a cambio de Brasas.`"
+    },
+    "como": {
+     "__fn": "()=>`Se reinicia todo menos la Automatización. Las Brasas, la Temperatura y todo lo de fuego quedan para siempre.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Pide ${e.fundReq} Cristales totales en la vuelta`,`Brasas: ⌊M_B × (log₁₀ C / ${e.brD})^${e.brQ} × √(1 + Temple) × V⌋ (la primera Fundición, al menos ${e.primeraMin})`,`V = 60 / minutos de la vuelta, de ×1 a ×${e.vMax} (×1 antes de la Fusión del Infinito)`,`Con los Cristales en el tope: M_B (${e.mb} al empezar)`,`Desde la Fundición ${e.autosBetaF}, hitos de Fundición (en el Motor) con autocompradores: ${e.autosBeta}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Al principio, fundí apenas puedas: cada Brasa sube la Temperatura para siempre.`"
+    }
+   },
+   "temperatura": {
+    "titulo": "Temperatura",
+    "req": {
+     "__fn": "()=>``"
+    },
+    "que": {
+     "__fn": "()=>`El calor de la pila. La actual hace rendir todo; la máxima se suma a la Densidad.`"
+    },
+    "como": {
+     "__fn": "e=>`Las avalanchas calientan: la Temperatura actual sube hacia la de equilibrio, que sale de las Brasas totales. La máxima es el pico más alto y nunca baja. Arranca en ${e.t0} K.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Equilibrio = ${e.t0} + ${e.porBrasa} × Brasas totales^${e.expBrasas}`,`Calor/s = ${e.calorPila} × (log₁₀ del tamaño de las avalanchas)²`,`Producción ×10^(${e.prodExp} × (actual − ${e.t0}) / 1000); Horno ×10^(${e.hornoKK} × (actual − ${e.t0}) / 1000)`,`Densidad +${e.densK} por cada K de la máxima sobre ${e.t0}`,`Una avalancha gigante de la pila da de golpe ${e.golpe} s de calor`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Avalanchas más grandes calientan más rápido: la Cascada y las Mutaciones también juegan en el fuego.`"
+    }
+   },
+   "temple": {
+    "titulo": "Temple",
+    "req": {
+     "__fn": "e=>`Se abre con ${e.nodoFrio}.`"
+    },
+    "que": {
+     "__fn": "()=>`Calentar y enfriar a propósito: cada ciclo amplio da Temple.`"
+    },
+    "como": {
+     "__fn": "e=>`Con el botón del Motor (o el chico al lado de la pila) elegís Calentar o Enfriar. Enfriando, el calor se descarga en la Escarcha eterna, que crece más rápido. Un ciclo es pasar ${e.alto} de la Temperatura de equilibrio y bajar de ${e.bajo}. Desde la Fundición ${e.termostatoF}, el Termostato alterna solo con los umbrales que elijas.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Temple al cerrar un ciclo = ${e.templeM} × ((pico − valle) / 1000)^${e.templeExp}`,`Enfriar: la Temperatura baja hacia ${e.t0} K a ${e.enfK}/s × (1 + ${e.refSuma} × niveles de Refrigerante)`,`Calentar × (1 + ${e.tiroCalor} × nivel de Tiro)`,`Enfriando, la Escarcha eterna crece × (1 + ${e.escEnf} × (actual − ${e.t0}) / 1000)`,`Brasas × √(1 + Temple); reliquias engarzadas × (1 + ${e.reliq} × log₁₀(1 + Temple) + Recocido)`,`Temple ${e.umbrales}: la Lupa (en el Horno) y los lados de hielo de las bifurcaciones`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Caliente rinde más ahora; frío da Esquirlas y Temple. Ciclos cortos dan poco cada uno; amplios dan mucho pero tardan.`"
+    }
+   },
+   "motor": {
+    "titulo": "Motor de Brasas",
+    "req": {
+     "__fn": "()=>`Hacé tu primera Fundición`"
+    },
+    "que": {
+     "__fn": "()=>`Reparte el calor entre sectores; cada uno multiplica su sistema.`"
+    },
+    "como": {
+     "__fn": "e=>`El calor es (T − ${e.t0}) / 1000. Lo repartís arrastrando el anillo o con números, y guardás hasta ${e.repartos} repartos. Los primeros sectores abren con la Fundición; los demás, con su nodo de fuego.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cada sector: ×(1 + efecto × calor)`,`Efecto: ${e.efMotor}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`No hay reparto perfecto: mandá el calor a lo que te frena.`"
+    }
+   },
+   "red_fuego": {
+    "titulo": "Red de fuego",
+    "req": {
+     "__fn": "()=>`Hacé tu primera Fundición`"
+    },
+    "que": {
+     "__fn": "()=>`El quinto nivel de cada nodo de la Red: su llama.`"
+    },
+    "como": {
+     "__fn": "e=>`Se enciende con Brasas, con el nodo en nivel ${e.nvRed} en esta vuelta. Queda para siempre: el nodo arranca cada vuelta en nivel ${e.nvRed} con su fuego.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.nodosFuego} nodos con fuego`,`Precios: de ${e.precioMin} a ${e.precioMax} Brasas`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Encendé primero los baratos: cambian cómo se juega cada vuelta.`"
+    }
+   },
+   "esquirlas_fuego": {
+    "titulo": "Compras de la Escarcha",
+    "req": {
+     "__fn": "()=>`Hacé tu primera Fundición`"
+    },
+    "que": {
+     "__fn": "e=>`${e.refNombre} y ${e.geoNombre}: dos compras sin tope, en la pantalla de la Escarcha. El hielo paga el fuego y el fuego paga el hielo.`"
+    },
+    "como": {
+     "__fn": "e=>`${e.refNombre} se paga con Esquirlas y hace que Enfriar baje más rápido (ciclos de Temple más cortos); ${e.geoNombre} se paga con Brasas y multiplica las Esquirlas por segundo de la Escarcha eterna. Son para siempre.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`${e.refNombre}: Enfriar ×(1 + ${e.refSuma} × nivel)`,`${e.geoNombre}: ×${e.geoX} por nivel; cada nivel cuesta ×${e.geoCx}`]"
+    },
+    "consejo": {
+     "__fn": "e=>`${e.geoNombre} trae Esquirlas y las Esquirlas traen ${e.refNombre}: más ciclos, más Temple, más Brasas.`"
+    }
+   },
+   "horno": {
+    "titulo": "Horno y Vidrio",
+    "req": {
+     "__fn": "e=>`Encendé ${e.hornoNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "()=>`El fondo de los Estratos funde en Vidrio la arena que baja.`"
+    },
+    "como": {
+     "__fn": "e=>`Funde con los ${e.estratosN} estratos abiertos, más rápido cuanto más lleno el último. El Vidrio queda para siempre y paga sus mejoras: ${e.hornoMejoras}.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Vidrio/s = ${e.v0} × 10^(${e.expS8} × s₈)`,`Temperatura del Horno: Vidrio/s ×${e.hornoTx} por nivel`,`Calor latente: +${e.calorK} K por nivel`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Llená el último estrato: el Vidrio sale de ahí.`"
+    }
+   },
+   "lecho": {
+    "titulo": "Lecho infinito",
+    "req": {
+     "__fn": "e=>`Encendé ${e.lechoNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`Las Compresiones pasan de ${e.nLecho}.`"
+    },
+    "como": {
+     "__fn": "()=>`Cada Compresión de más pide más Energía y suma menos Densidad, pero no hay techo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Compresión ${e.nLecho} + j: meta ×${e.lechoUx}^j (en órdenes de magnitud)`,`Cada una: Densidad +${e.lechoD}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Con la Compresión automática prendida, el Lecho suma solo.`"
+    }
+   },
+   "desborde": {
+    "titulo": "Desborde y Metamorfosis",
+    "req": {
+     "__fn": "e=>`Encendé ${e.desbNombre} o ${e.metaNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`${e.desbNombre}: la Cascada sin máximo. ${e.metaNombre}: las Mutaciones sin máximo.`"
+    },
+    "como": {
+     "__fn": "()=>`Pasado el tope, cada nivel rinde menos y cuesta cada vez más. Los compran también los autocompradores y el Máx.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Pasado el tope, cada nivel rinde ^${e.rinde}`,`Costo: +${e.pasoExtra} × j(j + 1) / 2 órdenes (j, niveles de más)`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Rinden menos, pero nunca se terminan: no dejes de comprarlos.`"
+    }
+   },
+   "escarcha_eterna": {
+    "titulo": "Escarcha eterna",
+    "req": {
+     "__fn": "e=>`Encendé ${e.friaNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "()=>`La Escarcha deja de romperse y da Esquirlas por segundo.`"
+    },
+    "como": {
+     "__fn": "e=>`Sigue creciendo, más lento pasada la Templanza, también en la Arena y fuera de línea. Sus mejoras pasan a ser ${e.escMejoras}, y son para siempre.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Esquirlas/s = ${e.escM} × (logX / ${e.escD})^${e.escE} × ${e.geoNombre}`,`Cada mejora: precio ×${e.escPaso} por nivel`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Ya no hay que romperla: dejala crecer y gastá las Esquirlas.`"
+    }
+   },
+   "relicario_fuego": {
+    "titulo": "Relicario de fuego",
+    "req": {
+     "__fn": "e=>`Encendé ${e.relNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "()=>`Las reliquias llegan solas y rinden más.`"
+    },
+    "como": {
+     "__fn": "e=>`Las engarzadas rinden ×${e.relX}. Cada ${e.cadaS} s llega una reliquia de cada tipo; se fusionan en el inventario y se engarza la mejor de cada tipo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`efecto = nivel × ${e.relX}`,`${e.tiposN} reliquias cada ${e.cadaS} s, una de cada tipo`,`Inventario: ${e.casillerosFuego} reliquias`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Mandale calor al Relicario en el Motor: multiplica las engarzadas.`"
+    }
+   },
+   "cargas": {
+    "titulo": "Cargas de los Defectos",
+    "req": {
+     "__fn": "e=>`Encendé ${e.fallas} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`Cada Defecto tiene ${e.cargas} cargas: la misma regla, cada vez más fuerte.`"
+    },
+    "como": {
+     "__fn": "e=>`${e.fallas} abre las cargas de los primeros Defectos; ${e.fallas2}, las de los demás. Cada carga pide más Energía, da Brasas una sola vez y sube la recompensa.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Meta de la carga n: meta + k × (n − 1)`,`Recompensa ^(1 + ${e.recCarga} × (n − 1))`,`Brasas de las cargas 2 a ${e.cargas}: ${e.brasasCargas}`,`Cada carga completa: Brasas al fundir ×${e.mbCarga}`,`Carga 4: su regla más la de carga 1 de su pareja; da un nivel de una pieza de Óptica`,`Carga 5: su regla más una regla de calor; da una mejora del ciclo del Temple`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Hacé las cargas bajas de todos antes que la última de uno.`"
+    }
+   },
+   "fusion": {
+    "titulo": "Fusión del Infinito",
+    "req": {
+     "__fn": "e=>`Encendé ${e.fusionNombre} en la Red`"
+    },
+    "que": {
+     "__fn": "e=>`Los Cristales pasan de ${e.tope} y las Brasas crecen con ellos.`"
+    },
+    "como": {
+     "__fn": "e=>`Pasado el tope, los Cristales crecen más lento. Cada Fundición da más Brasas cuanto más lo pasaste. ${e.fusion2Nombre}, más afuera en la Red, hace que escalen mejor.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Cristales pasado el tope: ${e.topeL} + (lc − ${e.topeL})^${e.softExp}`,`Brasas: ⌊M_B × (log₁₀ C / ${e.brD})^${e.brQ} × √(1 + Temple) × V⌋ (la primera Fundición, al menos ${e.primeraMin})`,`V = 60 / minutos de la vuelta, de ×1 a ×${e.vMax} (×1 antes de la Fusión del Infinito)`,`${e.fusion2Nombre}: exponente ×${e.fusionX}`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Ya no conviene fundir apenas llegás: esperá a que la Fundición multiplique tus Brasas.`"
+    }
+   },
+   "fundicion_auto": {
+    "titulo": "Fundición automática",
+    "req": {
+     "__fn": "e=>`Encendé ${e.memEterna} en la Red`"
+    },
+    "que": {
+     "__fn": "()=>`La Fundición se hace sola.`"
+    },
+    "como": {
+     "__fn": "e=>`Está en Automatización y arranca apagada. Funde apenas llegás o, con ${e.fusionNombre}, cuando multiplicaría tus Brasas totales. ${e.memEterna} además arranca cada vuelta con ${e.nodoMemoria} al máximo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Autocompradores: ×${e.autoX} más seguido`,`Modos: apenas llegás · multiplicar mis Brasas ×N`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Prendela cuando la vuelta ya no te pida decisiones.`"
+    }
+   },
+   "cristales_s": {
+    "titulo": "Cristales por segundo",
+    "req": {
+     "__fn": "e=>`Llegá a ${e.cpsT} K`"
+    },
+    "que": {
+     "__fn": "()=>`Los Cristales crecen solos.`"
+    },
+    "como": {
+     "__fn": "e=>`Desde ${e.cpsT} K, fuera de los Defectos y con el juego abierto, cada segundo suman lo que dio tu último Infinito.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Desde ${e.cpsT} K`,`Por segundo: ×${e.cpsX} los Cristales del último Infinito`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Un Infinito grande antes de esperar hace crecer más los Cristales/s.`"
+    }
+   },
+   "flujo": {
+    "titulo": "Flujo y Qué te frena",
+    "req": {
+     "__fn": "()=>`Se abre con la primera Fundición.`"
+    },
+    "que": {
+     "__fn": "()=>`El mapa de las monedas del fuego, con sus números de ahora.`"
+    },
+    "como": {
+     "__fn": "e=>`En el Motor, cada moneda (calor, Brasas, Vidrio, Esquirlas, Temple, Cristales) es un caño: arriba lo que entra, abajo lo que sale, por segundo o por vez. «Qué te frena» mira tu partida y avisa, como mucho de a ${e.frenosMax}, lo que conviene hacer ahora. En cada pantalla, la barra «Se alimenta de / Potencia a» resume lo mismo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Calor de la pila: Calor/s × Tiro × (T_eq − T) / (T_eq − ${e.t0}) K/s`,`Pegada al equilibrio, la pila solo sostiene la Temperatura: «en equilibrio»`,`Enfriando: ${e.enfK} × Refrigerante × (T − ${e.t0}) K/s van a la Escarcha eterna`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Un caño apagado es algo que no estás usando: mirá qué te frena.`"
+    }
+   },
+   "hitos": {
+    "titulo": "Hitos de Fundición",
+    "req": {
+     "__fn": "()=>`Se abre con la primera Fundición.`"
+    },
+    "que": {
+     "__fn": "()=>`Premios para siempre que llegan con la cantidad de Fundiciones.`"
+    },
+    "como": {
+     "__fn": "()=>`La escalera está en el Motor, en la pestaña Hitos. Cada peldaño dice en qué Fundición llega y el próximo tiene su barra. Casi todos son automáticos: lo que hacías a mano pasa a hacerse solo.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Fundiciones de cada hito: ${e.hitosN}`,`Te faltan ${e.hitoFalta} para el próximo`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Al principio conviene fundir seguido: las vueltas cortas acercan los primeros hitos.`"
+    }
+   },
+   "bifurcaciones": {
+    "titulo": "Bifurcaciones: fuego o hielo",
+    "req": {
+     "__fn": "e=>`Encendé el fuego de ${e.bifNodos}.`"
+    },
+    "que": {
+     "__fn": "()=>`Cinco nodos de fuego tienen dos lados: el de fuego y uno de hielo.`"
+    },
+    "como": {
+     "__fn": "e=>`Encendido, el nodo tiene el lado fuego. El lado hielo de cada uno se abre con el Temple. En la ficha del nodo, el quinto cuadradito se parte en llama y cristal. Cambiar de lado es gratis los primeros ${e.cambioS} s de la vuelta; después cuesta Brasas.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Nodos: ${e.bifNodos}`,`Temple para el lado hielo, en ese orden: ${e.bifUmbrales}`,`Cambiar a mitad de vuelta: ${e.cambioFrac} × Brasas totales`,`Densidad helada: +${e.densHel} × espesor de la Escarcha`]"
+    },
+    "consejo": {
+     "__fn": "()=>`El fuego rinde calentando y el hielo, enfriando. Desde su hito, cambian solas según el modo.`"
+    }
+   },
+   "optica": {
+    "titulo": "Óptica",
+    "req": {
+     "__fn": "e=>`Se abre con ${e.hornoNombre}.`"
+    },
+    "que": {
+     "__fn": "()=>`Piezas de vidrio con niveles: el segundo gasto del Vidrio, y cada una toca otro sistema.`"
+    },
+    "como": {
+     "__fn": "e=>`Se compran con Vidrio en la ficha del Horno. La Lupa se abre con Temple ${e.lupaT}; el Espejo, con la Fusión del Infinito (y pide Brasas); la Lente, con la Escarcha eterna (y pide Esquirlas). Cada carga 4 de los Defectos sube una pieza un nivel.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Lupa: el sector elegido ×(1 + ${e.lupaX} × √nivel); los demás ×${e.lupaOtros}`,`Prisma: colores ×(1 + ${e.prismaX} × nivel × (1 + (T actual − ${e.t0}) / 1000))`,`Espejo: copia el fuego de un nodo con fuerza ${e.espejoBase} + ${e.espejoPaso} × nivel`,`Lente de hielo: enfriando, la producción usa la T actual + (1 − ${e.lenteQ}^nivel) × lo que bajó desde el pico`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Poné la Lupa donde está tu freno; el Prisma rinde más con el Motor caliente.`"
+    }
+   },
+   "ignicion": {
+    "titulo": "Ignición",
+    "req": {
+     "__fn": "e=>`Llegá a ${e.ign} K`"
+    },
+    "que": {
+     "__fn": "()=>`El fin de la Capa 2.`"
+    },
+    "como": {
+     "__fn": "e=>`Al llegar a ${e.ign} K, la pila arde en plasma. Pasa una sola vez por partida.`"
+    },
+    "numeros": {
+     "__fn": "e=>[`Ignición: ${e.ign} K`,`Te faltan ${e.falta} K`]"
+    },
+    "consejo": {
+     "__fn": "()=>`Todo lo que sube la Temperatura la acerca: Brasas, Compresión térmica, Calor latente, los ciclos al calentar.`"
+    }
+   }
+  }
+ },
+ "guia": {
+  "indicador": {
+   "tienda": "Acá subís el Caudal. Pasá el mouse o mantené presionado sobre cualquier cosa para ver qué hace.",
+   "color0": "Ámbar está acá. Cada nivel hace valer más las celdas con 3 granos.",
+   "color1": "Coral está acá. Cada nivel hace valer más las celdas con 2 granos.",
+   "color2": "Jade está acá. Cada nivel hace valer más las celdas vacías.",
+   "color3": "Violeta está acá: el color más raro y el más fuerte.",
+   "anillos": "Acá ves tus anillos y cuánto multiplican.",
+   "compresion": "Tu meta de Compresión. El anillo alrededor de la pila marca cuánto falta.",
+   "cascada": "Pestaña nueva: la Cascada.",
+   "mutaciones": "Pestaña nueva: las Mutaciones, que no se pierden.",
+   "auto_compresion_auto": "Prendelo y la pila comprime sola al llegar a la meta.",
+   "c1_cristales": "Tus Cristales: cada Infinito te da más. Se gastan en la Red y en los Estratos.",
+   "c1_relicario": "Cada Infinito te deja una reliquia con la pila de esa corrida. Elegí qué hace: tres iguales se fusionan, y solo dan efecto las engarzadas.",
+   "c1_red": "Cada nodo tiene cuatro niveles. Con el primero, se derrumba y despierta a sus vecinos.",
+   "c1_estratos": "Más allá del Infinito: los estratos aprietan la pila desde abajo y cada derrumbe vale más. Cada estrato que abrís llega lleno y te destraba.",
+   "c1_romper": "Rompiste el Infinito: la Energía sigue de largo y cuanto más pasa de 1e308, más Cristales. Brilla cuando conviene hacer Infinito. Arriba de 1e308 las mejoras se encarecen (∞), y en la Red ya podés abrir los Estratos.",
+   "c1_automat": "Acá elegís todo lo que se hace solo: cada cuánto compra cada autocomprador, cuándo comprimir y cuándo hacer Infinito.",
+   "c1_defectos": "Un Defecto es un Infinito con una regla rota. Llegá a la meta y la recompensa queda para siempre. Se hacen en orden y podés abandonar cuando quieras.",
+   "c1_escarcha": "La Escarcha crece sola hasta su Punto de ruptura y, mientras crece, multiplica tu producción. Al llegar, rompela: te da Esquirlas y vuelve a empezar (si no, espera en el tope sin perder nada). Con Esquirlas comprás Crecimiento (llega antes), Brillo (multiplica más) y Umbral (tope más alto, más Esquirlas).",
+   "c1_anillo3": "Se derritió el anillo 3: doce nodos nuevos. Varios hacen crecer la Escarcha, Deshielo la rompe sola y Defectos II abre cuatro Defectos más.",
+   "c1_pulido": "Con Esquirlas podés pulir: tocá una reliquia y subila un color sin fusionar. Si está engarzada, sigue en su lugar.",
+   "c1_defectos2": "Defectos II: cuatro Defectos nuevos, más duros. Se abren de a uno con el nodo Defectos II del anillo 3.",
+   "c2_fundicion": "Fundir: con 1e308 Cristales en la vuelta derretís la Arena y la Cristalización a cambio de Brasas, que quedan para siempre.",
+   "c2_calor_pila": "Las avalanchas de la pila calientan el Motor: cuanto más grandes, más calor. Este número dice cuánto suben ahora.",
+   "c2_liberaciones": "Con tus nodos de fuego, la Cascada, las Mutaciones o las Compresiones pasan su tope: cada nivel extra rinde menos, pero ya no hay techo.",
+   "c2_motor": "La Temperatura actual sube con las avalanchas hacia tu equilibrio, que sale de las Brasas. La máxima nunca baja y suma a la Densidad.",
+   "c2_reparto": "Repartí el calor entre los sectores: cada uno multiplica su sistema según cuánto recibe. No hay reparto perfecto; cambialo según qué te frena.",
+   "c2_temple": "Calentar o Enfriar: enfriando, el calor se va a la Escarcha. Cada ciclo amplio, de caliente a frío, te da Temple.",
+   "c2_flujo": "El Flujo dice de dónde viene y a dónde va cada moneda, por segundo. Arriba, «Qué te frena» avisa lo que conviene hacer ahora.",
+   "c2_hitos": "Hitos de Fundición: cada tantas Fundiciones ganás algo para siempre, casi siempre un automático nuevo.",
+   "c2_bif": "Algunos nodos de fuego se bifurcan: con Temple se abre su lado de hielo. Elegí fuego o hielo; al empezar la vuelta, cambiar es gratis.",
+   "c2_camino": "El Camino a la Ignición: la meta de la capa es que la Temperatura máxima llegue a la Ignición. Las marcas dicen qué se abre en el camino.",
+   "c2_brasas": "El quinto cuadradito es el fuego del nodo: con el nodo al máximo, encendelo con Brasas. Queda encendido para siempre.",
+   "c2_conexiones": "Esta barra dice de qué se alimenta esta pantalla y a qué le da potencia. Pasá el mouse o mantené presionado un chip para ver cuánto.",
+   "c2_relicario": "Desde la Fundición, el Relicario se arma solo: fusiona y engarza las mejores reliquias por vos.",
+   "c2_horno": "Abajo de todo está el Horno, el estrato 9: con el calor del Motor funde Vidrio, que paga sus mejoras y la Óptica.",
+   "c2_optica": "La Óptica: piezas de vidrio con niveles. La Lupa concentra el calor, el Prisma potencia los colores, el Espejo copia un fuego y la Lente guarda calor al enfriar.",
+   "c2_escarcha": "Escarcha eterna: ya no se rompe. Crece para siempre y da Esquirlas por segundo; enfriar el Motor la hace crecer más rápido.",
+   "c2_giro": "Las cargas 4 y 5 tienen giro: la 4 suma la regla de su pareja y la 5, una regla de calor. Dan niveles de Óptica y mejoras del Temple."
+  },
+  "auto": "Este interruptor prende y apaga el autocomprador.",
+  "cerrar": "Cerrar",
+  "verAyuda": "Ver en la Ayuda",
+  "ahora": {
+   "__fn": "e=>`Ahora: ${e}`"
+  },
+  "proximo": {
+   "__fn": "(e,t)=>`Próximo nivel: ${e}${t?` · Energía/s ×${t}`:``}`"
+  },
+  "conCompresion": {
+   "__fn": "e=>`Con la próxima Compresión: ^${e}`"
+  },
+  "proximoAnillo": {
+   "__fn": "(e,t)=>`Próximo anillo con ${e} granos: ×${t} más`"
+  },
+  "produccion": "Energía por segundo",
+  "queColor": {
+   "__fn": "(e,t,n)=>`Hace valer más cada derrumbe en las ${e}. Cada ${t} niveles, ×${n} extra.`"
+  },
+  "que": {
+   "caudal": "Granos que caen por segundo en el centro de la pila. Más granos, más derrumbes.",
+   "cascada": "Multiplica según los granos de la pila: las pilas grandes rinden más que proporcionalmente.",
+   "mut_caudal": "Más Caudal en todas las corridas. No se pierde al comprimir.",
+   "mut_colores": "Multiplica el valor de todos los derrumbes. No se pierde al comprimir.",
+   "mut_expansion": "Cada anillo multiplica un poco más. No se pierde al comprimir.",
+   "mut_cascada": "Hace más fuerte la Cascada, si tiene al menos un nivel. No se pierde al comprimir.",
+   "energia": "La dan los derrumbes de la pila. Con ella se compra todo.",
+   "produccion": "Granos por segundo × derrumbes por grano × valor de cada derrumbe, elevado a la Densidad.",
+   "produccionSinDensidad": "Granos por segundo × derrumbes por grano × valor de cada derrumbe.",
+   "densidad": "El exponente que da la Compresión. Se aplica al valor de cada derrumbe: hace pesar más cada mejora.",
+   "anillos": "Cada vez que la pila duplica sus granos gana un anillo, y todo vale un poco más.",
+   "escala": "La pila de pantalla se llenó: cada grano que ves representa muchos de la pila real.",
+   "comprimir": "Vuelve la pila a cero a cambio de Densidad. Se pierden la Energía, los granos y los niveles; quedan los colores, las Mutaciones y los autocompradores.",
+   "auto": "Una vez por segundo compra todos los niveles que alcancen. Tocalo para prenderlo o apagarlo.",
+   "sismografo": "Cada pico es una avalancha de la pila, en escala logarítmica: un pico el doble de alto son muchísimos más derrumbes."
+  },
+  "factor": {
+   "caudal": "Granos que caen por segundo.",
+   "derrumbes": "Cuántos derrumbes provoca cada grano: crece con los granos de la pila.",
+   "color": "Lo que este color multiplica el valor de cada derrumbe.",
+   "anillos": "Un poco más por cada vez que la pila duplicó sus granos.",
+   "cascada": "El premio de las pilas grandes.",
+   "mutaciones": "Las Mutaciones de Caudal y Colores.",
+   "presion": "La Presión de los Estratos: cuanto más llenos y más profundos, más vale cada derrumbe.",
+   "densidad": "Lo que suma el exponente: el valor de cada derrumbe elevado a la Densidad."
+  },
+  "aporta": {
+   "__fn": "(e,t)=>`Aporta ${e}: el ${t} % de la Energía/s, en órdenes de magnitud.`"
+  },
+  "cifra": {
+   "record": "La avalancha con más derrumbes que pasó en la pila de pantalla, en toda la partida.",
+   "mayorCorrida": "La avalancha más grande desde la última Compresión.",
+   "contadas": "Todas las avalanchas que entraron en el histograma.",
+   "derrumbesPila": "Derrumbes que hizo la pila de pantalla. La real hace muchos más.",
+   "tiempoTotal": "Tiempo jugado, contando el que pasó mientras no estabas.",
+   "tiempoCorrida": "Tiempo desde la última Compresión.",
+   "partida": "Tiempo real desde que empezaste esta partida.",
+   "mejorCorrida": "La corrida más corta que terminó en Compresión (sin contar la primera).",
+   "compresiones": "Cuántas veces comprimiste la pila.",
+   "granosTotales": "Todos los granos que cayeron: Caudal y puñados.",
+   "derrumbesTotales": "Los derrumbes de toda la partida en la pila real."
+  },
+  "titulo": "Cómo funciona",
+  "curiosos": "Para curiosos",
+  "v": {
+   "nivel": "nivel",
+   "mut": "mutación",
+   "anillos": "anillos",
+   "comp": "compresiones",
+   "expansion": "Expansión"
+  },
+  "c1": {
+   "abre": "un vecino más cerca de Memoria en nv 1",
+   "multRed": "mult = Ruptura + Cristalografía + Cristalografía II × Defectos completos",
+   "costoRed": "10^(base del anillo + paso del anillo × L)",
+   "cauce": {
+    "__fn": "e=>`colores ^(1 + ${e} × (n + 1))`"
+   },
+   "presion": {
+    "__fn": "(e,t)=>`P = Σ ${e} × k^e × Presión × (1 + ${t} × nivel de Presión) × lleno × s_k`"
+   },
+   "gamma": {
+    "__fn": "(e,t,n)=>`γ = ${e} × Estratos × Impulso × (1 + ${t} × Permeabilidad) × f₁ × (1 + ${n} × s₂)`"
+   },
+   "anillo": {
+    "__fn": "(e,t)=>`anillo ${e}: ${t}`"
+   },
+   "completos": {
+    "__fn": "(e,t)=>`${e} de ${t}`"
+   },
+   "fusion": "3 iguales de nivel n → 1 de nivel n + 1 (nivel n = 3ⁿ Ámbar)",
+   "engarces": {
+    "__fn": "e=>`${e} ${e===1?`engarce`:`engarces`}`"
+   },
+   "porMinuto": {
+    "__fn": "e=>`×${e} por minuto`"
+   },
+   "proximo": {
+    "__fn": "(e,t)=>`Estrato ${e} · cuesta ${t}`"
+   },
+   "todos": "Los ocho están abiertos",
+   "intervalo": {
+    "__fn": "e=>`cada ${e} s o más`"
+   },
+   "espera": "apenas llega; con Romper el Infinito, al multiplicar tus Cristales por N o al llegar a X Cristales",
+   "gEsc": {
+    "__fn": "(e,t)=>`g = ${e} × (1 + ${t} × Presión) × Crecimiento × Germen × Eco II × Fatiga`"
+   },
+   "aporteEsc": "log₁₀ V + m × logX · m = Brillo",
+   "frenoEsc": {
+    "__fn": "e=>`P = ${e} × Umbral × Frío × Inclusión · logX no pasa de P`"
+   },
+   "romperEsc": {
+    "__fn": "(e,t)=>`al llegar a P: da ⌊P / ${e}⌋ × Deshielo, logX vuelve a ${t}`"
+   }
+  },
+  "rotulo": {
+   "roto": "Cristales con el Infinito roto (log₁₀)",
+   "blando": "Blando",
+   "softcap": "Mejoras más allá de 1e308",
+   "caudal": "Granos por segundo",
+   "costo": "Costo del próximo nivel",
+   "produccion": "Energía por segundo",
+   "mult": "Multiplicador",
+   "anillos": "Anillos",
+   "multAnillos": "Multiplicador de los anillos",
+   "proximoAnillo": "Próximo anillo",
+   "densidad": "Densidad",
+   "meta": "Próxima meta",
+   "c": "Fuerza de la Cascada",
+   "derrumbes": "Derrumbes por grano",
+   "total": "Derrumbes de N granos soltados de a uno",
+   "cristales": "Cristales del próximo Infinito",
+   "multRed": "Multiplicador de la Red (log₁₀)",
+   "totales": "Cristales totales",
+   "anillo": "Anillo de un nodo",
+   "costoRed": "Costo del nivel L",
+   "abre": "Se abre con",
+   "completos": "Nodos completos",
+   "efectoRel": "Efecto de una reliquia de nivel n",
+   "fusion": "Fusión",
+   "engarces": "Engarces",
+   "pulido": "Pulido (un color, con Esquirlas)",
+   "presion": "Presión",
+   "velocidad": "Velocidad local del estrato 1",
+   "abrir": "Al abrir el estrato k",
+   "proximo": "Próximo estrato",
+   "intervalo": "Intervalo de un autocomprador",
+   "memoria": "Memoria",
+   "infinitoAuto": "Infinito automático",
+   "gEsc": "Crecimiento por segundo",
+   "aporteEsc": "Aporte a V",
+   "frenoEsc": "Punto de ruptura",
+   "romperEsc": "Romper"
+  },
+  "granosUnidad": {
+   "__fn": "e=>`${e} granos`"
+  },
+  "derrumbesUnidad": {
+   "__fn": "e=>`≈ ${e} derrumbes`"
+  },
+  "sinMetas": "Ya no quedan metas: la pila llega sola al Infinito.",
+  "autoEn": {
+   "__fn": "e=>`Compresión ${e}`"
+  },
+  "compresionAuto": "Compresión automática",
+  "derrumbesTitulo": {
+   "__fn": "e=>`¿Por qué cada grano da unos ${e} × G derrumbes?`"
+  },
+  "derrumbesTexto": "Los granos entran por el centro, pero la pila tiene que quedar estable: lo que entra se reparte hasta el borde. La pila es un disco cuya superficie crece con G, así que cada grano nuevo empuja derrumbes por todo el disco, y eso también crece con G. Si soltás N granos de a uno, los derrumbes suman una parábola en N; su derivada son los derrumbes de cada grano nuevo.",
+  "potenciasTitulo": "¿Por qué casi todas las avalanchas son chicas?",
+  "potenciasTexto": "La pila se acomoda sola al borde del derrumbe: los físicos dicen que es crítica. Un grano puede no mover nada o desatar una avalancha que cruza la pila entera, y no hay un tamaño típico. Por eso tu histograma, en escala log-log, es casi una recta: es una ley de potencias.",
+  "potenciasFormula": "avalanchas de tamaño s ∝ s^−τ",
+  "ordenTitulo": "¿Por qué no importa el orden?",
+  "ordenTexto": "Si dos celdas están por derrumbarse, da igual cuál va primero: un derrumbe solo suma granos a las vecinas, y una celda inestable sigue inestable hasta que le toca. Al final queda exactamente la misma pila, con el mismo número de derrumbes. Por eso se llama abeliana, como las operaciones donde a + b = b + a. El juego lo aprovecha: hace los derrumbes en el orden más rápido y el resultado es el mismo.",
+  "mini": {
+   "titulo": "Probala",
+   "ayuda": "Tocá una celda para soltar un grano. Cada derrumbe va en cámara lenta. Soltá varios en plena avalancha: el final es el mismo en cualquier orden.",
+   "pila": "Mini pila de 15 por 15. Tocá una celda para soltar un grano; con el teclado, Enter suelta uno en el centro.",
+   "derrumbes": {
+    "__fn": "e=>`${e.toLocaleString(`es-AR`)} ${e===1?`derrumbe`:`derrumbes`} en esta avalancha`"
+   },
+   "caidos": {
+    "__fn": "e=>`${e.toLocaleString(`es-AR`)} ${e===1?`grano cayó`:`granos cayeron`} por el borde`"
+   },
+   "reiniciar": "Reiniciar"
+  }
+ },
+ "debug": {
+  "titulo": "Debug",
+  "velocidad": "Velocidad",
+  "darEnergia": "Dar Energía",
+  "casiInfinito": "Energía a 1e307 (casi Infinito)",
+  "darCristales": "Cristales ×10 (+10)",
+  "listaDefectos": "Lista para los Defectos (mitad de la 1.1)",
+  "listaDefectos2": "Lista para Defectos II (1.2)",
+  "finCapa": "Fin de la Capa 1",
+  "infinitoYa": "Infinito ya",
+  "saltar": "Saltar a la Compresión",
+  "ir": "Ir",
+  "exportar": "Exportar estado (JSON)",
+  "caudalMas": "Caudal +1 nivel",
+  "pilaA": {
+   "__fn": "e=>`Pila a ${e.toLocaleString(`es-AR`)}`"
+  },
+  "pilaLlena": "Pila llena (redonda)",
+  "avalancha": "Avalancha grande",
+  "borrar": "Borrar partida",
+  "nivelColores": "Nivel de los colores (0 = real)",
+  "fps": "fps",
+  "peorCuadro": "peor cuadro (ms)",
+  "granosSeg": "granos/s en la pila",
+  "derrumbesSeg": "derrumbes/s",
+  "workerMs": "worker (ms por segundo)",
+  "cuadroMs": "hilo principal (ms por cuadro)",
+  "grabar": "Grabar clips 9:16",
+  "grabarTodo": "Todos",
+  "grabando": {
+   "__fn": "(e,t,n)=>`Grabando ${e}/${t}: ${n}`"
+  },
+  "convirtiendo": "Convirtiendo a MP4…",
+  "grabado": {
+   "__fn": "e=>`Listo: ${e} clips en marketing/clips/`"
+  },
+  "falloClip": {
+   "__fn": "e=>`Falló: ${e}`"
+  }
+ },
+ "clips": {
+  "lema": "Un incremental de arena",
+  "regla": [
+   "1 regla.",
+   "4 granos y se derrumba."
+  ],
+  "avalancha": [
+   "Un grano de más…",
+   "…y se cae todo.",
+   "Cada grano puede hacerlo."
+  ],
+  "compresion": [
+   "Comprimí.",
+   "Empezá de cero.",
+   "Más fuerte."
+  ],
+  "infinito": {
+   "compresion": {
+    "__fn": "e=>`Compresión ${e}`"
+   },
+   "fin": "Llegaste al Infinito"
+  },
+  "unica": [
+   "Cada pila es única.",
+   "Misma regla. Otra forma."
+  ]
+ },
+ "instalar": {
+  "titulo": "Instalá Avalancha como app",
+  "texto": "Se abre a pantalla completa desde tu inicio, como cualquier app, sin la barra del navegador.",
+  "instalar": "Instalar",
+  "ahoraNo": "Ahora no",
+  "cerrar": "Cerrar",
+  "iosPaso1": [
+   "Tocá",
+   "Compartir",
+   "abajo en Safari (en iPad, arriba)."
+  ],
+  "iosPaso2": [
+   "Elegí",
+   "Agregar a inicio",
+   "y confirmá con Agregar."
+  ],
+  "otro": "Abrí el menú del navegador (⋮ o ☰) y elegí «Instalar app» o «Agregar a pantalla de inicio». Si no aparece, probá desde Chrome o Edge en Android, o Safari en iPhone.",
+  "itch": "Para instalarlo, el juego se abre en su página propia (feli202.github.io) y se lleva tu partida. Allá te ofrece instalarlo.",
+  "itchBoton": "Instalar como app",
+  "itchPreparando": "Preparando tu partida…",
+  "manualTitulo": "Tu partida es muy grande para mandarla por el enlace. Pasala a mano:",
+  "manual": [
+   "Copiá el código de tu partida.",
+   "Abrí la página del juego.",
+   "Ahí: Ajustes → Partida → Importar, pegá el código e Importar."
+  ],
+  "copiar": "Copiar código",
+  "copiado": "Copiado",
+  "abrir": "Abrir feli202.github.io",
+  "bloqueado": "El navegador no dejó abrir la página nueva. Pasá la partida a mano:",
+  "iosCopiar": [
+   "Copiá",
+   "tu partida",
+   ": la app instalada arranca vacía y te la pide."
+  ],
+  "copiarPartida": "Copiar partida",
+  "copiada": "Copiada",
+  "ajustes": "Instalar como app",
+  "ajustesDesc": "Jugá desde el inicio del celular o la computadora, a pantalla completa."
+ },
+ "pase": {
+  "preguntaSafari": "¿Cargar tu partida de Safari?",
+  "textoSafari": "La app instalada y Safari guardan aparte. Elegí con cuál seguir en la app.",
+  "deSafari": "La de Safari",
+  "cargarSafari": "Cargar la de Safari",
+  "traerTitulo": "¿Venías jugando en Safari?",
+  "traerTexto": "En iPhone la app instalada guarda aparte de Safari. Para seguir tu partida: en Safari, Ajustes → Partida → Exportar (o «Copiar partida» en la guía de instalación). Después pegala acá.",
+  "traerPegar": "Mantené apretado y elegí Pegar",
+  "traerCargar": "Cargar",
+  "traerNueva": "Empezar de cero",
+  "traerMal": "Eso no es una partida. Copiala de nuevo desde Safari y pegala entera.",
+  "pregunta": "¿Cargar tu partida de itch.io?",
+  "texto": "Llegó una partida desde itch.io. Las partidas de itch.io y de esta página están separadas: elegí con cuál seguir acá.",
+  "esta": "La de acá",
+  "itch": "La de itch.io",
+  "sinPartida": "Sin partida",
+  "tiempo": "Tiempo jugado",
+  "energia": "Energía",
+  "cristales": "Cristales totales",
+  "cargar": "Cargar la de itch.io",
+  "quedarme": "Quedarme con la de acá",
+  "respaldo": "Antes de reemplazarla se guarda una copia de la de acá: la recuperás en Ajustes → Partida.",
+  "fallo": "No se pudo cargar la partida de itch.io",
+  "motivos": {
+   "formato": "El enlace llegó cortado o no es una partida.",
+   "corrupto": "El código llegó dañado (no coincide su verificación).",
+   "nueva": "La partida es de una versión más nueva del juego. Actualizá esta página (recargala) y volvé a intentar.",
+   "invalida": "El código no tiene una partida que este juego pueda leer.",
+   "escribir": "El navegador no dejó guardar la partida (sin lugar o sin permiso)."
+  },
+  "nadaPerdido": "No se cambió nada: tu partida de acá y la de itch.io siguen como estaban. Podés pasarla a mano: en itch.io, Ajustes → Partida → Exportar; acá, Ajustes → Partida → Importar.",
+  "entendido": "Entendido",
+  "respaldoTitulo": "Partida anterior",
+  "respaldoDesc": {
+   "__fn": "e=>`La que había antes de cargar otra (${e}).`"
+  },
+  "volver": "Volver a esa",
+  "volverConfirma": "Tu partida actual pasa a ser la copia, así que podés volver a cambiar."
+ },
+ "beta": {
+  "jugar": "Jugar beta",
+  "cerrada": "La beta todavía no está abierta",
+  "titulo": "Beta de la Capa 2",
+  "codigo": "Código de beta",
+  "entrar": "Entrar",
+  "codigoMal": "Ese código no es válido. Revisalo en el mail.",
+  "sinCodigo": "¿No tenés código? Solicitalo",
+  "comoPedir": "Pedilo por mail o en el canal de la beta en Discord. Te mandamos uno en cuanto podamos.",
+  "porMail": "Pedir por mail",
+  "asunto": "Código para la beta de Avalancha",
+  "cuerpo": "Hola, quiero probar la beta de la Capa 2 de Avalancha.\n\nNombre o usuario de Discord (opcional): ",
+  "mailA": {
+   "__fn": "e=>`Tu mail se usa solo para mandarte el código (${e}).`"
+  },
+  "privacidad": "Privacidad",
+  "avisoTitulo": "Antes de entrar",
+  "aviso": "La beta puede cambiar y reiniciar tu progreso de la Capa 2. Tu partida de ahora queda guardada como «Antes de la beta»: volvés a ella cuando quieras en Ajustes → Partida.",
+  "confirmar": "Entrar a la beta",
+  "cancelar": "Cancelar",
+  "cerrar": "Cerrar",
+  "noSeEscribio": "El navegador no dejó guardar (sin lugar o sin permiso). No se cambió nada.",
+  "volverTitulo": "Volver a mi partida de antes de la beta",
+  "volverDesc": {
+   "__fn": "e=>`La que tenías al entrar a la beta (${e}).`"
+  },
+  "volver": "Volver",
+  "volverConfirma": "Tu partida beta queda en los respaldos de arriba, así que podés volver a ella."
+ },
+ "fuego": {
+  "brasas": "Brasas",
+  "kelvin": {
+   "__fn": "e=>`${Math.floor(e).toLocaleString(`es-AR`)} K`"
+  },
+  "actualMax": {
+   "__fn": "(e,t)=>`${e} (máx ${t})`"
+  },
+  "conexiones": {
+   "titulo": "Cómo se conecta",
+   "entra": "Se alimenta de:",
+   "sale": "Potencia a:",
+   "ir": {
+    "__fn": "e=>`Ir a ${e}`"
+   },
+   "lugares": {
+    "arena": "la Arena",
+    "motor": "el Motor",
+    "horno": "el Horno",
+    "relicario": "el Relicario",
+    "red": "la Red",
+    "estratos": "los Estratos",
+    "escarcha": "la Escarcha",
+    "defectos": "los Defectos"
+   },
+   "nombres": {
+    "infinito": "Infinito",
+    "fundicion": "Brasas",
+    "calor": "Temperatura",
+    "motor": "calor del Motor",
+    "recocido": "Recocido",
+    "temple": "Temple",
+    "arena": "la Arena",
+    "presion": "Presión",
+    "horno": "Horno",
+    "vidrio": "Vidrio",
+    "lupa": "Lupa",
+    "espejo": "Espejo",
+    "enfriar": "Enfriar",
+    "refrigerante": "Refrigerante",
+    "lente": "Lente de hielo",
+    "produccion": "la Arena",
+    "energia": "Energía",
+    "brasas": "Brasas",
+    "optica": "Óptica",
+    "ciclo": "ciclo del Temple",
+    "cristales": "Cristales"
+   },
+   "que": {
+    "infinito": "Cada Infinito trae reliquias nuevas.",
+    "recocido": "El Recocido del Horno (con el Temple) multiplica lo que dan las engarzadas.",
+    "temple": "El Temple de los ciclos refuerza las reliquias engarzadas.",
+    "motor": "La parte del calor que le das a este sector en el Reparto del Motor.",
+    "arena": "Lo que esto multiplica en la Arena.",
+    "presion": "Cada derrumbe de la pila vale esto más.",
+    "horno": "El estrato 9: funde Vidrio con el calor.",
+    "vidrio": "El Vidrio que funde el Horno paga sus mejoras y la Óptica.",
+    "calor": "La Temperatura actual del Motor: más caliente, más Vidrio por segundo.",
+    "calorPila": "Las avalanchas de la pila calientan el Motor: más grandes, más calor.",
+    "lupa": "La Lupa concentra el calor en un sector del Motor.",
+    "espejo": "El Espejo copia un nodo de fuego de la Red.",
+    "enfriar": "Al Enfriar en el Motor, el calor se descarga en la Escarcha eterna y la hace crecer más rápido.",
+    "refrigerante": "Las Esquirlas pagan Refrigerante: Enfriar baja más rápido y los ciclos de Temple son más cortos.",
+    "lente": "Las Esquirlas pagan la Lente de hielo del Horno.",
+    "produccion": "El espesor multiplica la producción de la Arena.",
+    "cristales": "Los Cristales de cada Infinito pagan los nodos.",
+    "fundicion": "Las Brasas de cada Fundición encienden el fuego de los nodos.",
+    "energia": "Cada Defecto es un Infinito con una regla rota: se juega en la Arena.",
+    "brasas": "Cada carga hecha multiplica las Brasas al fundir.",
+    "optica": "Cada carga 4 sube un nivel una pieza de Óptica del Horno.",
+    "ciclo": "Cada carga 5 mejora el ciclo de Temple del Motor."
+   },
+   "ahora": {
+    "__fn": "e=>`Ahora: ${e}.`"
+   },
+   "cristalesInf": {
+    "__fn": "e=>`El próximo Infinito da ${e} Cristales.`"
+   },
+   "brasasFund": {
+    "__fn": "e=>`La próxima Fundición da ${e} ${e===`1`?`Brasa`:`Brasas`}.`"
+   },
+   "energiaHay": {
+    "__fn": "e=>`Tenés ${e} de Energía.`"
+   },
+   "reliquias": {
+    "__fn": "e=>e===1?`1 reliquia`:`${e} reliquias`"
+   },
+   "porSeg": {
+    "__fn": "e=>`${e}/s`"
+   },
+   "cargas": {
+    "__fn": "e=>`${e} de 8 cargas`"
+   },
+   "niveles": {
+    "__fn": "e=>`+${e} niveles`"
+   },
+   "avalanchas": {
+    "__fn": "e=>`Avalanchas +${e} K/s`"
+   }
+  },
+  "que": "Fundís la Arena y la Cristalización enteras y ganás Brasas. Las Brasas calientan, y la Temperatura se suma a la Densidad.",
+  "fundir": "Fundir",
+  "daria": {
+   "__fn": "e=>e===`1`?`da 1 Brasa`:`da ${e} Brasas`"
+  },
+  "requisito": "Pide 1e308 Cristales totales en esta vuelta.",
+  "hechas": {
+   "__fn": "e=>e===1?`1 Fundición`:`${e} Fundiciones`"
+  },
+  "confirmaTitulo": "Antes de fundir",
+  "confirmaOtra": "¿Fundir ahora?",
+  "requisitoCorto": "Con 1e308 Cristales en la vuelta",
+  "confirmaDa": {
+   "__fn": "e=>`Se reinician la Arena y la Cristalización, y ${e===`1`?`ganás 1 Brasa`:`ganás ${e} Brasas`}.`"
+  },
+  "tabla": [
+   [
+    "Se reinicia",
+    "Toda la Arena (Energía, granos, compras, compresiones, Mutaciones) y toda la Cristalización (Cristales, niveles de la Red, reliquias, Estratos, Escarcha y Esquirlas, Defectos)."
+   ],
+   [
+    "Se conserva",
+    "La Automatización y su configuración."
+   ],
+   [
+    "Para siempre",
+    "Las Brasas, la Temperatura y todo lo de fuego: los niveles de fuego de los nodos, el Vidrio y el Horno, la Escarcha eterna, las cargas de los Defectos y el reparto del calor."
+   ]
+  ],
+  "confirmar": "Fundir",
+  "cancelar": "Cancelar",
+  "llama": "Ver el nivel de fuego",
+  "conFuego": "Con fuego:",
+  "encendido": "Encendido: su fuego está activo desde el inicio de cada vuelta.",
+  "encender": "Encender",
+  "precio": {
+   "__fn": "e=>e===1?`1 Brasa`:`${e.toLocaleString(`es-AR`)} Brasas`"
+  },
+  "pideNv4": "Se enciende con el nodo en nivel 4 en esta vuelta.",
+  "nombres": {
+   "memoria": "Memoria eterna",
+   "sedimentacion": "Lecho infinito",
+   "cascada_plus": "Desborde",
+   "estratos": "El Horno",
+   "mutacion_plus": "Metamorfosis",
+   "eco": "Resonancia",
+   "compactacion": "Densidad ígnea",
+   "defectos": "Fallas",
+   "frio": "Escarcha eterna",
+   "inercia": "Inercia eterna",
+   "presion": "Magma",
+   "cristalografia": "Cristal fundido",
+   "ruptura": "Fusión del Infinito",
+   "germen": "Hielo y fuego",
+   "engarces": "Relicario de fuego",
+   "capilaridad": "Corriente térmica",
+   "sedimento2": "Colada",
+   "defectos2": "Fallas profundas",
+   "compactacion2": "Compresión térmica",
+   "eco2": "Eco del temple",
+   "deshielo": "Deshielo",
+   "cristalografia2": "Facetas de fuego",
+   "engarces2": "Engaste de lava",
+   "abismo": "Abismo ardiente",
+   "ruptura2": "Fusión"
+  },
+  "fundidaSola": {
+   "__fn": "e=>`Fundición automática: ${e===`1`?`+1 Brasa`:`+${e} Brasas`}`"
+  },
+  "efectos": {
+   "memoria": {
+    "__fn": "e=>`Cada vuelta arranca con Memoria al máximo y los autocompradores compran ×${Nm(e)} más seguido`"
+   },
+   "sedimentacion": {
+    "__fn": "e=>`Las compresiones pasan de ${e}: cada una de más pide más Energía y suma menos Densidad`"
+   },
+   "eco": {
+    "__fn": "()=>`El Eco también cuenta tus Brasas totales`"
+   },
+   "estratos": {
+    "__fn": "()=>`Enciende el estrato 9: el Horno funde en Vidrio la arena que baja, más rápido cuanto más lleno está el estrato 8`"
+   },
+   "cristalografia": {
+    "__fn": "e=>`Cada Infinito suma ${Nm(e)} s de Vidrio`"
+   },
+   "cascada_plus": {
+    "__fn": "()=>`Cascada sin máximo: pasado el tope, cada nivel rinde la raíz cuadrada y cuesta ×10, ×1.000, … más`"
+   },
+   "mutacion_plus": {
+    "__fn": "()=>`Mutaciones sin máximo: pasado el tope, cada nivel rinde la raíz cuadrada y cuesta ×10, ×1.000, … más`"
+   },
+   "compactacion": {
+    "__fn": "e=>`Lo que la Temperatura suma a la Densidad, ×${Nm(e)}`"
+   },
+   "inercia": {
+    "__fn": "()=>`El impulso de los Estratos ×(1 + √(horas de la vuelta))`"
+   },
+   "presion": {
+    "__fn": "e=>`El peso de los Estratos ×(1 + ${Nm(e)} × (T − 300) / 1000)`"
+   },
+   "frio": {
+    "__fn": "()=>`La Escarcha no se rompe: sigue creciendo (más lento pasado el Punto de ruptura) y da Esquirlas por segundo. Sus mejoras pasan a ser permanentes`"
+   },
+   "germen": {
+    "__fn": "e=>`La Escarcha crece ×(1 + ${Nm(e)} × (T − 300) / 1000)`"
+   },
+   "engarces": {
+    "__fn": "(e,t=0)=>`Las engarzadas rinden ×${Nm(e)} y cada ${Nm(t)} s llega una reliquia de cada tipo: se fusionan y se engarza la mejor de cada tipo`"
+   },
+   "deshielo": {
+    "__fn": "e=>`Enfriar más rápido: ${e} niveles de Refrigerante gratis`"
+   },
+   "engarces2": {
+    "__fn": "()=>`Un espacio más de reliquia; las engarzadas cuentan un nivel más`"
+   },
+   "ruptura": {
+    "__fn": "()=>`Los Cristales pasan de 1e308 (pasado el tope crecen más lento) y las Brasas de cada Fundición crecen con ellos`"
+   },
+   "capilaridad": {
+    "__fn": "e=>`El calor de la pila acelera los estratos: flujo ×(1 + ${Nm(e)} × log₁₀(1 + calor de la pila por segundo))`"
+   },
+   "sedimento2": {
+    "__fn": "e=>`El estrato 8 empuja más al Vidrio y el Eco también funde: Vidrio/s ×10^(p del Eco × log₁₀ Cristales totales / ${Nm(1/e)})`"
+   },
+   "compactacion2": {
+    "__fn": "e=>`Cada compresión suma ${Nm(e)} K a la Temperatura, para siempre`"
+   },
+   "eco2": {
+    "__fn": "e=>`Cada ciclo del Temple se repite: da ×${Nm(1+e)} de Temple`"
+   },
+   "abismo": {
+    "__fn": "e=>`Vidrio/s ×${Nm(e)} por cada estrato lleno`"
+   },
+   "ruptura2": {
+    "__fn": "e=>`Las Brasas escalan mejor con los Cristales: su exponente ×${e.toLocaleString(`es-AR`,{maximumFractionDigits:3})}`"
+   },
+   "cristalografia2": {
+    "__fn": "e=>`Brasas al fundir ×(1 + ${Nm(e)} × cargas completas de los Defectos)`"
+   }
+  },
+  "palabras": {
+   "sedimentacion": "LECHO",
+   "cascada_plus": "DESBORDE",
+   "mutacion_plus": "METAMORFOSIS",
+   "inercia": "ETERNA"
+  },
+  "descripciones": {
+   "cascada_plus": "Cascada sin máximo de niveles; cada nivel de más rinde menos",
+   "estratos": "Enciende el estrato 9: el Vidrio",
+   "mutacion_plus": "Mutaciones sin máximo de niveles; cada nivel de más rinde menos",
+   "compactacion": "La Temperatura suma más a la Densidad",
+   "defectos": "Abre las cargas 2 a 5 de los Defectos 1 a 4 y deja hecha para siempre la carga 1 de los 8",
+   "frio": "La Escarcha no se rompe y da Esquirlas por segundo",
+   "inercia": "El impulso de los Estratos crece con las horas de la vuelta",
+   "presion": "El peso de los Estratos crece con la Temperatura",
+   "cristalografia": "Cada Infinito suma segundos de Vidrio",
+   "ruptura": "Los Cristales pasan de 1e308",
+   "germen": "La Escarcha crece más rápido con la Temperatura",
+   "engarces": "Reliquias más fuertes y una de cada tipo cada pocos segundos, ya fusionadas y engarzadas",
+   "capilaridad": "El calor de la pila acelera los estratos",
+   "sedimento2": "El estrato 8 y el Eco funden más Vidrio",
+   "defectos2": "Abre las cargas 2 a 5 de los Defectos 5 a 8",
+   "compactacion2": "Cada compresión sube la Temperatura",
+   "eco2": "Cada ciclo da más Temple",
+   "deshielo": "Enfriar descarga más rápido",
+   "cristalografia2": "Más Brasas por cada carga completa de los Defectos",
+   "engarces2": "Un espacio más de reliquia; las equipadas cuentan un nivel más",
+   "abismo": "Más Vidrio por cada estrato lleno",
+   "ruptura2": "Las Brasas escalan mejor con los Cristales"
+  },
+  "cortos": {
+   "memoria": "Eterna",
+   "sedimentacion": "Lecho",
+   "cascada_plus": "Desb.",
+   "estratos": "Horno",
+   "mutacion_plus": "Metam.",
+   "eco": "Reson.",
+   "compactacion": "Ígnea",
+   "defectos": "Fallas",
+   "frio": "Esc. ∞",
+   "inercia": "Iner. ∞",
+   "presion": "Magma",
+   "cristalografia": "Fundido",
+   "ruptura": "Fusión",
+   "germen": "Hielo",
+   "engarces": "Reliq.",
+   "capilaridad": "Corr.",
+   "sedimento2": "Colada",
+   "defectos2": "Fallas II",
+   "compactacion2": "Térm.",
+   "eco2": "Eco T.",
+   "deshielo": "Desh.",
+   "cristalografia2": "Facetas",
+   "engarces2": "Engaste",
+   "abismo": "Abismo",
+   "ruptura2": "Fusión II"
+  },
+  "ahora": "Ahora:",
+  "bif": {
+   "titulo": "Bifurcaciones",
+   "fuego": "Fuego",
+   "hielo": "Hielo",
+   "llama": {
+    "__fn": "e=>`${e}: lado de fuego`"
+   },
+   "cristal": {
+    "__fn": "e=>`${e}: lado de hielo`"
+   },
+   "conHielo": "Con hielo:",
+   "abre": {
+    "__fn": "e=>`El lado de hielo se abre con Temple ${e}.`"
+   },
+   "pasar": {
+    "__fn": "e=>e?`Pasar a hielo`:`Pasar a fuego`"
+   },
+   "gratis": "gratis",
+   "cuesta": {
+    "__fn": "e=>`Cada cambio de lado cuesta ${e} (gratis al empezar la vuelta).`"
+   },
+   "gratisAhora": "Cambiar de lado es gratis al empezar la vuelta; después cuesta Brasas.",
+   "solas": "Cambian solas: fuego al calentar, hielo al enfriar.",
+   "nombres": {
+    "compactacion": "Densidad helada",
+    "presion": "Glaciar",
+    "eco": "Eco frío",
+    "cristalografia": "Cristal templado",
+    "abismo": "Abismo helado"
+   },
+   "efectos": {
+    "compactacion": {
+     "__fn": "e=>`El espesor de la Escarcha suma a la Densidad: + ${Pm(e)} × espesor`"
+    },
+    "presion": {
+     "__fn": "e=>`Los estratos crecen más mientras enfriás: flujo ×(1 + ${Nm(e)} × parte del tiempo enfriando en los últimos minutos)`"
+    },
+    "eco": {
+     "__fn": "e=>`El Eco cuenta tus Esquirlas totales: + p × ${Nm(e)} × log₁₀ Esquirlas totales`"
+    },
+    "cristalografia": {
+     "__fn": "e=>`Cada Infinito suma ${Nm(e)} de Temple`"
+    },
+    "abismo": {
+     "__fn": "e=>`Esquirlas/s ×${Nm(e)} por cada estrato lleno`"
+    }
+   }
+  },
+  "hitos": {
+   "titulo": "Hitos de Fundición",
+   "vista": "Hitos",
+   "progreso": {
+    "__fn": "(e,t)=>`${e} / ${t} Fundiciones`"
+   },
+   "todos": "Todos los hitos ganados",
+   "proximo": "Próximo",
+   "proximamente": "Próximamente",
+   "nombres": {
+    "red_auto": "Autocomprador de la Red (hasta nv4) e Infinito automático desde el inicio",
+    "estratos_auto": "Autocompradores de Permeabilidad y Presión; los estratos arrancan abiertos",
+    "escarcha_auto": "Autocomprador de las mejoras de la Escarcha",
+    "fundicion_auto": "Fundición automática",
+    "compresiones": "Compresiones conservadas; Cascada y Mutaciones arrancan en su máximo",
+    "cristales_1e50": "Cada vuelta arranca con 1e50 Cristales",
+    "termostato": "Termostato: el ciclo caliente y frío se alterna solo",
+    "lupa_auto": "La Lupa se mueve sola según la etapa de la vuelta",
+    "bifurcaciones_auto": "Las bifurcaciones cambian solas según el modo"
+   }
+  },
+  "temple": {
+   "calentar": "Calentar",
+   "enfriar": "Enfriar",
+   "modo": "Modo del calor",
+   "calentando": "Calentando: el calor de la pila sube la Temperatura",
+   "enfriando": "Enfriando: el calor se descarga en la Escarcha eterna",
+   "cambiarA": {
+    "__fn": "e=>`${e} (cambiar de modo)`"
+   },
+   "sinEscarcha": {
+    "__fn": "e=>`Enfriar se abre con ${e}.`"
+   },
+   "temple": "Temple",
+   "ciclos": {
+    "__fn": "e=>e===1?`1 ciclo`:`${e} ciclos`"
+   },
+   "medidor": "Ciclo del Temple: la Temperatura actual entre 300 K y la de equilibrio",
+   "pico": "pico",
+   "valle": "valle",
+   "abre": {
+    "__fn": "e=>`Pasá ${e} × equilibrio para empezar un ciclo.`"
+   },
+   "cierra": {
+    "__fn": "(e,t)=>`Enfriá debajo de ${e} × equilibrio y cerrás el ciclo: +${t} de Temple.`"
+   },
+   "eq": {
+    "__fn": "e=>`equilibrio ${e}`"
+   },
+   "proximo": {
+    "__fn": "(e,t)=>`Temple ${e}: ${t}.`"
+   },
+   "umbrales": [
+    "la Lupa y Densidad helada (el hielo de Compactación)",
+    "Glaciar (el hielo de Presión)",
+    "Eco frío (el hielo de Eco)",
+    "Cristal templado (el hielo de Cristalografía)",
+    "Abismo helado (el hielo de Abismo)"
+   ],
+   "termostato": {
+    "__fn": "(e,t)=>`Termostato: enfría en ${e} y calienta en ${t}.`"
+   },
+   "que": "Calentar rinde más ahora (producción y Vidrio); Enfriar hace crecer la Escarcha eterna y, al cerrar un ciclo amplio, da Temple: más Brasas al fundir y reliquias más fuertes."
+  },
+  "motor": {
+   "titulo": "Motor de Brasas",
+   "temperatura": "Temperatura",
+   "maxima": {
+    "__fn": "e=>`máx ${e}`"
+   },
+   "densidad": {
+    "__fn": "e=>`+${e} a la Densidad`"
+   },
+   "ignicion": {
+    "__fn": "e=>`Ignición a ${e}`"
+   },
+   "reparto": "Reparto del calor",
+   "guardado": {
+    "__fn": "e=>`Reparto ${[`I`,`II`,`III`][e]??e+1}`"
+   },
+   "sectores": {
+    "pila": "Pila",
+    "red": "Red",
+    "estratos": "Estratos",
+    "escarcha": "Escarcha",
+    "relicario": "Relicario"
+   },
+   "efecto": {
+    "pila": {
+     "__fn": "e=>`colores y cauce ^${e}`"
+    },
+    "red": {
+     "__fn": "e=>`Cristales por Infinito ${e}`"
+    },
+    "estratos": {
+     "__fn": "e=>`flujo de los estratos y Vidrio/s ${e}`"
+    },
+    "escarcha": {
+     "__fn": "e=>`Esquirlas ${e}`"
+    },
+    "relicario": {
+     "__fn": "e=>`reliquias engarzadas ${e}`"
+    }
+   },
+   "parte": {
+    "__fn": "e=>`Parte del calor para ${e}, en porcentaje`"
+   },
+   "menos": {
+    "__fn": "e=>`Menos calor a ${e}`"
+   },
+   "mas": {
+    "__fn": "e=>`Más calor a ${e}`"
+   },
+   "borde": {
+    "__fn": "(e,t)=>`Calor entre ${e} y ${t}`"
+   },
+   "abreCon": {
+    "__fn": "e=>`El iris se abre más con ${e}.`"
+   },
+   "abierto": "El Motor está abierto del todo.",
+   "cerrado": "Cerrado",
+   "seAbreCon": {
+    "__fn": "(e,t)=>`Se abre al encender ${e}: la llama del nodo ${t} de la Red, con el nodo en nivel 4 en esta vuelta.`"
+   },
+   "progresoNivel": {
+    "__fn": "(e,t,n)=>`${e} nv ${t} / ${n}`"
+   },
+   "progresoBrasas": {
+    "__fn": "(e,t)=>`${e} / ${t} Brasas`"
+   },
+   "verRequisito": {
+    "__fn": "e=>`${e}: cerrado. Ver qué hace falta`"
+   },
+   "que": {
+    "__fn": "e=>`El calor es la Temperatura sobre ${e}. Repartilo entre los sectores: cada uno multiplica su sistema según cuánto recibe. No hay un reparto perfecto; cambialo según qué te frena.`"
+   },
+   "brasa": "Brasa",
+   "escena": "El Motor de Brasas: un círculo de piedra con el fuego adentro y el anillo del reparto alrededor",
+   "vidrio": "Vidrio"
+  },
+  "pagina": {
+   "secciones": {
+    "frenos": "Qué te frena",
+    "reparto": "Reparto del calor",
+    "hitos": "Hitos",
+    "bif": "Bifurcaciones",
+    "temple": "Temple",
+    "flujo": "Flujo",
+    "camino": "Camino a la Ignición"
+   },
+   "cortos": {
+    "frenos": "Frena",
+    "reparto": "Reparto",
+    "hitos": "Hitos",
+    "temple": "Temple",
+    "flujo": "Flujo",
+    "camino": "Ignición"
+   },
+   "tarjetas": "Secciones del Motor",
+   "sinFrenos": "Nada te frena ahora.",
+   "frenos": {
+    "fundir_da": {
+     "__fn": "e=>`La próxima Fundición da ×${e} Brasas totales.`"
+    },
+    "cerrar_ciclo": {
+     "__fn": "e=>`Estás arriba: enfriá y el ciclo da +${e} de Temple.`"
+    },
+    "recalentar": {
+     "__fn": "()=>`Ciclo cerrado: calentá para empezar otro.`"
+    },
+    "horno_frio": {
+     "__fn": "()=>`El Horno está frío: con más calor funde más Vidrio.`"
+    },
+    "escarcha_sin_calor": {
+     "__fn": "()=>`La Escarcha no recibe calor: dale una parte en el Reparto.`"
+    },
+    "espejo_suelto": {
+     "__fn": "()=>`El Espejo no copia nada: apuntalo a un nodo de fuego desde la Red.`"
+    },
+    "lupa_sin_calor": {
+     "__fn": "()=>`La Lupa está sobre un sector sin calor: movela en el Motor.`"
+    },
+    "nodo_fuego": {
+     "__fn": "()=>`Te alcanzan las Brasas para encender un nodo en la Red.`"
+    },
+    "optica": {
+     "__fn": "()=>`Te alcanza para una pieza de la Óptica (en el Horno).`"
+    },
+    "refrigerante": {
+     "__fn": "e=>`Te alcanzan las Esquirlas para Refrigerante nv ${e}.`"
+    }
+   },
+   "flujo": {
+    "entra": "entra",
+    "sale": "sale",
+    "monedas": {
+     "calor": "Calor",
+     "vidrio": "Vidrio",
+     "esquirlas": "Esquirlas",
+     "temple": "Temple",
+     "brasas": "Brasas",
+     "cristales": "Cristales"
+    },
+    "vias": {
+     "calor.pila": "Avalanchas de la pila",
+     "calor.escarcha": "Se descarga en la Escarcha",
+     "calor.horno": "Hace fundir al Horno",
+     "calor.motor": "Reparto del Motor",
+     "calor.lupa": "La Lupa lo concentra",
+     "vidrio.horno": "Horno",
+     "vidrio.cristalografia": "Cristal fundido",
+     "vidrio.mejoras_horno": "Mejoras del Horno",
+     "vidrio.optica": "Óptica",
+     "esquirlas.escarcha": "Escarcha eterna",
+     "esquirlas.refrigerante": "Refrigerante",
+     "esquirlas.mejoras_escarcha": "Mejoras de la Escarcha",
+     "esquirlas.lente": "Lente de hielo",
+     "temple.ciclo": "Ciclo caliente → frío",
+     "temple.templado": "Cristal templado (por Infinito)",
+     "temple.brasas": "Multiplica las Brasas",
+     "temple.reliquias": "Refuerza las reliquias",
+     "brasas.fundicion": "Fundición",
+     "brasas.nodos": "Nodos de fuego",
+     "brasas.geoda": "Geoda",
+     "brasas.espejo": "Espejo",
+     "brasas.bifurcaciones": "Cambiar de lado",
+     "cristales.infinito": "Infinito",
+     "cristales.hito": "Hito de 3.000 K",
+     "cristales.red": "Red",
+     "cristales.estratos": "Estratos"
+    },
+    "kps": {
+     "__fn": "e=>`${e} K/s`"
+    },
+    "ps": {
+     "__fn": "e=>`${e}/s`"
+    },
+    "quieto": "quieto",
+    "equilibrio": {
+     "__fn": "e=>`en equilibrio (${e})`"
+    },
+    "vez": {
+     "brasas": {
+      "__fn": "e=>`${e} al fundir`"
+     },
+     "temple": {
+      "__fn": "e=>`+${e} por ciclo`"
+     },
+     "cristales": {
+      "__fn": "e=>`${e} por Infinito`"
+     },
+     "vidrio": {
+      "__fn": "()=>`por Infinito`"
+     }
+    }
+   },
+   "temple": {
+    "brasas": {
+     "__fn": "e=>`Brasas al fundir ×${e}`"
+    },
+    "reliquias": {
+     "__fn": "e=>`Reliquias engarzadas ×${e}`"
+    },
+    "umbral": {
+     "__fn": "e=>`Temple ${e}`"
+    },
+    "todos": "Todos los umbrales abiertos.",
+    "termostato": "Termostato",
+    "termoNota": {
+     "__fn": "(e,t)=>`Enfría en ${e} y calienta en ${t} × equilibrio.`"
+    }
+   },
+   "camino": {
+    "marcas": {
+     "rojoVivo": "Al rojo vivo",
+     "cristales": "Cristales/s",
+     "rojoBlanco": "Al rojo blanco",
+     "ignicion": "Ignición"
+    },
+    "tope": {
+     "__fn": "e=>`tu equilibrio ${e}`"
+    },
+    "falta": {
+     "__fn": "e=>`faltan ${e}`"
+    },
+    "llegaste": "¡Ignición!",
+    "barra": {
+     "__fn": "(e,t)=>`Temperatura máxima ${e} de ${t}`"
+    }
+   }
+  },
+  "horno": {
+   "titulo": "El Horno",
+   "vidrio": "Vidrio",
+   "porSegundo": "por segundo",
+   "ritmo": {
+    "__fn": "e=>`${e}/s`"
+   },
+   "apagado": "Funde cuando los 8 estratos están abiertos.",
+   "que": "El fondo del embudo funde en Vidrio la arena que baja: más rápido cuanto más lleno está el estrato 8. El Vidrio queda para siempre.",
+   "nombres": {
+    "temperatura": "Temperatura del Horno",
+    "tiro": "Tiro",
+    "crisol": "Crisol",
+    "calor_latente": "Calor latente",
+    "templado": "Recocido"
+   },
+   "efectos": {
+    "temperatura": {
+     "__fn": "(e,t)=>`Vidrio/s ×${e} → ×${t}`"
+    },
+    "tiro": {
+     "__fn": "(e,t)=>`Calentar ×${e} → ×${t}, y el flujo de los estratos`"
+    },
+    "crisol": {
+     "__fn": "(e,t)=>`Brasas al fundir ×${e} → ×${t}`"
+    },
+    "calor_latente": {
+     "__fn": "(e,t)=>`Temperatura +${e} K → +${t} K`"
+    },
+    "templado": {
+     "__fn": "(e,t)=>`reliquias engarzadas ×${e} → ×${t}`"
+    }
+   },
+   "mejorar": {
+    "__fn": "(e,t)=>`Mejorar ${e}. ${t} de Vidrio`"
+   }
+  },
+  "optica": {
+   "titulo": "Óptica",
+   "que": "Piezas de vidrio: el Vidrio también se gasta acá.",
+   "nombres": {
+    "lupa": "Lupa",
+    "prisma": "Prisma",
+    "espejo": "Espejo",
+    "lente": "Lente de hielo"
+   },
+   "efectos": {
+    "lupa": {
+     "__fn": "(e,t,n)=>`su sector ×${e} → ×${t}, otros ×${n}`"
+    },
+    "prisma": {
+     "__fn": "(e,t)=>`colores y cauce ^${e} → ^${t}`"
+    },
+    "espejo": {
+     "__fn": "(e,t)=>`copia ×${e} → ×${t} de un fuego`"
+    },
+    "lente": {
+     "__fn": "(e,t)=>`al enfriar guarda ×${e} → ×${t}`"
+    }
+   },
+   "abre": {
+    "lupa": {
+     "__fn": "e=>`Se abre con Temple ${e}.`"
+    },
+    "espejo": {
+     "__fn": "e=>`Se abre con ${e}.`"
+    },
+    "lente": {
+     "__fn": "e=>`Se abre con ${e}.`"
+    }
+   },
+   "lupaEn": {
+    "__fn": "e=>`Sobre ${e}: arrastrala en el Motor.`"
+   },
+   "lupaSola": {
+    "__fn": "e=>`Sobre ${e}: se mueve sola.`"
+   },
+   "espejoEn": {
+    "__fn": "e=>`Copia ${e}: se apunta desde la Red.`"
+   },
+   "espejoSuelto": "Sin nodo: apuntalo desde la ficha de un nodo de fuego en la Red.",
+   "brasas": {
+    "__fn": "e=>`${e} Brasas`"
+   },
+   "esquirlas": {
+    "__fn": "e=>`${e} Esquirlas`"
+   },
+   "mejorar": {
+    "__fn": "(e,t)=>`Mejorar ${e}. ${t}`"
+   },
+   "lupa": {
+    "__fn": "e=>`Lupa sobre ${e}. Arrastrala a otro sector o usá las flechas`"
+   },
+   "lupaQuieta": {
+    "__fn": "e=>`Lupa sobre ${e}: se mueve sola`"
+   },
+   "apuntar": "Apuntar el Espejo acá",
+   "apuntado": {
+    "__fn": "e=>`El Espejo copia este fuego: cuenta ×${e}.`"
+   }
+  }
+ }
+}

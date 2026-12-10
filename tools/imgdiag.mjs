@@ -1,0 +1,12 @@
+import { chromium } from "playwright-core";
+const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+const browser = await chromium.launch({ executablePath: EDGE, headless: true, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox", "--mute-audio"] });
+const page = await browser.newPage({ viewport: { width: 900, height: 700 } });
+const bad = [];
+page.on("response", r => { if (r.status() >= 400) bad.push(r.status() + " " + r.url()); });
+page.on("requestfailed", r => bad.push("FAIL " + r.url() + " " + (r.failure()?.errorText || "")));
+await page.goto("http://127.0.0.1:8931/", { waitUntil: "load" });
+await page.waitForTimeout(2500);
+const imgs = await page.evaluate(() => [...document.querySelectorAll("img")].map(i => ({ src: i.currentSrc || i.src, ok: i.complete && i.naturalWidth > 0, w: i.naturalWidth, box: i.getBoundingClientRect().width + "x" + i.getBoundingClientRect().height })));
+console.log(JSON.stringify({ bad: bad.slice(0, 10), imgs }, null, 1));
+await browser.close();

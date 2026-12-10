@@ -1,0 +1,15 @@
+import { chromium } from "playwright-core";
+const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+const browser = await chromium.launch({ executablePath: EDGE, headless: true, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox", "--mute-audio"] });
+const page = await browser.newPage({ viewport: { width: 1200, height: 800 } });
+await page.goto("http://127.0.0.1:8931/import-endgame.html", { waitUntil: "load" });
+await page.waitForTimeout(600);
+await page.click("#go");
+await page.waitForTimeout(3000);
+const after = await page.evaluate(() => ({ url: location.pathname, idioma: JSON.parse(localStorage.getItem("avalancha.ajustes") || "{}").idioma, lang: document.documentElement.lang, title: document.title, text: document.body.innerText.replace(/\s+/g, " ").slice(0, 140) }));
+await page.evaluate(() => [...document.querySelectorAll("button")].find(b => /继续|Continue/.test(b.innerText))?.click());
+await page.waitForTimeout(2500);
+const main = await page.evaluate(() => document.body.innerText.replace(/\s+/g, " ").slice(0, 200));
+await page.screenshot({ path: "shots/20-after-import.png" });
+console.log(JSON.stringify({ after, main }, null, 1));
+await browser.close();

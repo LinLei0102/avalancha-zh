@@ -1,0 +1,726 @@
+{
+ "192525": {
+  "creditos": {
+   "k": "code",
+   "v": "[[`Made by`,`feli202`],[`Inspired by`,`Antimatter Dimensions and Revolution Idle`],[`AI`,`Code and text: AI-assisted · Graphics, assets and music: made by us`]]"
+  },
+  "pestanas": {
+   "k": "code",
+   "v": "{aspecto:`Appearance`,juego:`Game`,partida:`Save`,teclado:`Controls`,creditos:`Credits`}"
+  },
+  "cuantos": {
+   "k": "code",
+   "v": "(e,t)=>`${e} / ${t}`"
+  },
+  "bloqueadoPor": {
+   "k": "code",
+   "v": "e=>`Achievement: ${e}`"
+  },
+  "enUso": {
+   "k": "code",
+   "v": "`Equipped`"
+  },
+  "paletaDesc": {
+   "k": "code",
+   "v": "`The sand colors, from the most common cell to the rarest.`"
+  },
+  "efectoDesc": {
+   "k": "code",
+   "v": "`How toppling cells flash. Hover to preview.`"
+  },
+  "marcoDesc": {
+   "k": "code",
+   "v": "`The frame around the pile, on screen and in the mandala snapshot.`"
+  },
+  "fondo": {
+   "k": "code",
+   "v": "`Background`"
+  },
+  "fondoDesc": {
+   "k": "code",
+   "v": "`What shows behind the pile.`"
+  },
+  "cursor": {
+   "k": "code",
+   "v": "`Cursor`"
+  },
+  "cursorDesc": {
+   "k": "code",
+   "v": "`The mouse pointer. It lights up over anything you can click.`"
+  },
+  "cursorPide": {
+   "k": "code",
+   "v": "{arena:`Every Layer 0 achievement`,cristal:`Every Layer 1 achievement`,brasa:`Ignition`}"
+  },
+  "red": {
+   "k": "code",
+   "v": "`Lattice`"
+  },
+  "redDesc": {
+   "k": "code",
+   "v": "`How the Crystallization lattice looks.`"
+  },
+  "estudio": {
+   "k": "code",
+   "v": "`Studio`"
+  },
+  "logoEstudio": {
+   "k": "code",
+   "v": "`Exponent`"
+  },
+  "fotoDesc": {
+   "k": "code",
+   "v": "`Saves the pile as it is right now, with the chosen frame.`"
+  },
+  "notacionDesc": {
+   "k": "code",
+   "v": "`How big numbers are written.`"
+  },
+  "reducirDesc": {
+   "k": "code",
+   "v": "`Tones down animations and flashes on the pile and the interface: no topple flashes, mica sparkle or camera zoom, and nothing moves on its own.`"
+  },
+  "movimiento": {
+   "k": "code",
+   "v": "`Reduce motion`"
+  },
+  "calmaDesc": {
+   "k": "code",
+   "v": "`Automatic purchases don’t light up their row and numbers update more slowly. The pile changes color more slowly and its flashes are dimmer.`"
+  },
+  "avisos": {
+   "k": "code",
+   "v": "`Notices`"
+  },
+  "avisosDesc": {
+   "k": "code",
+   "v": "`The messages at the bottom of the screen. Turn off the ones you don’t want.`"
+  },
+  "tiposAviso": {
+   "k": "code",
+   "v": "{revelado:[`Something new`,`When a new system or purchase appears.`],infinito:[`Manual Infinity`,`The Crystals from an Infinity you do yourself.`],auto:[`Automatic Infinity`,`The Crystals from automatic Infinity, grouped every 30 s.`],reliquia:[`Relic picked for you`,`When you don’t choose in time and the rule picks.`],defectos:[`Defects`,`When you enter, leave or beat a Defect.`],logros:[`Achievements`,`When you earn an achievement.`]}"
+  },
+  "ahorro": {
+   "k": "code",
+   "v": "`Battery saver`"
+  },
+  "ahorroDesc": {
+   "k": "code",
+   "v": "`Pile at 20 fps and half resolution, no glow or particles; after a minute without input the pile holds still. You earn the same.`"
+  },
+  "fps": {
+   "k": "code",
+   "v": "`Frame rate`"
+  },
+  "fpsDesc": {
+   "k": "code",
+   "v": "`Frames per second for the pile. Lower saves battery. The economy is unchanged.`"
+  },
+  "daltonismoDesc": {
+   "k": "code",
+   "v": "`Okabe-Ito colors, readable with any kind of color blindness.`"
+  },
+  "tuPartida": {
+   "k": "code",
+   "v": "`Your save`"
+  },
+  "guardadoAuto": {
+   "k": "code",
+   "v": "`Saves automatically every 10 seconds and when you close the tab.`"
+  },
+  "exportarDesc": {
+   "k": "code",
+   "v": "`Copy your save as text to back it up or move it to another device.`"
+  },
+  "importarDesc": {
+   "k": "code",
+   "v": "`Paste an exported save to continue from there.`"
+  },
+  "zonaPeligro": {
+   "k": "code",
+   "v": "`Start from scratch`"
+  },
+  "borrarDesc": {
+   "k": "code",
+   "v": "`Deletes the whole save: pile, achievements and history. Settings are kept.`"
+  },
+  "aspecto": {
+   "k": "code",
+   "v": "`Pile look`"
+  },
+  "paleta": {
+   "k": "code",
+   "v": "`Palette`"
+  },
+  "efecto": {
+   "k": "code",
+   "v": "`Avalanche effect`"
+  },
+  "marco": {
+   "k": "code",
+   "v": "`Pile frame`"
+  },
+  "foto": {
+   "k": "code",
+   "v": "`Take mandala snapshot`"
+  },
+  "archivoFoto": {
+   "k": "code",
+   "v": "`avalancha-mandala.png`"
+  },
+  "masConLogros": {
+   "k": "code",
+   "v": "`Achievements unlock more palettes, effects and frames.`"
+  },
+  "daltonismoManda": {
+   "k": "code",
+   "v": "`The color-blind palette is on, so the pile uses it.`"
+  },
+  "notacion": {
+   "k": "code",
+   "v": "`Notation`"
+  },
+  "idioma": {
+   "k": "code",
+   "v": "`Language`"
+  },
+  "idiomaDesc": {
+   "k": "code",
+   "v": "`Changing it reloads the page. Your game is saved first.`"
+  },
+  "idiomas": {
+   "k": "code",
+   "v": "{es:`Español`,en:`English`}"
+  },
+  "volumen": {
+   "k": "code",
+   "v": "`Master volume`"
+  },
+  "volumenDesc": {
+   "k": "code",
+   "v": "`Sound starts with your first tap or key press.`"
+  },
+  "volumenes": {
+   "k": "code",
+   "v": "{volEfectos:[`Effects`,`Sand, avalanches, purchases and chords.`],volMusica:[`Music`,`Adds a layer with each color.`]}"
+  },
+  "daltonismo": {
+   "k": "code",
+   "v": "`Color-blind palette`"
+  },
+  "partida": {
+   "k": "code",
+   "v": "`Save`"
+  },
+  "guardarAhora": {
+   "k": "code",
+   "v": "`Save now`"
+  },
+  "guardado": {
+   "k": "code",
+   "v": "`Saved.`"
+  },
+  "exportar": {
+   "k": "code",
+   "v": "`Export`"
+  },
+  "exportado": {
+   "k": "code",
+   "v": "`Copied to clipboard. Keep it somewhere safe.`"
+  },
+  "reportar": {
+   "k": "code",
+   "v": "`Report a problem`"
+  },
+  "reportarDesc": {
+   "k": "code",
+   "v": "`Copies your save, the game version and the latest errors. Paste it in the bugs channel on Discord.`"
+  },
+  "reportado": {
+   "k": "code",
+   "v": "`Copied. Paste it in the #bugs channel on Discord and tell us what happened:`"
+  },
+  "reportadoSinCopiar": {
+   "k": "code",
+   "v": "`Copy this text and paste it in the #bugs channel on Discord, telling us what happened:`"
+  },
+  "reporteEncabezado": {
+   "k": "code",
+   "v": "e=>`Avalancha bug report · version ${e}\nWhat happened: (tell us here)`"
+  },
+  "reporteErrores": {
+   "k": "code",
+   "v": "`Latest errors:`"
+  },
+  "reportePartida": {
+   "k": "code",
+   "v": "`Save (exported):`"
+  },
+  "copias": {
+   "k": "code",
+   "v": "`Automatic backups`"
+  },
+  "copiasDesc": {
+   "k": "code",
+   "v": "`Your last 3 saves (at most one per minute). If something went wrong, restore one.`"
+  },
+  "copiaDe": {
+   "k": "code",
+   "v": "(e,t)=>`${e} · ${t}`"
+  },
+  "recuperar": {
+   "k": "code",
+   "v": "`Restore`"
+  },
+  "recuperarConfirma": {
+   "k": "code",
+   "v": "`Your current save is replaced by the backup and kept as \"Previous save\", in case you want it back.`"
+  },
+  "estadisticas": {
+   "k": "code",
+   "v": "`Send anonymous stats`"
+  },
+  "estadisticasDesc": {
+   "k": "code",
+   "v": "`Only game milestones (first Infinity, each Defect…) with your play time. No cookies, no personal data.`"
+  },
+  "estadisticasDnt": {
+   "k": "code",
+   "v": "`Your browser asks not to be tracked (Do Not Track): nothing is sent.`"
+  },
+  "privacidad": {
+   "k": "code",
+   "v": "`Privacy`"
+  },
+  "privacidadLink": {
+   "k": "code",
+   "v": "`Privacy policy`"
+  },
+  "exportadoSinCopiar": {
+   "k": "code",
+   "v": "`Copy this text and keep it somewhere safe.`"
+  },
+  "importar": {
+   "k": "code",
+   "v": "`Import`"
+  },
+  "pegar": {
+   "k": "code",
+   "v": "`Paste an exported save here`"
+  },
+  "importarMal": {
+   "k": "code",
+   "v": "`That text isn't a valid save.`"
+  },
+  "noSeEscribio": {
+   "k": "code",
+   "v": "`Couldn't write to the browser's storage. Your game is unchanged.`"
+  },
+  "importarConfirma": {
+   "k": "code",
+   "v": "e=>`This replaces your current game with the imported one (${e}).`"
+  },
+  "descPartida": {
+   "k": "code",
+   "v": "(e,t)=>`${km(e)} ${Am(e,`compression`,`compressions`)}, ${t} played`"
+  },
+  "reemplazar": {
+   "k": "code",
+   "v": "`Replace my game`"
+  },
+  "cancelar": {
+   "k": "code",
+   "v": "`Cancel`"
+  },
+  "borrar": {
+   "k": "code",
+   "v": "`Delete save`"
+  },
+  "borrarConfirma": {
+   "k": "code",
+   "v": "`Delete your save? All progress is lost. Settings are kept.`"
+  },
+  "borrarSi": {
+   "k": "code",
+   "v": "`Yes, delete`"
+  },
+  "borrarConfirma2": {
+   "k": "code",
+   "v": "`Last chance: this can't be undone.`"
+  },
+  "borrarDefinitivo": {
+   "k": "code",
+   "v": "`Delete forever`"
+  },
+  "teclado": {
+   "k": "code",
+   "v": "`Keyboard`"
+  },
+  "teclas": {
+   "k": "code",
+   "v": "[[`Space`,`drop a handful`],[`M`,`buy all`],[`C`,`compress`],[`Tab`,`move through the UI`],[`L`,`achievements`],[`E`,`stats`],[`A`,`settings`],[`P`,`save an image of the pile`],[`H`,`how it works`],[`Esc`,`back to the pile`]]"
+  }
+ },
+ "294704": {
+  "creditos": {
+   "k": "code",
+   "v": "[[`Hecho por`,`feli202`],[`Inspirado en`,`Antimatter Dimensions y Revolution Idle`],[`IA`,`Código y texto: asistidos por IA · Gráficos, recursos y música: hechos por nosotros`]]"
+  },
+  "pestanas": {
+   "k": "code",
+   "v": "{aspecto:`Aspecto`,juego:`Juego`,partida:`Partida`,teclado:`Teclado`,creditos:`Créditos`}"
+  },
+  "cuantos": {
+   "k": "code",
+   "v": "(e,t)=>`${e} / ${t}`"
+  },
+  "bloqueadoPor": {
+   "k": "code",
+   "v": "e=>`Logro: ${e}`"
+  },
+  "enUso": {
+   "k": "code",
+   "v": "`En uso`"
+  },
+  "paletaDesc": {
+   "k": "code",
+   "v": "`Los colores de la arena, de la celda más común a la más rara.`"
+  },
+  "efectoDesc": {
+   "k": "code",
+   "v": "`Cómo destellan las celdas que se derrumban. Pasá el mouse para verlo.`"
+  },
+  "marcoDesc": {
+   "k": "code",
+   "v": "`El marco alrededor de la pila, en pantalla y en la foto del mandala.`"
+  },
+  "fondo": {
+   "k": "code",
+   "v": "`Fondo`"
+  },
+  "fondoDesc": {
+   "k": "code",
+   "v": "`Lo que se ve detrás de la pila.`"
+  },
+  "cursor": {
+   "k": "code",
+   "v": "`Cursor`"
+  },
+  "cursorDesc": {
+   "k": "code",
+   "v": "`El puntero del mouse. Se enciende al pasar sobre lo que se puede tocar.`"
+  },
+  "cursorPide": {
+   "k": "code",
+   "v": "{arena:`Todos los logros de la Capa 0`,cristal:`Todos los logros de la Capa 1`,brasa:`La Ignición`}"
+  },
+  "red": {
+   "k": "code",
+   "v": "`Red`"
+  },
+  "redDesc": {
+   "k": "code",
+   "v": "`Cómo se ve la Red de Cristalización.`"
+  },
+  "estudio": {
+   "k": "code",
+   "v": "`Estudio`"
+  },
+  "logoEstudio": {
+   "k": "code",
+   "v": "`Exponent`"
+  },
+  "fotoDesc": {
+   "k": "code",
+   "v": "`Guarda la pila tal como está ahora, con el marco elegido.`"
+  },
+  "notacionDesc": {
+   "k": "code",
+   "v": "`Cómo se escriben los números grandes.`"
+  },
+  "reducirDesc": {
+   "k": "code",
+   "v": "`Baja las animaciones y los destellos de la pila y de la interfaz: sin destellos de derrumbe, mica ni zoom de cámara, y nada que se mueva solo.`"
+  },
+  "movimiento": {
+   "k": "code",
+   "v": "`Reducir movimiento`"
+  },
+  "calmaDesc": {
+   "k": "code",
+   "v": "`Las compras automáticas no encienden su fila y los números se actualizan más despacio. La pila cambia de color más despacio y sus destellos son más tenues.`"
+  },
+  "avisos": {
+   "k": "code",
+   "v": "`Avisos`"
+  },
+  "avisosDesc": {
+   "k": "code",
+   "v": "`Los mensajes de abajo de la pantalla. Apagá los que no quieras ver.`"
+  },
+  "tiposAviso": {
+   "k": "code",
+   "v": "{revelado:[`Algo nuevo`,`Cuando aparece un sistema o una compra nueva.`],infinito:[`Infinito a mano`,`Los Cristales que te da un Infinito que hacés vos.`],auto:[`Infinito automático`,`Los Cristales del Infinito automático, juntos cada 30 s.`],reliquia:[`Reliquia elegida sola`,`Cuando no elegís a tiempo y la elige la regla.`],defectos:[`Defectos`,`Al entrar, abandonar o superar un Defecto.`],logros:[`Logros`,`Cuando conseguís un logro.`]}"
+  },
+  "ahorro": {
+   "k": "code",
+   "v": "`Ahorrar batería`"
+  },
+  "ahorroDesc": {
+   "k": "code",
+   "v": "`Pila a 20 fps y a media resolución, sin brillos ni partículas; si no tocás nada por un minuto, la pila se queda quieta. Se gana igual.`"
+  },
+  "fps": {
+   "k": "code",
+   "v": "`Tasa de refresco`"
+  },
+  "fpsDesc": {
+   "k": "code",
+   "v": "`Cuadros por segundo de la pila. Menos ahorra batería. La economía no cambia.`"
+  },
+  "daltonismoDesc": {
+   "k": "code",
+   "v": "`Colores Okabe-Ito, distinguibles con cualquier tipo de daltonismo.`"
+  },
+  "tuPartida": {
+   "k": "code",
+   "v": "`Tu partida`"
+  },
+  "guardadoAuto": {
+   "k": "code",
+   "v": "`Se guarda sola cada 10 segundos y al cerrar la pestaña.`"
+  },
+  "exportarDesc": {
+   "k": "code",
+   "v": "`Copiá tu partida como texto para guardarla aparte o pasarla a otro dispositivo.`"
+  },
+  "importarDesc": {
+   "k": "code",
+   "v": "`Pegá el texto de una partida exportada para seguir desde ahí.`"
+  },
+  "zonaPeligro": {
+   "k": "code",
+   "v": "`Empezar de cero`"
+  },
+  "borrarDesc": {
+   "k": "code",
+   "v": "`Borra la partida entera: la pila, los logros y el historial. Los ajustes quedan.`"
+  },
+  "aspecto": {
+   "k": "code",
+   "v": "`Aspecto de la pila`"
+  },
+  "paleta": {
+   "k": "code",
+   "v": "`Paleta`"
+  },
+  "efecto": {
+   "k": "code",
+   "v": "`Efecto de avalancha`"
+  },
+  "marco": {
+   "k": "code",
+   "v": "`Marco de la pila`"
+  },
+  "foto": {
+   "k": "code",
+   "v": "`Sacar foto del mandala`"
+  },
+  "archivoFoto": {
+   "k": "code",
+   "v": "`avalancha-mandala.png`"
+  },
+  "masConLogros": {
+   "k": "code",
+   "v": "`Los logros desbloquean más paletas, efectos y marcos.`"
+  },
+  "daltonismoManda": {
+   "k": "code",
+   "v": "`Con la paleta para daltonismo activada, la pila usa esa.`"
+  },
+  "notacion": {
+   "k": "code",
+   "v": "`Notación`"
+  },
+  "idioma": {
+   "k": "code",
+   "v": "`Idioma`"
+  },
+  "idiomaDesc": {
+   "k": "code",
+   "v": "`Cambiarlo recarga la página. La partida se guarda antes.`"
+  },
+  "idiomas": {
+   "k": "code",
+   "v": "{es:`Español`,en:`English`}"
+  },
+  "volumen": {
+   "k": "code",
+   "v": "`Volumen general`"
+  },
+  "volumenDesc": {
+   "k": "code",
+   "v": "`El sonido arranca con el primer toque o tecla.`"
+  },
+  "volumenes": {
+   "k": "code",
+   "v": "{volEfectos:[`Efectos`,`Arena, avalanchas, compras y acordes.`],volMusica:[`Música`,`Suma una capa con cada color.`]}"
+  },
+  "daltonismo": {
+   "k": "code",
+   "v": "`Paleta para daltonismo`"
+  },
+  "partida": {
+   "k": "code",
+   "v": "`Partida`"
+  },
+  "guardarAhora": {
+   "k": "code",
+   "v": "`Guardar ahora`"
+  },
+  "guardado": {
+   "k": "code",
+   "v": "`Guardado.`"
+  },
+  "exportar": {
+   "k": "code",
+   "v": "`Exportar`"
+  },
+  "exportado": {
+   "k": "code",
+   "v": "`Copiado al portapapeles. Guardalo donde quieras.`"
+  },
+  "reportar": {
+   "k": "code",
+   "v": "`Reportar un problema`"
+  },
+  "reportarDesc": {
+   "k": "code",
+   "v": "`Copia tu partida, la versión y los últimos errores. Pegalo en el canal de bugs del Discord.`"
+  },
+  "reportado": {
+   "k": "code",
+   "v": "`Copiado. Pegalo en el canal #bugs del Discord, contando qué pasó:`"
+  },
+  "reportadoSinCopiar": {
+   "k": "code",
+   "v": "`Copiá este texto y pegalo en el canal #bugs del Discord, contando qué pasó:`"
+  },
+  "reporteEncabezado": {
+   "k": "code",
+   "v": "e=>`Reporte de Avalancha · versión ${e}\nQué pasó: (contalo acá)`"
+  },
+  "reporteErrores": {
+   "k": "code",
+   "v": "`Últimos errores:`"
+  },
+  "reportePartida": {
+   "k": "code",
+   "v": "`Partida (exportada):`"
+  },
+  "copias": {
+   "k": "code",
+   "v": "`Respaldos automáticos`"
+  },
+  "copiasDesc": {
+   "k": "code",
+   "v": "`Las últimas 3 partidas guardadas (una por minuto como mucho). Si algo salió mal, recuperá una.`"
+  },
+  "copiaDe": {
+   "k": "code",
+   "v": "(e,t)=>`${e} · ${t}`"
+  },
+  "recuperar": {
+   "k": "code",
+   "v": "`Recuperar`"
+  },
+  "recuperarConfirma": {
+   "k": "code",
+   "v": "`Tu partida actual se reemplaza por el respaldo y queda como \"Partida anterior\", por si querés volver.`"
+  },
+  "estadisticas": {
+   "k": "code",
+   "v": "`Enviar estadísticas anónimas`"
+  },
+  "estadisticasDesc": {
+   "k": "code",
+   "v": "`Solo hitos del juego (primer Infinito, cada Defecto…) con el tiempo jugado. Sin cookies ni datos personales.`"
+  },
+  "estadisticasDnt": {
+   "k": "code",
+   "v": "`Tu navegador pide no rastrear (Do Not Track): no se manda nada.`"
+  },
+  "privacidad": {
+   "k": "code",
+   "v": "`Privacidad`"
+  },
+  "privacidadLink": {
+   "k": "code",
+   "v": "`Política de privacidad`"
+  },
+  "exportadoSinCopiar": {
+   "k": "code",
+   "v": "`Copiá este texto y guardalo donde quieras.`"
+  },
+  "importar": {
+   "k": "code",
+   "v": "`Importar`"
+  },
+  "pegar": {
+   "k": "code",
+   "v": "`Pegá acá el texto de una partida exportada`"
+  },
+  "importarMal": {
+   "k": "code",
+   "v": "`Ese texto no es una partida válida.`"
+  },
+  "noSeEscribio": {
+   "k": "code",
+   "v": "`No se pudo escribir en el almacenamiento del navegador. Tu partida sigue como estaba.`"
+  },
+  "importarConfirma": {
+   "k": "code",
+   "v": "e=>`Esto reemplaza tu partida actual por la importada (${e}).`"
+  },
+  "descPartida": {
+   "k": "code",
+   "v": "(e,t)=>`${e===1?`1 compresión`:`${e.toLocaleString(`es-AR`)} compresiones`}, ${t} de juego`"
+  },
+  "reemplazar": {
+   "k": "code",
+   "v": "`Reemplazar mi partida`"
+  },
+  "cancelar": {
+   "k": "code",
+   "v": "`Cancelar`"
+  },
+  "borrar": {
+   "k": "code",
+   "v": "`Borrar partida`"
+  },
+  "borrarConfirma": {
+   "k": "code",
+   "v": "`¿Borrar tu partida? Se pierde todo el progreso. Los ajustes quedan.`"
+  },
+  "borrarSi": {
+   "k": "code",
+   "v": "`Sí, borrar`"
+  },
+  "borrarConfirma2": {
+   "k": "code",
+   "v": "`Última confirmación: no se puede deshacer.`"
+  },
+  "borrarDefinitivo": {
+   "k": "code",
+   "v": "`Borrar para siempre`"
+  },
+  "teclado": {
+   "k": "code",
+   "v": "`Teclado`"
+  },
+  "teclas": {
+   "k": "code",
+   "v": "[[`Espacio`,`soltar un puñado`],[`M`,`comprar todo`],[`C`,`comprimir`],[`Tab`,`moverse por la interfaz`],[`L`,`ver los logros`],[`E`,`ver las estadísticas`],[`A`,`abrir los ajustes`],[`P`,`guardar una imagen de la pila`],[`H`,`ver cómo funciona`],[`Esc`,`volver a la pila`]]"
+  }
+ }
+}
